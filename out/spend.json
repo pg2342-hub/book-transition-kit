@@ -1,0 +1,70 @@
+{
+ "batches": [
+  {
+   "run": 1,
+   "requests": 298,
+   "usage": {
+    "input_tokens": 577127,
+    "output_tokens": 50720,
+    "cache_read_input_tokens": 726165,
+    "cache_creation_input_tokens": 2445
+   },
+   "cost": 1.7402,
+   "only": [],
+   "label": "dev 0 (before candidate fix; answers in runs/archive)"
+  },
+  {
+   "run": 1,
+   "requests": 298,
+   "usage": {
+    "input_tokens": 521729,
+    "output_tokens": 51389,
+    "cache_read_input_tokens": 728610,
+    "cache_creation_input_tokens": 0
+   },
+   "cost": 1.6302,
+   "only": [],
+   "label": "dev 1 (after candidate fix; answers in runs/archive)"
+  },
+  {
+   "run": 1,
+   "requests": 298,
+   "usage": {
+    "input_tokens": 521729,
+    "output_tokens": 51114,
+    "cache_read_input_tokens": 728610,
+    "cache_creation_input_tokens": 0
+   },
+   "cost": 1.6275,
+   "only": [],
+   "label": "final run 1"
+  },
+  {
+   "run": 2,
+   "requests": 298,
+   "usage": {
+    "input_tokens": 521729,
+    "output_tokens": 51970,
+    "cache_read_input_tokens": 728610,
+    "cache_creation_input_tokens": 0
+   },
+   "cost": 1.636,
+   "only": [],
+   "label": "final run 2"
+  },
+  {
+   "run": 3,
+   "requests": 298,
+   "usage": {
+    "input_tokens": 521729,
+    "output_tokens": 51669,
+    "cache_read_input_tokens": 728610,
+    "cache_creation_input_tokens": 0
+   },
+   "cost": 1.633,
+   "only": [],
+   "label": "final run 3"
+  }
+ ],
+ "total": 8.2669
+}

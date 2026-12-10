@@ -1,0 +1,546 @@
+ID,Type,First Name,Middle Name,Last Name,Suffix,Nickname,Maiden Name,Name,Household,Household Title,Birth Date,SSN Last 4,Street Line 1,City,State,ZIP,Trustees,Trust Certification On File,Authorized Signers,IRA Beneficiaries,Notes
+C0001,Person,Miriam,F,Merritt,,,,,Merritt Household,Head,1962-12-05,7360,250 AUSTIN ST,FOREST HILLS,NY,11375,,,,Gerald Merritt (spouse) 100%,
+C0002,Person,Gerald,C,Merritt,,,,,Merritt Household,Spouse,1946-09-18,4018,250 AUSTIN ST,FOREST HILLS,NY,11375,,,,Miriam Merritt (spouse) 100%,
+C0003,Trust,,,,,,,Merritt Family Trust,Merritt Household,Other,,,250 AUSTIN ST,FOREST HILLS,NY,11375,Miriam Merritt; Gerald Merritt,Y,,,
+C0004,Person,William,H,Sheridan,,,,,Sheridan Household,Head,1959-08-01,0486,202 E 86TH ST APT 5F,NEW YORK,NY,10028,,,,,
+C0005,Person,Emily,L,Sheridan,,,,,Sheridan Household,Spouse,1960-03-18,4398,202 E 86TH ST APT 5F,NEW YORK,NY,10028,,,,William Sheridan (spouse) 100%,
+C0006,Trust,,,,,,,Sheridan Family Trust,Sheridan Household,Other,,,202 E 86TH ST APT 5F,NEW YORK,NY,10028,William Sheridan; Emily Sheridan,Y,,,
+C0007,Person,Margaret,F,Nyberg,,,,,Nyberg Household,Head,1971-03-24,9997,447 OCEAN BLVD,PALM BEACH,FL,33480,,,,"Nyberg children, equal shares",
+C0008,Person,Henry,T,Otrega,,,,,Ortega Household,Head,1951-09-04,8041,44 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Frances Ortega (spouse) 100%,
+C0009,Person,Frances,K,Ortega,,,,,Ortega Household,Spouse,1961-06-16,2247,44 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0010,Person,Thomas,H,Herrera,,,,,Herrera Household,Head,1977-05-15,8509,239 PARK AVE APT 30A,NEW YORK,NY,10128,,,,,
+C0011,Person,Judith,N,Herrera,,,,,Herrera Household,Spouse,1977-11-17,9855,239 PARK AVE APT 30A,NEW YORK,NY,10128,,,,Thomas Herrera (spouse) 100%,Daughter starting college next fall.
+C0012,Person,Monica,P,Iyer,,,,,Iyer Household,Head,1987-04-18,4423,56 W 72ND ST APT 14A,NEW YORK,NY,10023,,,,,
+C0013,Person,Mei,W,Iyer,,,,,Iyer Household,Child,2012-01-13,1520,56 W 72ND ST APT 14A,NEW YORK,NY,10023,,,,,
+C0014,Trust,,,,,,,Iyer Family Trust,Iyer Household,Other,,,56 W 72ND ST APT 14A,NEW YORK,NY,10023,Monica Iyer,Y,,,
+C0015,Person,Mary,D,Pham,,,,,Pham Household,Head,1948-08-18,3650,18 PROSPECT PARK W APT 22G,BROOKLYN,NY,11215,,,,,
+C0016,Person,Felix,K,Pham,,,,,Pham Household,Spouse,1962-01-12,0918,18 PROSPECT PARK W APT 22G,BROOKLYN,NY,11215,,,,Mary Pham (spouse) 100%,
+C0017,Trust,,,,,,,Pham Family Trust,Pham Household,Other,,,18 PROSPECT PARK W APT 22G,BROOKLYN,NY,11215,,Y,,,
+C0018,Person,Elizabeth,M,Nolan,,,,,Nolan Household,Head,1968-05-01,4538,240 PROSPECT PARK W APT 15D,BROOKLYN,NY,11215,,,,,"Call before any trades over 50,000."
+C0019,Person,Christopher,K,Nolan,,,,,Nolan Household,Spouse,1971-12-12,3444,240 PROSPECT PARK W APT 15D,BROOKLYN,NY,11215,,,,Elizabeth Nolan (spouse) 100%,
+C0020,Person,Theodore,F,Rinladi,,,,,Rinaldi Household,Head,1955-11-21,8699,88 MAIN ST,SCARSDALE,NY,10583,,,,"Rinaldi children, equal shares",
+C0021,Person,Benjamin,M,Gilmore,,,,,Gilmore Household,Head,1967-10-01,7977,443 PARK AVE APT 12C,NEW YORK,NY,10128,,,,,
+C0022,Person,Paul,H,Hale,,,,,Hale Household,Head,1986-08-10,9895,39 W 72ND ST APT 8D,NEW YORK,NY,10023,,,,Susan Hale (spouse) 100%,"Call before any trades over 50,000."
+C0023,Person,Susan,F,Hale,,,,,Hale Household,Spouse,1986-09-02,1550,39 W 72ND ST APT 8D,NEW YORK,NY,10023,,,,Paul Hale (spouse) 100%,
+C0024,Person,Miriam,F,Mortimer,,,,,Mortimer Household,Head,1953-03-20,5339,312 WASHINGTON ST APT 4D,HOBOKEN,NJ,07030,,,,"Mortimer children, equal shares",
+C0025,Person,Frances,P,Underwood,,,,,Underwood Household,Head,1984-11-24,9794,69 HUDSON ST APT 4E,NEW YORK,NY,10014,,,,,
+C0026,Person,Hannah,C,Underwood,,,,,Underwood Household,Child,2002-04-02,7523,69 HUDSON ST APT 4E,NEW YORK,NY,10014,,,,,Annual review in March.
+C0027,Person,Sarah,C,Underwood,,,,,Underwood Household,Child,2005-10-05,5708,69 HUDSON ST APT 4E,NEW YORK,NY,10014,,,,,Retired in 2024; wants monthly income from the portfolio.
+C0028,Person,Helen,N,Kennedy,,,,,Kennedy Household,Head,1954-04-23,3876,136 PARK AVE APT 19G,NEW YORK,NY,10128,,,,,
+C0029,Person,Michael,R,Kennedy,,,,,Kennedy Household,Spouse,1956-12-01,2590,136 PARK AVE APT 19G,NEW YORK,NY,10128,,,,Helen Kennedy (spouse) 100%,
+C0030,Person,Jonathan,G,Grady,,,,,Grady Household,Head,1949-03-04,5312,453 MAIN ST,SCARSDALE,NY,10583,,,,"Grady children, equal shares",
+C0031,Person,Anjali,E,Nakamura,,,,,Nakamura Household,Head,1979-12-26,7616,373 MAIN ST,SCARSDALE,NY,10583,,,,"Nakamura children, equal shares",
+C0032,Company,,,,,,,Nakamura Holdings LLC,Nakamura Household,Other,,,373 MAIN ST,SCARSDALE,NY,10583,,,Anjali Nakamura,,
+C0033,Person,Dorothy,H,Dunleavy,,,,,Dunleavy Household,Head,1950-07-20,8702,206 HUDSON ST APT 6B,NEW YORK,NY,10014,,,,Martin Dunleavy (spouse) 100%,"Call before any trades over 50,000."
+C0034,Person,Martin,D,Dunleavy,,,,,Dunleavy Household,Spouse,1949-02-03,0813,206 HUDSON ST APT 6B,NEW YORK,NY,10014,,,,,
+C0035,Trust,,,,,,,Dunleavy Family Trust,Dunleavy Household,Other,,,206 HUDSON ST APT 6B,NEW YORK,NY,10014,Dorothy Dunleavy; Martin Dunleavy,Y,,,
+C0036,Company,,,,,,,Dunleavy Capital LLC,Dunleavy Household,Other,,,206 HUDSON ST APT 6B,NEW YORK,NY,10014,,,,,
+C0037,Person,Jun,K,Holloway,,,,,Holloway Household,Head,1967-06-06,5210,14 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0038,Person,Miriam,R,Holloway,,,,,Holloway Household,Child,2003-09-07,3293,14 OCEAN BLVD,PALM BEACH,FL,33480,,,,,Interested in a tax-loss harvesting review.
+C0039,Person,Paul,A,Holloway,,,,,Holloway Household,Child,2011-02-06,3462,14 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0040,Person,Joan,C,Lau,,,,,Lau Household,Head,1960-07-14,6705,221 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0041,Person,Joseph,W,Lau,,,,,Lau Household,Spouse,1958-08-23,5933,221 AUSTIN ST,FOREST HILLS,NY,11375,,,,Joan Lau (spouse) 100%,
+C0042,Person,William,E,Lau,,,,,Lau Household,Child,2002-07-05,0119,221 AUSTIN ST,FOREST HILLS,NY,11375,,,,,Spouse handles the paperwork.
+C0043,Person,Stuart,A,Lau,,,,,Lau Household,Child,2009-06-25,0265,221 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0044,Person,Miriam,R,Delgado,,,,,Delgado Household,Head,1971-04-13,6361,401 CLINTON ST APT 6E,BROOKLYN,NY,11201,,,,William Delgado (spouse) 100%,
+C0045,Person,William,N,Delgado,,,Shapiro,,Delgado Household,Spouse,1983-01-15,4269,401 CLINTON ST APT 6E,BROOKLYN,NY,11201,,,,,Interested in a tax-loss harvesting review.
+C0046,Trust,,,,,,,Delgado Family Trust,Delgado Household,Other,,,401 CLINTON ST APT 6E,BROOKLYN,NY,11201,Miriam Delgado; William Delgado,Y,,,
+C0047,Person,Fatima,E,Kowalski,,,,,Kowalski Household,Head,1951-12-16,9254,387 E 86TH ST APT 11G,NEW YORK,NY,10028,,,,Wei Kowalski (spouse) 100%,
+C0048,Person,Wei,T,Kowalski,,,,,Kowalski Household,Spouse,1948-01-20,9969,387 E 86TH ST APT 11G,NEW YORK,NY,10028,,,,Fatima Kowalski (spouse) 100%,Retired in 2024; wants monthly income from the portfolio.
+C0049,Person,Frances,E,Dempsey,,,,,Dempsey Household,Head,1961-05-15,1035,199 W 72ND ST APT 20E,NEW YORK,NY,10023,,,,,
+C0050,Person,Wei,S,Dempsey,,,,,Dempsey Household,Spouse,1958-12-24,2089,199 W 72ND ST APT 20E,NEW YORK,NY,10023,,,,Frances Dempsey (spouse) 100%,
+C0051,Trust,,,,,,,Dempsey Family Trust,Dempsey Household,Other,,,199 W 72ND ST APT 20E,NEW YORK,NY,10023,Frances Dempsey; Wei Dempsey,Y,,,
+C0052,Company,,,,,,,Dempsey Partners LLC,Dempsey Household,Other,,,199 W 72ND ST APT 20E,NEW YORK,NY,10023,,,,,
+C0053,Person,Ben,C,Cheng,,,,,Cheng Household,Head,1954-11-18,8329,235 HUDSON ST APT 9B,NEW YORK,NY,10014,,,,,
+C0054,Person,Laura,B,Cheng,,,,,Cheng Household,Spouse,1950-02-22,3748,235 HUDSON ST APT 9B,NEW YORK,NY,10014,,,,Ben Cheng (spouse) 100%,"Call before any trades over 50,000."
+C0055,Person,Linda,L,Cheng,,,,,Cheng Household,Child,2013-07-20,0193,235 HUDSON ST APT 9B,NEW YORK,NY,10014,,,,,"Call before any trades over 50,000."
+C0056,Person,Claire,J,Galloway,,,,,Galloway Household,Head,1977-08-16,6355,348 AUSTIN ST,FOREST HILLS,NY,11375,,,,"Galloway children, equal shares",Daughter starting college next fall.
+C0057,Person,Stuart,S,Galloway,,,,,Galloway Household,Child,2013-04-17,4474,348 AUSTIN ST,FOREST HILLS,NY,11375,,,,,Spouse handles the paperwork.
+C0058,Person,Sylvia,T,Galloway,,,,,Galloway Household,Child,2010-02-22,1724,348 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0059,Person,Alexander,F,Xu,,,,,Xu Household,Head,1945-05-01,5130,98 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,"Xu children, equal shares",Daughter starting college next fall.
+C0060,Person,Leila,E,Walsh,,,,,Hurwitz Household,Head,1949-06-28,4924,221 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0061,Person,Hiroshi,M,Wolfe,,,,,Wolfe Household,Head,1960-01-16,1115,131 PARK AVE APT 21E,NEW YORK,NY,10128,,,,Patricia Wolfe (spouse) 100%,
+C0062,Person,Patricia,E,Wolfe,,,,,Wolfe Household,Spouse,1947-08-01,6287,131 PARK AVE APT 21E,NEW YORK,NY,10128,,,,,
+C0063,Trust,,,,,,,Wolfe Family Trust,Wolfe Household,Other,,,131 PARK AVE APT 21E,NEW YORK,NY,10128,Hiroshi Wolfe; Patricia Wolfe,Y,,,
+C0064,Person,Yuki,B,Navarro,,,,,Navarro Household,Head,1952-06-09,5707,94 E 86TH ST APT 29B,NEW YORK,NY,10028,,,,Mateo Navarro (spouse) 100%,
+C0065,Person,Mateo,H,Navarro,,,,,Navarro Household,Spouse,1962-04-19,9855,94 E 86TH ST APT 29B,NEW YORK,NY,10028,,,,Yuki Navarro (spouse) 100%,
+C0066,Person,Ruth,F,Palmer,,,,,Palmer Household,Head,1964-01-08,6807,204 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0067,Person,Andrew,K,Palmer,,,,,Palmer Household,Spouse,1964-09-12,6878,204 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Ruth Palmer (spouse) 100%,
+C0068,Trust,,,,,,,Palmer Family Trust,Palmer Household,Other,,,204 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,Y,,,
+C0069,Person,Tariq,R,Winslow,,,,,Winslow Household,Head,1965-10-09,2256,113 W 72ND ST APT 26E,NEW YORK,NY,10023,,,,Vivian Winslow (spouse) 100%,Retired in 2024; wants monthly income from the portfolio. IRA ending 6422 was inherited from Richard Winslow (died 2023).
+C0070,Person,Vivian,C,Winslow,,,,,Winslow Household,Spouse,1982-05-22,7374,113 W 72ND ST APT 26E,NEW YORK,NY,10023,,,,Tariq Winslow (spouse) 100%,
+C0071,Person,Evelyn,W,Sullivan,,,,,Sullivan Household,Head,1987-08-03,2275,464 PROSPECT PARK W APT 22E,BROOKLYN,NY,11215,,,,"Sullivan children, equal shares",
+C0072,Trust,,,,,,,Sullivan Family Trust,Sullivan Household,Other,,,464 PROSPECT PARK W APT 22E,BROOKLYN,NY,11215,Evelyn Sullivan,Y,,,
+C0073,Person,Sarah,J,Matsuda,,,,,Matsuda Household,Head,1949-11-14,1634,105 OCEAN BLVD,PALM BEACH,FL,33480,,,,Vincent Matsdua (spouse) 100%,
+C0074,Person,Vincent,G,Matsdua,,,,,Matsuda Household,Spouse,1960-11-14,5757,105 OCEAN BLVD,PALM BEACH,FL,33480,,,,,Retired in 2024; wants monthly income from the portfolio.
+C0075,Person,Isabel,C,Zimmerman,,,,,Zimmerman Household,Head,1948-02-13,5532,247 WASHINGTON ST APT 5C,HOBOKEN,NJ,07030,,,,,
+C0076,Person,Priya,H,Keller,,,,,Keller Household,Head,1967-07-28,3023,407 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,
+C0077,Person,Felix,G,Keller,,,,,Keller Household,Spouse,1964-01-14,4079,407 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Priya Keller (spouse) 100%,
+C0078,Person,David,H,Kraemr,,,,,Kramer Household,Head,1985-12-23,1321,11 RIVERSIDE DR APT 12A,NEW YORK,NY,10024,,,,,
+C0079,Person,Yuki,H,Kramer,,,,,Kramer Household,Spouse,1973-10-02,7381,11 RIVERSIDE DR APT 12A,NEW YORK,NY,10024,,,,,
+C0080,Person,Fatima,T,Thorne,,,,,Thorne Household,Head,1947-11-27,1030,189 AUSTIN ST,FOREST HILLS,NY,11375,,,,"Thorne children, equal shares",
+C0081,Company,,,,,,,Thorne Capital LLC,Thorne Household,Other,,,189 AUSTIN ST,FOREST HILLS,NY,11375,,,Fatima Thorne,,
+C0082,Person,Yuki,S,Zhou,,,,,Zhou Household,Head,1979-08-04,8864,74 AUSTIN ST,FOREST HILLS,NY,11375,,,,Walter Zhou (spouse) 100%,
+C0083,Person,Walter,W,Zhou,,,,,Zhou Household,Spouse,1982-10-25,3200,74 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0084,Trust,,,,,,,Zhou Family Trust,Zhou Household,Other,,,74 AUSTIN ST,FOREST HILLS,NY,11375,Yuki Zhou; Walter Zhou,Y,,,
+C0085,Person,Rebecca,G,Patel,,,,,Patel Household,Head,1946-09-08,6347,368 PROSPECT PARK W APT 28E,BROOKLYN,NY,11215,,,,Anthony Patel (spouse) 100%,
+C0086,Person,Anthony,S,Patel,,,,,Patel Household,Spouse,1945-03-04,4716,368 PROSPECT PARK W APT 28E,BROOKLYN,NY,11215,,,,Rebecca Patel (spouse) 100%,
+C0087,Person,David,S,Rafferty,,,,,Rafferty Household,Head,1976-01-27,7384,278 WASHINGTON ST APT 30F,HOBOKEN,NJ,07030,,,,,
+C0088,Person,Naomi,S,Rafferty,,,,,Rafferty Household,Spouse,1985-06-26,5797,278 WASHINGTON ST APT 30F,HOBOKEN,NJ,07030,,,,David Rafferty (spouse) 100%,
+C0089,Person,Jennifer,E,Murata,,,,,Murata Household,Head,1986-01-02,1968,309 ROUND HILL RD,GREENWICH,CT,06831,,,,Harold Murata (spouse) 100%,
+C0090,Person,Harold,W,Murata,,,,,Murata Household,Spouse,1980-12-10,8323,309 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0091,Person,Elizabeth,M,Murata,,,,,Murata Household,Child,2016-04-18,0031,309 ROUND HILL RD,GREENWICH,CT,06831,,,,,Prefers email for statements.
+C0092,Person,Amy,L,Forsythe,,,,,Forsythe Household,Head,1986-10-21,4698,149 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Vincent Forsythe (spouse) 100%,Retired in 2024; wants monthly income from the portfolio.
+C0093,Person,Vincent,P,Forsythe,,,,,Forsythe Household,Spouse,1965-04-14,3532,149 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Amy Forsythe (spouse) 100%,Daughter starting college next fall.
+C0094,Person,Nancy,E,Engel,,,,,Engel Household,Head,1946-08-20,1121,137 ROUND HILL RD,GREENWICH,CT,06831,,,,"Engel children, equal shares","Call before any trades over 50,000."
+C0095,Person,Andrew,S,Bnacroft,,,,,Bancroft Household,Head,1976-01-14,1591,324 E 86TH ST APT 5F,NEW YORK,NY,10028,,,,"Bancroft children, equal shares","Call before any trades over 50,000."
+C0096,Person,Joyce,F,Porter,,,,,Porter Household,Head,1982-11-02,5243,395 RIVERSIDE DR APT 14F,NEW YORK,NY,10024,,,,"Porter children, equal shares",
+C0097,Person,Deborah,N,Pierce,,,,,Pierce Household,Head,1969-10-04,0074,31 MAIN ST,SCARSDALE,NY,10583,,,,"Pierce children, equal shares",
+C0098,Person,Deborah,M,Pierce,,,,,Pierce Household,Child,2007-10-09,5734,31 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0099,Trust,,,,,,,Pierce Family Trust,Pierce Household,Other,,,31 MAIN ST,SCARSDALE,NY,10583,Deborah Pierce,Y,,,
+C0100,Person,Stuart,R,Haddad,,,,,Haddad Household,Head,1956-09-15,8241,297 MAIN ST,SCARSDALE,NY,10583,,,,Hannah Haddad (spouse) 100%,
+C0101,Person,Hannah,D,Haddad,,,,,Haddad Household,Spouse,1955-11-19,1243,297 MAIN ST,SCARSDALE,NY,10583,,,,Stuart Haddad (spouse) 100%,
+C0102,Person,Oliver,R,Ingarm,,,,,Ingram Household,Head,1956-02-22,5470,45 OCEAN BLVD,PALM BEACH,FL,33480,,,,Catherine Ingram (spouse) 100%,Retired in 2024; wants monthly income from the portfolio.
+C0103,Person,Catherine,K,Ingram,,,,,Ingram Household,Spouse,1948-12-27,6896,45 OCEAN BLVD,PALM BEACH,FL,33480,,,,Oliver Ingarm (spouse) 100%,IRA ending 3802 was inherited from Linda Ingram (died 2023).
+C0104,Person,Daniel,H,Calloawy,,,,,Calloway Household,Head,1952-12-25,1537,263 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0105,Person,Deborah,G,Calloway,,,Russo,,Calloway Household,Spouse,1951-05-20,4829,263 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Daniel Calloawy (spouse) 100%,
+C0106,Person,Lucia,K,Cohen,,,,,Cohen Household,Head,1961-01-05,0911,320 RIVERSIDE DR APT 8A,NEW YORK,NY,10024,,,,Luis Cohen (spouse) 100%,Annual review in March.
+C0107,Person,Luis,M,Cohen,,,,,Lillian Koenig Household,Head,1960-01-13,8014,320 RIVERSIDE DR APT 8A,NEW YORK,NY,10024,,,,Lucia Cohen (spouse) 100%,
+C0108,Person,Eric,M,McCarthy,,,,,McCarthy Household,Head,1947-05-07,1896,147 OCEAN BLVD,PALM BEACH,FL,33480,,,,Rosa McCarthy (spouse) 100%,Spouse handles the paperwork.
+C0109,Person,Rosa,N,McCarthy,,,,,McCarthy Household,Spouse,1951-05-22,3089,147 OCEAN BLVD,PALM BEACH,FL,33480,,,,Eric McCarthy (spouse) 100%,
+C0110,Person,Lillian,K,Pachceo,,,,,Pacheco Household,Head,1975-11-18,9612,29 HUDSON ST APT 15E,NEW YORK,NY,10014,,,,Wei Pacheco (spouse) 100%,
+C0111,Person,Wei,S,Pacheco,,,,,Pacheco Household,Spouse,1974-01-21,5991,29 HUDSON ST APT 15E,NEW YORK,NY,10014,,,,Lillian Pachceo (spouse) 100%,Interested in a tax-loss harvesting review.
+C0112,Person,Walter,G,Pacheco,,,,,Pacheco Household,Child,2005-05-08,1493,29 HUDSON ST APT 15E,NEW YORK,NY,10014,,,,,
+C0113,Person,Robert,M,Reyes,,,,,Reyes Household,Head,1949-04-17,0155,194 WASHINGTON ST APT 4D,HOBOKEN,NJ,07030,,,,,
+C0114,Person,Leila,R,Reyes,,,,,Reyes Household,Spouse,1962-07-03,5032,194 WASHINGTON ST APT 4D,HOBOKEN,NJ,07030,,,,Robert Reyes (spouse) 100%,
+C0115,Person,William,E,Jensen,,,,,Jensen Household,Head,1955-07-18,2835,353 W 72ND ST APT 18B,NEW YORK,NY,10023,,,,,
+C0116,Person,Elizabeth,G,Jankowski,,,,,Jankowski Household,Head,1954-02-27,7110,72 CLINTON ST APT 16G,BROOKLYN,NY,11201,,,,,Annual review in March.
+C0117,Person,Tom,M,Jankowski,,,,,Jankowski Household,Spouse,1953-12-12,6870,72 CLINTON ST APT 16G,BROOKLYN,NY,11201,,,,,
+C0118,Person,Vivian,A,Pruitt,,,,,Pruitt Household,Head,1973-10-08,4577,380 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0119,Person,Eric,M,Pruitt,,,,,Pruitt Household,Spouse,1970-05-19,9637,380 MAIN ST,SCARSDALE,NY,10583,,,,Vivian Pruitt (spouse) 100%,
+C0120,Person,Karen,B,Kagan,,,,,Kagan Household,Head,1986-05-25,0761,329 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0121,Person,Tony,W,Kagan,,,,,Kagan Household,Spouse,1986-05-04,8130,329 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Karen Kagan (spouse) 100%,
+C0122,Company,,,,,,,Kagan Holdings LLC,Kagan Household,Other,,,329 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,Karen Kagan,,
+C0123,Person,Nancy,L,Ostrowski,,,,,Ostrowski Household,Head,1956-07-26,4730,98 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0124,Person,Carlos,P,Ostrowski,,,,,Ostrowski Household,Spouse,1961-10-13,5601,98 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Nancy Ostrowski (spouse) 100%,
+C0125,Person,Henry,F,Quinn,,,,,Quinn Household,Head,1976-09-09,3289,391 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,
+C0127,Person,Matthew,T,Goldberg,,,,,Porter Household,Head,1957-04-04,7209,462 PROSPECT PARK W APT 16A,BROOKLYN,NY,11215,,,,,
+C0128,Person,Walter,T,Bennett,,,,,Bennett Household,Head,1974-12-10,1185,204 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0129,Person,Gloria,E,Bennett,,,,,Bennett Household,Spouse,1969-02-05,8025,204 AUSTIN ST,FOREST HILLS,NY,11375,,,,Walter Bennett (spouse) 100%,
+C0130,Person,Esther,T,Bennett,,,,,Bennett Household,Child,2004-05-06,7148,204 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0131,Person,Joseph,C,Bennett,,,,,Bennett Household,Child,2010-03-23,6391,204 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0132,Person,Christopher,W,Roche,,,,,Roche Household,Head,1945-08-14,7274,142 AUSTIN ST,FOREST HILLS,NY,11375,,,,Miriam Roche (spouse) 100%,Retired in 2024; wants monthly income from the portfolio.
+C0133,Person,Miriam,N,Roche,,,,,Roche Household,Spouse,1958-06-03,4267,142 AUSTIN ST,FOREST HILLS,NY,11375,,,,Christopher Roche (spouse) 100%,
+C0134,Trust,,,,,,,Roche Family Trust,Roche Household,Other,,,142 AUSTIN ST,FOREST HILLS,NY,11375,Christopher Roche; Miriam Roche,Y,,,
+C0135,Person,Julia,E,Petrov,,,,,Petrov Household,Head,1957-07-02,9135,425 WASHINGTON ST APT 25E,HOBOKEN,NJ,07030,,,,,
+C0136,Person,Evelyn,F,Landry,,,,,Landry Household,Head,1949-06-02,1594,480 PROSPECT PARK W APT 19E,BROOKLYN,NY,11215,,,,Gregory Landry (spouse) 100%,
+C0137,Person,Gregory,A,Landry,,,,,Landry Household,Spouse,1953-06-15,6772,480 PROSPECT PARK W APT 19E,BROOKLYN,NY,11215,,,,Evelyn Landry (spouse) 100%,
+C0138,Person,Lillian,L,Doherty,,,,,Doherty Household,Head,1945-06-13,0774,194 WASHINGTON ST APT 6B,HOBOKEN,NJ,07030,,,,"Doherty children, equal shares",Interested in a tax-loss harvesting review.
+C0139,Person,Jennifer,E,Rao,,,,,Rao Household,Head,1970-05-21,5317,142 PARK AVE APT 15G,NEW YORK,NY,10128,,,,,
+C0140,Person,David,A,Rao,,,,,Rao Household,Spouse,1975-10-23,9213,142 PARK AVE APT 15G,NEW YORK,NY,10128,,,,Jennifer Rao (spouse) 100%,Prefers email for statements. IRA ending 9538 was inherited from Hiroshi Rao (died 2023).
+C0141,Person,Samuel,R,Lerner,,,,,Lerner Household,Head,1974-09-27,1818,333 MAIN ST,SCARSDALE,NY,10583,,,,Naomi Lerner (spouse) 100%,
+C0142,Person,Naomi,K,Lerner,,,,,Lerner Household,Spouse,1985-10-08,6521,333 MAIN ST,SCARSDALE,NY,10583,,,,,Daughter starting college next fall.
+C0143,Person,Diane,H,Vance,,,,,Vance Household,Head,1986-01-17,8769,354 OCEAN BLVD,PALM BEACH,FL,33480,,,,Omar Vance (spouse) 100%,
+C0144,Person,Omar,K,Vance,,,,,Vance Household,Spouse,1968-04-14,5712,354 OCEAN BLVD,PALM BEACH,FL,33480,,,,Diane Vance (spouse) 100%,
+C0145,Trust,,,,,,,Vance Family Trust,Vance Household,Other,,,354 OCEAN BLVD,PALM BEACH,FL,33480,,Y,,,
+C0146,Person,Rebecca,R,Kaplan,,,,,Kaplan Household,Head,1971-06-14,9356,405 PARK AVE APT 24D,NEW YORK,NY,10128,,,,Richard Kaplan (spouse) 100%,Retired in 2024; wants monthly income from the portfolio.
+C0147,Person,Richard,G,Kaplan,,,,,Kaplan Household,Spouse,1986-04-20,5902,405 PARK AVE APT 24D,NEW YORK,NY,10128,,,,Rebecca Kaplan (spouse) 100%,Prefers email for statements.
+C0148,Person,Benjamin,M,Saito,,,,,Saito Household,Head,1981-02-21,7864,202 PARK AVE APT 7A,NEW YORK,NY,10128,,,,,
+C0149,Person,Mei,A,Saito,,,Burke,,Saito Household,Spouse,1986-01-03,8141,202 PARK AVE APT 7A,NEW YORK,NY,10128,,,,Benjamin Saito (spouse) 100%,
+C0150,Person,Simon,G,Saito,,,,,Saito Household,Child,2002-12-17,7618,202 PARK AVE APT 7A,NEW YORK,NY,10128,,,,,
+C0151,Person,Oliver,E,Saito,,,,,Saito Household,Child,2015-03-19,1346,202 PARK AVE APT 7A,NEW YORK,NY,10128,,,,,
+C0152,Company,,,,,,,Saito Partners LLC,Saito Household,Other,,,202 PARK AVE APT 7A,NEW YORK,NY,10128,,,Benjamin Saito,,
+C0153,Person,Anna,B,Drummond,,,,,Drummond Household,Head,1946-02-15,6313,109 WASHINGTON ST APT 27A,HOBOKEN,NJ,07030,,,,"Drummond children, equal shares",
+C0154,Trust,,,,,,,Drummond Family Trust,Drummond Household,Other,,,109 WASHINGTON ST APT 27A,HOBOKEN,NJ,07030,Anna Drummond,Y,,,
+C0155,Person,Rosa,G,Hruwitz,,,,,Hurwitz Household,Head,1959-10-15,1603,16 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0156,Person,Gregory,R,Pellegrnio,,,,,Pellegrino Household,Head,1958-01-22,2649,454 E 86TH ST APT 16C,NEW YORK,NY,10028,,,,Margaret Pellegrino (spouse) 100%,
+C0157,Person,Margaret,B,Pellegrino,,,,,Pellegrino Household,Spouse,1957-03-05,8425,454 E 86TH ST APT 16C,NEW YORK,NY,10028,,,,Gregory Pellegrnio (spouse) 100%,
+C0158,Person,Christopher,A,Abrams,,,,,Abrams Household,Head,1988-12-03,7628,453 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,Annual review in March.
+C0159,Person,Linda,F,Abrams,,,,,Abrams Household,Spouse,1980-05-07,4659,453 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Christopher Abrams (spouse) 100%,
+C0160,Trust,,,,,,,Abrams Family Trust,Abrams Household,Other,,,453 MAMARONECK AVE,WHITE PLAINS,NY,10605,,Y,,,
+C0161,Person,Ingrid,J,Barlow,,,,,Barlow Household,Head,1976-12-12,3138,277 WASHINGTON ST APT 5A,HOBOKEN,NJ,07030,,,,,
+C0162,Person,Samuel,L,Barlow,,,,,Barlow Household,Spouse,1973-07-20,1086,277 WASHINGTON ST APT 5A,HOBOKEN,NJ,07030,,,,,
+C0163,Person,David,N,Barlow,,,,,Barlow Household,Child,2002-03-22,6570,277 WASHINGTON ST APT 5A,HOBOKEN,NJ,07030,,,,,
+C0164,Person,John,L,Barlow,,,,,Barlow Household,Child,2003-12-28,3976,277 WASHINGTON ST APT 5A,HOBOKEN,NJ,07030,,,,,
+C0165,Trust,,,,,,,Barlow Family Trust,Barlow Household,Other,,,277 WASHINGTON ST APT 5A,HOBOKEN,NJ,07030,Ingrid Barlow; Samuel Barlow,Y,,,
+C0166,Person,Joseph,F,Ibarra,,,,,Ibarra Household,Head,1955-02-15,2867,166 E 86TH ST APT 7G,NEW YORK,NY,10028,,,,Jennifer Ibarra (spouse) 100%,
+C0167,Person,Jennifer,W,Ibarra,,,,,Ibarra Household,Spouse,1962-01-19,0768,166 E 86TH ST APT 7G,NEW YORK,NY,10028,,,,Joseph Ibarra (spouse) 100%,
+C0168,Person,Howard,A,Lachance,,,,,Lachance Household,Head,1957-10-15,8941,333 E 86TH ST APT 7F,NEW YORK,NY,10028,,,,Ruth Lachance (spouse) 100%,
+C0169,Person,Ruth,B,Lachance,,,,,Lachance Household,Spouse,1961-07-16,1983,333 E 86TH ST APT 7F,NEW YORK,NY,10028,,,,,"Call before any trades over 50,000."
+C0170,Person,Jonathan,F,Tanaka,,,,,Tanaka Household,Head,1962-11-18,1235,366 CLINTON ST APT 10G,BROOKLYN,NY,11201,,,,Monica Tanaka (spouse) 100%,
+C0171,Person,Monica,N,Tanaka,,,,,Tanaka Household,Spouse,1962-01-28,4357,366 CLINTON ST APT 10G,BROOKLYN,NY,11201,,,,Jonathan Tanaka (spouse) 100%,Retired in 2024; wants monthly income from the portfolio.
+C0172,Person,Oliver,R,Tanaka,,,,,Tanaka Household,Child,2008-01-08,1522,366 CLINTON ST APT 10G,BROOKLYN,NY,11201,,,,,Prefers email for statements.
+C0173,Person,Carmen,L,Ueda,,,,,Ueda Household,Head,1967-08-24,5144,381 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,Annual review in March.
+C0174,Person,Tony,J,Ueda,,,,,Ueda Household,Spouse,1971-07-11,2537,381 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Carmen Ueda (spouse) 100%,
+C0175,Person,Evelyn,G,Vasquez,,,,,Vasquez Household,Head,1955-07-06,9555,367 ROUND HILL RD,GREENWICH,CT,06831,,,,Harold Vasquez (spouse) 100%,"Call before any trades over 50,000."
+C0176,Person,Harold,P,Vasquez,,,,,Vasquez Household,Spouse,1961-10-25,6835,367 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0177,Person,Marilyn,L,Yamamoto,,,,,Yamamoto Household,Head,1956-03-21,0575,20 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,IRA ending 7160 was inherited from Joseph Yamamoto (died 2023).
+C0178,Person,Kevin,R,Yamamoto,,,,,Yamamoto Household,Spouse,1955-04-28,6648,20 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0179,Person,Vivian,D,Fitzgerald,,,,,Fitzgerald Household,Head,1965-11-03,0908,29 ROUND HILL RD,GREENWICH,CT,06831,,,,Felix Fitzgerald (spouse) 100%,
+C0180,Person,Felix,E,Fitzgerald,,,,,Fitzgerald Household,Spouse,1964-01-22,5361,29 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0181,Person,Priya,D,Fitzgerald,,,,,Fitzgerald Household,Child,2017-05-12,0984,29 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0182,Person,Alice,A,Fitzgerald,,,,,Fitzgerald Household,Child,2017-03-26,5920,29 ROUND HILL RD,GREENWICH,CT,06831,,,,,Daughter starting college next fall.
+C0183,Trust,,,,,,,Fitzgerald Family Trust,Fitzgerald Household,Other,,,29 ROUND HILL RD,GREENWICH,CT,06831,Vivian Fitzgerald; Felix Fitzgerald,Y,,,
+C0184,Person,Hannah,P,Archer,,,,,Archer Household,Head,1969-02-12,4497,305 HUDSON ST APT 18D,NEW YORK,NY,10014,,,,,Annual review in March.
+C0185,Person,Joseph,F,Archer,,,,,Archer Household,Spouse,1987-11-20,6002,305 HUDSON ST APT 18D,NEW YORK,NY,10014,,,,Hannah Archer (spouse) 100%,Spouse handles the paperwork.
+C0186,Person,Rachel,T,Bose,,,,,Bose Household,Head,1976-11-15,2755,12 PROSPECT PARK W APT 18G,BROOKLYN,NY,11215,,,,Leonard Bose (spouse) 100%,Retired in 2024; wants monthly income from the portfolio.
+C0187,Person,Leonard,A,Bose,,,,,Bose Household,Spouse,1969-12-18,2741,12 PROSPECT PARK W APT 18G,BROOKLYN,NY,11215,,,,,
+C0188,Person,Sylvia,J,Bose,,,,,Bose Household,Child,2012-11-22,9099,12 PROSPECT PARK W APT 18G,BROOKLYN,NY,11215,,,,,
+C0189,Trust,,,,,,,Bose Family Trust,Bose Household,Other,,,12 PROSPECT PARK W APT 18G,BROOKLYN,NY,11215,Rachel Bose; Leonard Bose,Y,,,
+C0190,Person,Carlos,C,Esposito,,,,,Esposito Household,Head,1974-02-18,0651,59 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Irene Esposito (spouse) 100%,
+C0191,Person,Irene,G,Esposito,,,,,Esposito Household,Spouse,1969-10-20,2399,59 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0192,Person,Christopher,A,Hendricks,,,,,Hendricks Household,Head,1945-12-14,8955,43 CLINTON ST APT 21D,BROOKLYN,NY,11201,,,,Lucia Hendricks (spouse) 100%,
+C0193,Person,Lucia,C,Hendricks,,,,,Hendricks Household,Spouse,1956-05-18,8209,43 CLINTON ST APT 21D,BROOKLYN,NY,11201,,,,Christopher Hendricks (spouse) 100%,
+C0194,Person,Lisa,G,Hayashi,,,,,Hayashi Household,Head,1951-08-09,4911,206 HUDSON ST APT 23B,NEW YORK,NY,10014,,,,,
+C0195,Person,Luis,J,Hayashi,,,,,Hayashi Household,Spouse,1956-08-23,0152,206 HUDSON ST APT 23B,NEW YORK,NY,10014,,,,Lisa Hayashi (spouse) 100%,Annual review in March.
+C0196,Person,Kevin,P,Molina,,,,,Molina Household,Head,1985-12-08,2283,421 CLINTON ST APT 2E,BROOKLYN,NY,11201,,,,,Daughter starting college next fall.
+C0197,Person,Dorothy,E,Molina,,,Stein,,Molina Household,Spouse,1981-06-23,4194,421 CLINTON ST APT 2E,BROOKLYN,NY,11201,,,,Kevin Molina (spouse) 100%,Interested in a tax-loss harvesting review.
+C0198,Person,Paul,R,Seidel,,,,,Seidel Household,Head,1957-08-22,5176,158 CLINTON ST APT 12C,BROOKLYN,NY,11201,,,,,IRA ending 1523 was inherited from Yuki Seidel (died 2023).
+C0199,Person,Laura,A,Seidel,,,,,Seidel Household,Spouse,1962-03-02,1039,158 CLINTON ST APT 12C,BROOKLYN,NY,11201,,,,,
+C0200,Person,Susan,C,Sandoval,,,,,Sandoval Household,Head,1947-10-17,4773,21 MAIN ST,SCARSDALE,NY,10583,,,,Raymond Sandoval (spouse) 100%,
+C0201,Person,Raymond,B,Sandoval,,,,,Sandoval Household,Spouse,1952-01-05,4215,21 MAIN ST,SCARSDALE,NY,10583,,,,Susan Sandoval (spouse) 100%,
+C0202,Person,Patricia,J,Marsh,,,,,Marsh Household,Head,1984-03-17,5794,378 HUDSON ST APT 18C,NEW YORK,NY,10014,,,,William Marsh (spouse) 100%,Retired in 2024; wants monthly income from the portfolio. IRA ending 5729 was inherited from Joan Marsh (died 2023).
+C0203,Person,William,R,Marsh,,,,,Marsh Household,Spouse,1983-04-11,3252,378 HUDSON ST APT 18C,NEW YORK,NY,10014,,,,Patricia Marsh (spouse) 100%,
+C0204,Person,Joan,T,Park,,,,,Park Household,Head,1971-02-02,2406,375 ROUND HILL RD,GREENWICH,CT,06831,,,,David Park (spouse) 100%,Interested in a tax-loss harvesting review.
+C0205,Person,David,T,Park,,,,,Park Household,Spouse,1986-02-17,1402,375 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0206,Person,William,H,Steiner,,,,,Steiner Household,Head,1948-10-23,9114,244 MAIN ST,SCARSDALE,NY,10583,,,,Margaret Steiner (spouse) 100%,Annual review in March.
+C0207,Person,Margaret,R,Steiner,,,,,Steiner Household,Spouse,1954-03-07,7666,244 MAIN ST,SCARSDALE,NY,10583,,,,William Steiner (spouse) 100%,
+C0208,Person,Karen,A,Welxer,,,,,Wexler Household,Head,1958-09-10,9278,285 AUSTIN ST,FOREST HILLS,NY,11375,,,,Gerald Wexler (spouse) 100%,
+C0209,Person,Gerald,W,Wexler,,,Stein,,Wexler Household,Spouse,1945-12-01,2056,285 AUSTIN ST,FOREST HILLS,NY,11375,,,,Karen Welxer (spouse) 100%,
+C0210,Person,Grace,A,Everett,,,,,Everett Household,Head,1973-05-28,4824,165 WASHINGTON ST APT 21C,HOBOKEN,NJ,07030,,,,Edward Everett (spouse) 100%,
+C0211,Person,Edward,B,Everett,,,,,Everett Household,Spouse,1964-10-24,3306,165 WASHINGTON ST APT 21C,HOBOKEN,NJ,07030,,,,Grace Everett (spouse) 100%,
+C0212,Person,Ellen,G,Jansen,,,,,Jansen Household,Head,1950-03-24,6165,23 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0213,Person,John,C,Jansen,,,,,Jansen Household,Spouse,1961-04-18,7975,23 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,Interested in a tax-loss harvesting review.
+C0214,Person,Monica,C,Trevino,,,,,Trevino Household,Head,1959-04-16,7480,338 PROSPECT PARK W APT 17E,BROOKLYN,NY,11215,,,,,
+C0215,Person,Joseph,T,Hoffman,,,,,Hoffman Household,Head,1985-01-09,2866,405 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Hannah Hoffman (spouse) 100%,
+C0216,Person,Hannah,A,Hoffman,,,,,Hoffman Household,Spouse,1965-02-14,7307,405 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,
+C0217,Person,Frank,H,Dalton,,,,,Dalton Household,Head,1946-10-13,4445,430 OCEAN BLVD,PALM BEACH,FL,33480,,,,Irene Dalton (spouse) 100%,
+C0218,Person,Irene,M,Dalton,,,,,Dalton Household,Spouse,1946-05-07,8081,430 OCEAN BLVD,PALM BEACH,FL,33480,,,,Frank Dalton (spouse) 100%,
+C0219,Person,Theodore,K,Novak,,,,,Novak Household,Head,1963-11-23,0212,96 PARK AVE APT 10E,NEW YORK,NY,10128,,,,,
+C0220,Person,Judith,A,Novak,,,,,Novak Household,Spouse,1971-05-22,3333,96 PARK AVE APT 10E,NEW YORK,NY,10128,,,,Theodore Novak (spouse) 100%,
+C0221,Person,Kenji,C,Varga,,,,,Harrington Household,Head,1959-05-03,6134,119 E 86TH ST APT 19B,NEW YORK,NY,10028,,,,Nancy Varga (spouse) 100%,
+C0222,Person,Nancy,G,Varga,,,,,Nancy Varga Household,Head,1952-08-24,1405,119 E 86TH ST APT 19B,NEW YORK,NY,10028,,,,,Spouse handles the paperwork.
+C0223,Person,Christopher,P,Albright,,,,,Albright Household,Head,1979-10-02,6318,189 WASHINGTON ST APT 9A,HOBOKEN,NJ,07030,,,,"Albright children, equal shares",
+C0224,Person,Ellen,W,Madden,,,,,Madden Household,Head,1946-05-02,4098,149 E 86TH ST APT 22C,NEW YORK,NY,10028,,,,,
+C0225,Person,Robert,K,Madden,,,,,Madden Household,Spouse,1959-10-20,7740,149 E 86TH ST APT 22C,NEW YORK,NY,10028,,,,Ellen Madden (spouse) 100%,"Call before any trades over 50,000."
+C0226,Person,Lucas,B,Jacobs,,,,,Jacobs Household,Head,1982-09-11,1773,436 PARK AVE APT 25D,NEW YORK,NY,10128,,,,,
+C0227,Person,Alice,A,Jacobs,,,,,Alice Jacobs Household,Head,1978-12-15,5023,436 PARK AVE APT 25D,NEW YORK,NY,10128,,,,,
+C0228,Person,Barbara,S,Jacobs,,,,,Jacobs Household,Child,2017-02-23,8236,436 PARK AVE APT 25D,NEW YORK,NY,10128,,,,,
+C0229,Person,Patricia,S,Jacobs,,,,,Jacobs Household,Child,2013-09-12,5889,436 PARK AVE APT 25D,NEW YORK,NY,10128,,,,,
+C0230,Person,Diane,S,Ellison,,,,,Ellison Household,Head,1959-11-26,1835,331 PARK AVE APT 6G,NEW YORK,NY,10128,,,,Neil Ellison (spouse) 100%,
+C0232,Person,Nancy,F,Fjuita,,,,,Fujita Household,Head,1958-11-23,4259,59 WASHINGTON ST APT 29G,HOBOKEN,NJ,07030,,,,"Fujita children, equal shares",
+C0233,Person,Nancy,F,Nalder,,,,,Nadler Household,Head,1972-06-21,3378,444 AUSTIN ST,FOREST HILLS,NY,11375,,,,,Daughter starting college next fall.
+C0234,Person,Gerald,B,Nadler,,,,,Nadler Household,Spouse,1966-05-18,1406,444 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0235,Person,Felix,A,Nadler,,,,,Nadler Household,Child,2009-04-10,7059,444 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0236,Person,Gerald,B,Fischer,,,,,Fischer Household,Head,1946-09-19,2625,173 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0237,Person,Wei,A,Strand,,,,,Strand Household,Head,1949-11-11,5566,439 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Ellen Strand (spouse) 100%,
+C0238,Person,Ellen,K,Strand,,,,,Strand Household,Spouse,1962-04-24,9525,439 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Wei Strand (spouse) 100%,
+C0239,Person,Karen,T,Strand,,,,,Strand Household,Child,2012-05-25,7428,439 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,
+C0240,Person,Sarah,K,Volokv,,,,,Volkov Household,Head,1955-02-06,7779,185 PROSPECT PARK W APT 15G,BROOKLYN,NY,11215,,,,Theodore Volkov (spouse) 100%,
+C0241,Person,Theodore,S,Volkov,,,,,Volkov Household,Spouse,1961-02-20,6778,185 PROSPECT PARK W APT 15G,BROOKLYN,NY,11215,,,,Sarah Volokv (spouse) 100%,
+C0242,Person,Susan,H,Salazar,,,,,Salazar Household,Head,1946-05-03,6646,143 MAIN ST,SCARSDALE,NY,10583,,,,,Retired in 2024; wants monthly income from the portfolio.
+C0243,Person,Dennis,H,Salazar,,,,,Salazar Household,Spouse,1946-08-08,5903,143 MAIN ST,SCARSDALE,NY,10583,,,,,Interested in a tax-loss harvesting review.
+C0244,Person,Christopher,G,Silva,,,,,Silva Household,Head,1945-07-17,4772,365 WASHINGTON ST APT 22G,HOBOKEN,NJ,07030,,,,Esther Silva (spouse) 100%,Prefers email for statements.
+C0245,Person,Esther,C,Silva,,,,,Silva Household,Spouse,1948-10-04,8138,365 WASHINGTON ST APT 22G,HOBOKEN,NJ,07030,,,,,
+C0246,Person,Laura,M,Lefebvre,,,,,Lefebvre Household,Head,1947-07-22,5281,181 PROSPECT PARK W APT 14F,BROOKLYN,NY,11215,,,,,
+C0247,Person,Frank,S,Lefebvre,,,,,Lefebvre Household,Spouse,1957-10-13,7450,181 PROSPECT PARK W APT 14F,BROOKLYN,NY,11215,,,,,
+C0248,Person,Leila,C,Markowitz,,,,,Markowitz Household,Head,1955-08-15,3281,70 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0249,Person,Wei,N,Markowitz,,,,,Markowitz Household,Spouse,1956-07-12,9451,70 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Leila Markowitz (spouse) 100%,
+C0250,Person,Oliver,B,Khoury,,,,,Khoury Household,Head,1950-08-01,8889,346 W 72ND ST APT 9F,NEW YORK,NY,10023,,,,"Khoury children, equal shares",
+C0251,Person,Esther,R,Khoury,,,,,Khoury Household,Child,2016-11-04,2053,346 W 72ND ST APT 9F,NEW YORK,NY,10023,,,,,Retired in 2024; wants monthly income from the portfolio.
+C0252,Person,Anthony,R,Khoury,,,,,Khoury Household,Child,2011-05-27,4686,346 W 72ND ST APT 9F,NEW YORK,NY,10023,,,,,
+C0253,Person,Marcus,A,Shah,,,,,Shah Household,Head,1952-08-10,7399,20 CLINTON ST APT 17D,BROOKLYN,NY,11201,,,,,
+C0254,Person,Ingrid,E,Menedl,,,,,Mendel Household,Head,1954-01-19,4814,392 OCEAN BLVD,PALM BEACH,FL,33480,,,,"Mendel children, equal shares",
+C0255,Person,Robert,J,Lund,,,,,Lund Household,Head,1957-11-15,3840,281 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,"Lund children, equal shares",Prefers email for statements.
+C0256,Person,Carlos,W,Lund,,,,,Lund Household,Child,2008-07-05,6191,281 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,Interested in a tax-loss harvesting review.
+C0257,Person,Carmen,A,Lund,,,,,Lund Household,Child,2018-04-08,6029,281 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,Retired in 2024; wants monthly income from the portfolio.
+C0258,Person,Peggy,J,Olsen,,,,,Olsen Household,Head,1947-05-15,2207,408 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,Interested in a tax-loss harvesting review.
+C0259,Person,Joseph,J,Olsen,,,,,Olsen Household,Spouse,1946-02-27,0720,408 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Peggy Olsen (spouse) 100%,IRA ending 5415 was inherited from Sylvia Olsen (died 2023).
+C0260,Person,Diane,N,Morrow,,,,,Morrow Household,Head,1966-10-01,3786,187 PARK AVE APT 14C,NEW YORK,NY,10128,,,,,
+C0261,Person,Nicholas,F,Brandt,,,,,Brandt Household,Head,1975-12-18,4757,339 W 72ND ST APT 11A,NEW YORK,NY,10023,,,,,"Call before any trades over 50,000."
+C0262,Person,Vivian,H,Brandt,,,,,Brandt Household,Spouse,1980-09-21,7368,339 W 72ND ST APT 11A,NEW YORK,NY,10023,,,,Nicholas Brandt (spouse) 100%,
+C0263,Person,Oliver,L,Brandt,,,,,Brandt Household,Child,2015-10-17,2563,339 W 72ND ST APT 11A,NEW YORK,NY,10023,,,,,Daughter starting college next fall.
+C0264,Person,Luis,G,Montague,,,,,Montague Household,Head,1953-04-11,4266,409 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Irene Montague (spouse) 100%,
+C0265,Person,Irene,S,Montague,,,,,Montague Household,Spouse,1947-02-16,5547,409 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Luis Montague (spouse) 100%,
+C0266,Person,Thomas,C,Meyer,,,,,Meyer Household,Head,1965-03-06,9721,330 PARK AVE APT 6E,NEW YORK,NY,10128,,,,Priya Meyer (spouse) 100%,
+C0267,Person,Priya,P,Meyer,,,,,Meyer Household,Spouse,1983-11-11,7972,330 PARK AVE APT 6E,NEW YORK,NY,10128,,,,,
+C0268,Person,David,N,Falkner,,,,,Falkner Household,Head,1986-01-04,3676,292 PROSPECT PARK W APT 6G,BROOKLYN,NY,11215,,,,"Falkner children, equal shares",Retired in 2024; wants monthly income from the portfolio.
+C0269,Person,Sarah,R,Schaefer,,,,,Schaefer Household,Head,1950-11-11,4057,99 MAIN ST,SCARSDALE,NY,10583,,,,Luis Schaefer (spouse) 100%,
+C0270,Person,Luis,N,Schaefer,,,,,Schaefer Household,Spouse,1947-10-19,7481,99 MAIN ST,SCARSDALE,NY,10583,,,,Sarah Schaefer (spouse) 100%,
+C0271,Person,Simon,K,Costa,,,,,Costa Household,Head,1964-04-27,4503,62 PROSPECT PARK W APT 29A,BROOKLYN,NY,11215,,,,"Costa children, equal shares",
+C0272,Person,Laura,B,Kumar,,,,,Kumar Household,Head,1963-03-18,5125,37 MAIN ST,SCARSDALE,NY,10583,,,,Gerald Kumar (spouse) 100%,
+C0273,Person,Gerald,D,Kumar,,,,,Kumar Household,Spouse,1977-09-17,2119,37 MAIN ST,SCARSDALE,NY,10583,,,,Laura Kumar (spouse) 100%,
+C0274,Person,Kenji,B,Kumar,,,,,Kumar Household,Child,2013-05-07,8263,37 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0275,Person,Diane,D,Fleming,,,,,Fleming Household,Head,1955-05-15,6966,238 AUSTIN ST,FOREST HILLS,NY,11375,,,,"Fleming children, equal shares",Retired in 2024; wants monthly income from the portfolio.
+C0276,Person,Nicholas,J,Fleming,,,,,Fleming Household,Child,2015-07-09,3276,238 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0277,Person,Monica,K,Fleming,,,,,Fleming Household,Child,2019-07-12,4290,238 AUSTIN ST,FOREST HILLS,NY,11375,,,,,Retired in 2024; wants monthly income from the portfolio.
+C0278,Person,Patricia,B,Travers,,,,,Travers Household,Head,1953-08-07,5775,304 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0279,Person,Lucas,H,Travers,,,,,Travers Household,Spouse,1952-07-17,4420,304 AUSTIN ST,FOREST HILLS,NY,11375,,,,Patricia Travers (spouse) 100%,
+C0280,Person,Linda,G,Medina,,,,,Medina Household,Head,1985-02-08,2402,207 E 86TH ST APT 11B,NEW YORK,NY,10028,,,,"Medina children, equal shares",Daughter starting college next fall.
+C0281,Person,Mateo,A,Ashworth,,,,,Ashworth Household,Head,1966-09-05,9902,198 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0282,Person,Barbara,N,Ashworth,,,,,Ashworth Household,Spouse,1971-10-03,5281,198 OCEAN BLVD,PALM BEACH,FL,33480,,,,Mateo Ashworth (spouse) 100%,
+C0283,Person,Diane,T,Ashworth,,,,,Ashworth Household,Child,2012-07-16,5482,198 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0284,Person,Ingrid,R,Scahs,,,,,Sachs Household,Head,1955-06-09,8707,125 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Omar Sachs (spouse) 100%,
+C0285,Person,Omar,E,Sachs,,,,,Sachs Household,Spouse,1961-10-10,0232,125 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Ingrid Scahs (spouse) 100%,Interested in a tax-loss harvesting review.
+C0286,Person,Linda,R,Sachs,,,,,Sachs Household,Child,2018-04-20,6375,125 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,
+C0287,Person,Marilyn,D,Joshi,,,,,Joshi Household,Head,1977-11-02,7254,159 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0288,Person,Paul,M,Amesl,,,,,Amsel Household,Head,1958-12-11,9651,413 HUDSON ST APT 13C,NEW YORK,NY,10014,,,,,
+C0289,Person,Naomi,W,Amsel,,,,,Amsel Household,Spouse,1962-09-26,6654,413 HUDSON ST APT 13C,NEW YORK,NY,10014,,,,Paul Amesl (spouse) 100%,
+C0290,Person,Helen,C,Amsel,,,,,Amsel Household,Child,2013-12-17,2510,413 HUDSON ST APT 13C,NEW YORK,NY,10014,,,,,
+C0291,Person,Charles,D,Amsel,,,,,Amsel Household,Child,2010-01-19,5299,413 HUDSON ST APT 13C,NEW YORK,NY,10014,,,,,
+C0292,Person,Alice,G,Calderon,,,,,Calderon Household,Head,1986-02-18,2799,185 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Leonard Calderon (spouse) 100%,
+C0293,Person,Leonard,G,Calderon,,,,,Calderon Household,Spouse,1971-09-18,7860,185 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,Prefers email for statements.
+C0294,Person,Catherine,W,Stanhope,,,,,Stanhope Household,Head,1970-11-01,3412,317 CLINTON ST APT 26C,BROOKLYN,NY,11201,,,,Martin Stanhope (spouse) 100%,
+C0295,Person,Martin,F,Stanhope,,,,,Stanhope Household,Spouse,1988-12-09,7860,317 CLINTON ST APT 26C,BROOKLYN,NY,11201,,,,Catherine Stanhope (spouse) 100%,
+C0296,Person,Rachel,W,Oduya,,,,,Oduya Household,Head,1974-09-13,8930,274 ROUND HILL RD,GREENWICH,CT,06831,,,,Luis Oduya (spouse) 100%,
+C0297,Person,Luis,G,Oduya,,,,,Oduya Household,Spouse,1969-11-08,2917,274 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0298,Person,Howard,L,Oduya,,,,,Oduya Household,Child,2015-10-07,6055,274 ROUND HILL RD,GREENWICH,CT,06831,,,,,Annual review in March.
+C0299,Person,Monica,A,Oduya,,,,,Oduya Household,Child,2004-04-08,1415,274 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0300,Person,John,J,Brody,,,,,Brody Household,Head,1987-06-10,3243,421 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0301,Person,Teresa,M,Brody,,,,,Brody Household,Spouse,1970-03-22,2100,421 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0302,Person,Susan,M,Brody,,,,,Brody Household,Child,2008-12-28,6050,421 OCEAN BLVD,PALM BEACH,FL,33480,,,,,Annual review in March.
+C0303,Person,Marcus,T,Zeller,,,,,Zeller Household,Head,1948-02-05,3902,432 W 72ND ST APT 28F,NEW YORK,NY,10023,,,,Amy Zeller (spouse) 100%,
+C0304,Person,Amy,A,Zeller,,,,,Zeller Household,Spouse,1950-12-22,4267,432 W 72ND ST APT 28F,NEW YORK,NY,10023,,,,,Interested in a tax-loss harvesting review.
+C0305,Person,Steven,M,Crane,,,,,Crane Household,Head,1970-05-11,4741,344 WASHINGTON ST APT 4D,HOBOKEN,NJ,07030,,,,Ingrid Crane (spouse) 100%,IRA ending 2264 was inherited from Diane Crane (died 2023).
+C0306,Person,Ingrid,N,Crane,,,Stein,,Crane Household,Spouse,1978-10-22,0038,344 WASHINGTON ST APT 4D,HOBOKEN,NJ,07030,,,,,
+C0307,Person,Adrian,C,Caruso,,,,,Caruso Household,Head,1987-05-23,2910,221 OCEAN BLVD,PALM BEACH,FL,33480,,,,,Prefers email for statements.
+C0308,Person,Sofia,S,Shcultz,,,,,Schultz Household,Head,1969-08-22,0760,456 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Oliver Schultz (spouse) 100%,Interested in a tax-loss harvesting review.
+C0309,Person,Oliver,B,Schultz,,,,,Schultz Household,Spouse,1977-05-18,7389,456 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Sofia Shcultz (spouse) 100%,
+C0310,Person,Theodore,K,Schultz,,,,,Schultz Household,Child,2007-07-06,9409,456 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,
+C0311,Person,Frank,H,Kalra,,,,,Kalra Household,Head,1972-02-21,5765,77 W 72ND ST APT 14E,NEW YORK,NY,10023,,,,Monica Kalra (spouse) 100%,Prefers email for statements.
+C0312,Person,Monica,W,Kalra,,,,,Kalra Household,Spouse,1984-07-15,5242,77 W 72ND ST APT 14E,NEW YORK,NY,10023,,,,,
+C0313,Person,Peter,W,Torres,,,,,Torres Household,Head,1949-09-14,0906,202 WASHINGTON ST APT 26D,HOBOKEN,NJ,07030,,,,Anna Torres (spouse) 100%,
+C0314,Person,Anna,T,Torres,,,,,Torres Household,Spouse,1960-07-25,6201,202 WASHINGTON ST APT 26D,HOBOKEN,NJ,07030,,,,,
+C0315,Person,Howard,T,Torres,,,,,Torres Household,Child,2016-10-23,4015,202 WASHINGTON ST APT 26D,HOBOKEN,NJ,07030,,,,,
+C0316,Person,William,C,Farrell,,,,,Farrell Household,Head,1988-03-16,5112,96 PROSPECT PARK W APT 10G,BROOKLYN,NY,11215,,,,,
+C0317,Person,Rachel,P,Yeung,,,,,Yeung Household,Head,1951-08-11,2311,389 MAIN ST,SCARSDALE,NY,10583,,,,Robert Yeung (spouse) 100%,Retired in 2024; wants monthly income from the portfolio.
+C0318,Person,Robert,J,Yeung,,,,,Yeung Household,Spouse,1962-03-08,8101,389 MAIN ST,SCARSDALE,NY,10583,,,,Rachel Yeung (spouse) 100%,
+C0319,Person,Matthew,W,Lindqvist,,,,,Lindqvist Household,Head,1968-04-06,0209,251 E 86TH ST APT 21G,NEW YORK,NY,10028,,,,,Interested in a tax-loss harvesting review.
+C0320,Person,Grace,T,Lindqvist,,,,,Lindqvist Household,Spouse,1975-12-11,4975,251 E 86TH ST APT 21G,NEW YORK,NY,10028,,,,Matthew Lindqvist (spouse) 100%,
+C0321,Person,Marcus,J,Lindqvist,,,,,Lindqvist Household,Child,2004-01-26,7584,251 E 86TH ST APT 21G,NEW YORK,NY,10028,,,,,
+C0322,Person,Frank,P,Lindqvist,,,,,Lindqvist Household,Child,2016-12-23,0459,251 E 86TH ST APT 21G,NEW YORK,NY,10028,,,,,
+C0323,Person,Brian,A,Kerrigan,,,,,Kerrigan Household,Head,1979-10-02,0864,59 W 72ND ST APT 29F,NEW YORK,NY,10023,,,,Joan Kerrigan (spouse) 100%,
+C0324,Person,Joan,G,Kerrigan,,,,,Kerrigan Household,Spouse,1964-02-13,2534,59 W 72ND ST APT 29F,NEW YORK,NY,10023,,,,Brian Kerrigan (spouse) 100%,
+C0325,Person,Charles,B,Woodward,,,,,Nancy Varga Household,Head,1949-11-12,5380,470 E 86TH ST APT 3D,NEW YORK,NY,10028,,,,"Woodward children, equal shares",
+C0326,Person,Neil,S,Hammond,,,,,Hammond Household,Head,1965-11-18,4207,206 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Gloria Hammond (spouse) 100%,
+C0327,Person,Gloria,C,Hammond,,,,,Hammond Household,Spouse,1983-03-18,2384,206 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,
+C0328,Person,Richard,M,Bhatt,,,,,Bhatt Household,Head,1957-03-03,5365,68 AUSTIN ST,FOREST HILLS,NY,11375,,,,"Bhatt children, equal shares",Interested in a tax-loss harvesting review.
+C0329,Person,Miriam,W,Sloane,,,,,Medina Household,Head,1969-01-09,4197,364 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,Spouse handles the paperwork.
+C0330,Person,John,D,Sloane,,,,,John Sloane Household,Head,1981-09-18,5222,364 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Miriam Sloane (spouse) 100%,
+C0331,Person,Esther,M,Osborne,,,,,Osborne Household,Head,1973-09-02,5670,403 PROSPECT PARK W APT 24G,BROOKLYN,NY,11215,,,,,
+C0332,Person,Harold,A,Osborne,,,,,Osborne Household,Spouse,1982-03-07,6660,403 PROSPECT PARK W APT 24G,BROOKLYN,NY,11215,,,,Esther Osborne (spouse) 100%,
+C0333,Person,Linda,P,Osborne,,,,,Osborne Household,Child,2005-07-26,6886,403 PROSPECT PARK W APT 24G,BROOKLYN,NY,11215,,,,,
+C0334,Person,Anjali,D,Presoctt,,,,,Prescott Household,Head,1961-11-16,2711,165 W 72ND ST APT 11A,NEW YORK,NY,10023,,,,Kenji Prescott (spouse) 100%,
+C0335,Person,Kenji,P,Prescott,,,,,Prescott Household,Spouse,1949-01-23,8646,165 W 72ND ST APT 11A,NEW YORK,NY,10023,,,,Anjali Presoctt (spouse) 100%,
+C0336,Person,Linda,F,Tierney,,,,,Tierney Household,Head,1979-01-22,0219,329 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0337,Person,Ruth,B,Harrington,,,,,Harrington Household,Head,1969-05-01,3636,269 HUDSON ST APT 25G,NEW YORK,NY,10014,,,,,Daughter starting college next fall.
+C0338,Person,Naomi,R,Larsen,,,,,Larsen Household,Head,1964-04-03,8433,425 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,David Larsen (spouse) 100%,
+C0339,Person,David,S,Larsen,,,,,Larsen Household,Spouse,1984-08-07,7290,425 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Naomi Larsen (spouse) 100%,Daughter starting college next fall.
+C0340,Person,Alice,S,Balakrishnan,,,,,Balakrishnan Household,Head,1987-10-15,1841,140 PARK AVE APT 26D,NEW YORK,NY,10128,,,,Walter Balakrishnan (spouse) 100%,
+C0341,Person,Walter,E,Balakrishnan,,,,,Balakrishnan Household,Spouse,1987-03-01,5076,140 PARK AVE APT 26D,NEW YORK,NY,10128,,,,,Interested in a tax-loss harvesting review.
+C0342,Person,Hannah,G,Jarvis,,,,,Jarvis Household,Head,1948-02-25,1216,143 E 86TH ST APT 9B,NEW YORK,NY,10028,,,,Robert Jarvis (spouse) 100%,
+C0343,Person,Robert,C,Jarvis,,,,,Jarvis Household,Spouse,1945-06-28,9195,143 E 86TH ST APT 9B,NEW YORK,NY,10028,,,,Hannah Jarvis (spouse) 100%,Prefers email for statements.
+C0344,Person,Grace,C,Horvath,,,,,Horvath Household,Head,1969-02-10,9496,83 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0345,Person,Jonathan,N,Horvath,,,,,Horvath Household,Spouse,1986-09-28,0795,83 AUSTIN ST,FOREST HILLS,NY,11375,,,,Grace Horvath (spouse) 100%,
+C0346,Person,Sarah,G,Rmairez,,,,,Ramirez Household,Head,1974-12-05,7877,67 OCEAN BLVD,PALM BEACH,FL,33480,,,,Carlos Ramirez (spouse) 100%,
+C0347,Person,Carlos,G,Ramirez,,,,,Ramirez Household,Spouse,1964-09-02,2337,67 OCEAN BLVD,PALM BEACH,FL,33480,,,,Sarah Rmairez (spouse) 100%,
+C0348,Person,Paul,F,Ramirez,,,,,Ramirez Household,Child,2018-10-22,5750,67 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0349,Person,Andrew,G,Ishikawa,,,,,Ishikawa Household,Head,1964-02-26,2050,180 CLINTON ST APT 11G,BROOKLYN,NY,11201,,,,Hannah Ishikawa (spouse) 100%,
+C0350,Person,Hannah,B,Ishikawa,,,,,Ishikawa Household,Spouse,1973-09-19,0060,180 CLINTON ST APT 11G,BROOKLYN,NY,11201,,,,Andrew Ishikawa (spouse) 100%,
+C0351,Person,Alice,R,Ishikawa,,,,,Ishikawa Household,Child,2013-02-09,1887,180 CLINTON ST APT 11G,BROOKLYN,NY,11201,,,,,
+C0352,Person,Adrian,K,Ellery,,,,,Ellery Household,Head,1946-09-06,9101,365 RIVERSIDE DR APT 17D,NEW YORK,NY,10024,,,,Diane Ellery (spouse) 100%,
+C0353,Person,Diane,P,Ellery,,,,,Ellery Household,Spouse,1951-06-22,0372,365 RIVERSIDE DR APT 17D,NEW YORK,NY,10024,,,,Adrian Ellery (spouse) 100%,
+C0354,Person,Henry,E,Valente,,,,,Valente Household,Head,1962-10-10,6550,259 W 72ND ST APT 18A,NEW YORK,NY,10023,,,,Lucia Valente (spouse) 100%,
+C0355,Person,Lucia,E,Valente,,,,,Valente Household,Spouse,1950-03-09,8612,259 W 72ND ST APT 18A,NEW YORK,NY,10023,,,,,
+C0356,Person,Jonathan,W,Jfafe,,,,,Jaffe Household,Head,1972-10-01,8662,418 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0357,Person,Emily,F,Jaffe,,,,,Jaffe Household,Spouse,1964-04-08,8376,418 MAIN ST,SCARSDALE,NY,10583,,,,Jonathan Jfafe (spouse) 100%,
+C0358,Person,Rosa,M,Starvos,,,,,Stavros Household,Head,1974-01-22,1799,444 WASHINGTON ST APT 13E,HOBOKEN,NJ,07030,,,,Neil Stavros (spouse) 100%,
+C0359,Person,Neil,M,Stavros,,,,,Stavros Household,Spouse,1984-05-05,9550,444 WASHINGTON ST APT 13E,HOBOKEN,NJ,07030,,,,,
+C0360,Person,Simon,C,Stavros,,,,,Stavros Household,Child,2008-07-13,6093,444 WASHINGTON ST APT 13E,HOBOKEN,NJ,07030,,,,,
+C0361,Person,Anjali,T,Stavros,,,,,Stavros Household,Child,2007-03-09,4658,444 WASHINGTON ST APT 13E,HOBOKEN,NJ,07030,,,,,
+C0362,Person,Rebecca,E,Berglund,,,,,Berglund Household,Head,1946-08-05,8665,249 E 86TH ST APT 29A,NEW YORK,NY,10028,,,,Christopher Berglund (spouse) 100%,
+C0363,Person,Christopher,T,Berglund,,,,,Berglund Household,Spouse,1954-06-09,1042,249 E 86TH ST APT 29A,NEW YORK,NY,10028,,,,,
+C0364,Person,William,R,Abernathy,,,,,Abernathy Household,Head,1973-12-07,4366,473 E 86TH ST APT 5B,NEW YORK,NY,10028,,,,,
+C0365,Person,Rosa,T,Abernathy,,,,,Abernathy Household,Spouse,1967-04-19,3688,473 E 86TH ST APT 5B,NEW YORK,NY,10028,,,,William Abernathy (spouse) 100%,"Call before any trades over 50,000."
+C0366,Person,Barbara,J,Radcliffe,,,,,Radcliffe Household,Head,1982-05-09,8757,130 MAIN ST,SCARSDALE,NY,10583,,,,"Radcliffe children, equal shares",
+C0367,Person,Tariq,K,Klopp,,,,,Klopp Household,Head,1956-10-07,2570,354 HUDSON ST APT 30G,NEW YORK,NY,10014,,,,Elizabeth Klopp (spouse) 100%,Prefers email for statements.
+C0368,Person,Elizabeth,C,Klopp,,,,,Klopp Household,Spouse,1959-04-21,9380,354 HUDSON ST APT 30G,NEW YORK,NY,10014,,,,Tariq Klopp (spouse) 100%,Spouse handles the paperwork.
+C0369,Person,Steven,B,Spector,,,,,Spector Household,Head,1956-05-22,7678,469 ROUND HILL RD,GREENWICH,CT,06831,,,,Esther Spector (spouse) 100%,
+C0370,Person,Esther,J,Spector,,,,,Spector Household,Spouse,1946-05-28,6398,469 ROUND HILL RD,GREENWICH,CT,06831,,,,Steven Spector (spouse) 100%,
+C0371,Person,Paul,M,Gupta,,,,,Gupta Household,Head,1947-09-16,7717,211 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0372,Person,Lisa,L,Gupta,,,,,Gupta Household,Spouse,1948-12-23,8275,211 ROUND HILL RD,GREENWICH,CT,06831,,,,,Prefers email for statements.
+C0373,Person,Sofia,N,Eriksen,,,,,Eriksen Household,Head,1983-06-23,8094,475 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,,
+C0374,Person,Jun,J,Eriksen,,,,,Eriksen Household,Spouse,1975-02-23,2711,475 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Sofia Eriksen (spouse) 100%,Spouse handles the paperwork.
+C0375,Person,Teresa,C,Desai,,,,,Desai Household,Head,1948-04-13,7457,464 WASHINGTON ST APT 28E,HOBOKEN,NJ,07030,,,,Martin Desai (spouse) 100%,
+C0376,Person,Martin,K,Desai,,,,,Desai Household,Spouse,1959-11-19,0353,464 WASHINGTON ST APT 28E,HOBOKEN,NJ,07030,,,,Teresa Desai (spouse) 100%,
+C0377,Person,Sofia,F,Whitaker,,,,,Whitaker Household,Head,1955-02-07,8288,371 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0378,Person,Neil,L,Whitaker,,,,,Whitaker Household,Spouse,1946-07-19,2105,371 MAIN ST,SCARSDALE,NY,10583,,,,Sofia Whitaker (spouse) 100%,
+C0379,Person,Edward,M,Schneider,,,,,Schneider Household,Head,1967-02-22,5985,353 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Leila Schneider (spouse) 100%,
+C0381,Person,Charles,G,Pearce,,,,,Pearce Household,Head,1979-05-02,9630,475 RIVERSIDE DR APT 26G,NEW YORK,NY,10024,,,,Sofia Pearce (spouse) 100%,
+C0382,Person,Sofia,J,Pearce,,,,,Pearce Household,Spouse,1967-04-01,8528,475 RIVERSIDE DR APT 26G,NEW YORK,NY,10024,,,,,
+C0383,Person,Irene,G,Reddy,,,,,Reddy Household,Head,1958-08-09,2884,408 E 86TH ST APT 25B,NEW YORK,NY,10028,,,,,
+C0384,Person,Tariq,P,Vogel,,,,,Vogel Household,Head,1988-08-18,0034,345 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0385,Person,Isabel,L,Vogel,,,,,Vogel Household,Spouse,1970-03-06,6109,345 MAIN ST,SCARSDALE,NY,10583,,,,Tariq Vogel (spouse) 100%,
+C0386,Person,Dorothy,R,Okafor,,,,,Okafor Household,Head,1974-07-22,9264,61 PROSPECT PARK W APT 18G,BROOKLYN,NY,11215,,,,Thomas Okafor (spouse) 100%,
+C0387,Person,Thomas,D,Okafor,,,,,Okafor Household,Spouse,1968-01-02,8948,61 PROSPECT PARK W APT 18G,BROOKLYN,NY,11215,,,,Dorothy Okafor (spouse) 100%,
+C0388,Person,Astrid,G,Okafor,,,,,Okafor Household,Child,2013-05-11,4132,61 PROSPECT PARK W APT 18G,BROOKLYN,NY,11215,,,,,Annual review in March.
+C0389,Person,Hiroshi,N,Okafor,,,,,Okafor Household,Child,2015-09-11,2714,61 PROSPECT PARK W APT 18G,BROOKLYN,NY,11215,,,,,Prefers email for statements.
+C0390,Person,Amy,D,McAllister,,,,,McAllister Household,Head,1951-04-03,1813,139 ROUND HILL RD,GREENWICH,CT,06831,,,,"McAllister children, equal shares",Spouse handles the paperwork.
+C0391,Person,Oliver,M,McAllister,,,,,McAllister Household,Child,2015-07-08,4070,139 ROUND HILL RD,GREENWICH,CT,06831,,,,,"Call before any trades over 50,000."
+C0392,Person,Charles,J,Koenig,,,,,Koenig Household,Head,1975-12-08,7547,293 WASHINGTON ST APT 12B,HOBOKEN,NJ,07030,,,,,
+C0393,Person,Lillian,D,Koenig,,,,,Lillian Koenig Household,Head,1978-09-25,7856,293 WASHINGTON ST APT 12B,HOBOKEN,NJ,07030,,,,Charles Koenig (spouse) 100%,Prefers email for statements.
+C0394,Person,Helen,C,Cnoti,,,,,Conti Household,Head,1972-02-12,8659,100 ROUND HILL RD,GREENWICH,CT,06831,,,,William Conti (spouse) 100%,
+C0395,Person,William,A,Conti,,,,,Conti Household,Spouse,1967-06-11,9133,100 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0396,Person,Daniel,H,Mitra,,,,,Mitra Household,Head,1957-05-01,7271,390 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0397,Person,Patricia,T,Mitra,,,,,Mitra Household,Spouse,1954-10-27,7388,390 OCEAN BLVD,PALM BEACH,FL,33480,,,,Daniel Mitra (spouse) 100%,Prefers email for statements.
+C0398,Person,Felix,M,Hadley,,,,,Hadley Household,Head,1983-05-21,5628,57 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0399,Person,Sofia,F,Hadley,,,,,Hadley Household,Spouse,1984-06-11,7368,57 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0400,Person,Steven,K,Halvorsen,,,,,Halvorsen Household,Head,1951-10-24,7576,63 HUDSON ST APT 27E,NEW YORK,NY,10014,,,,"Halvorsen children, equal shares",
+C0401,Person,Lucas,H,Blackwell,,,,,Blackwell Household,Head,1956-09-17,2062,39 W 72ND ST APT 25F,NEW YORK,NY,10023,,,,"Blackwell children, equal shares",Daughter starting college next fall.
+C0402,Person,Joseph,N,Sen,,,,,Sen Household,Head,1987-12-05,7373,303 E 86TH ST APT 24D,NEW YORK,NY,10028,,,,Leila Sen (spouse) 100%,
+C0403,Person,Leila,G,Sen,,,,,Sen Household,Spouse,1985-03-12,9174,303 E 86TH ST APT 24D,NEW YORK,NY,10028,,,,,
+C0404,Person,Gloria,B,Sen,,,,,Sen Household,Child,2002-03-05,0112,303 E 86TH ST APT 24D,NEW YORK,NY,10028,,,,,Retired in 2024; wants monthly income from the portfolio.
+C0405,Person,Felix,T,Alvarez,,,,,Alvarez Household,Head,1978-01-23,0292,452 RIVERSIDE DR APT 2E,NEW YORK,NY,10024,,,,Isabel Alvarez (spouse) 100%,
+C0406,Person,Isabel,E,Alvarez,,,,,Alvarez Household,Spouse,1972-08-24,5375,452 RIVERSIDE DR APT 2E,NEW YORK,NY,10024,,,,,Spouse handles the paperwork.
+C0407,Person,Isabel,E,Obi,,,,,Obi Household,Head,1970-10-20,9050,148 E 86TH ST APT 3D,NEW YORK,NY,10028,,,,Tariq Obi (spouse) 100%,Spouse handles the paperwork.
+C0408,Person,Tariq,E,Obi,,,,,Obi Household,Spouse,1978-08-15,0697,148 E 86TH ST APT 3D,NEW YORK,NY,10028,,,,,
+C0409,Person,Edward,J,Baird,,,,,Baird Household,Head,1958-09-10,1914,59 HUDSON ST APT 30E,NEW YORK,NY,10014,,,,,
+C0410,Person,Diane,H,Baird,,,,,Baird Household,Spouse,1950-01-24,2906,59 HUDSON ST APT 30E,NEW YORK,NY,10014,,,,Edward Baird (spouse) 100%,
+C0411,Person,Neil,J,Heller,,,,,Heller Household,Head,1977-09-02,7943,83 OCEAN BLVD,PALM BEACH,FL,33480,,,,Carmen Heller (spouse) 100%,Annual review in March.
+C0412,Person,Carmen,T,Heller,,,,,Heller Household,Spouse,1973-09-28,1212,83 OCEAN BLVD,PALM BEACH,FL,33480,,,,Neil Heller (spouse) 100%,
+C0413,Person,Priya,P,Heller,,,,,Heller Household,Child,2002-03-23,8631,83 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0414,Person,Dorothy,S,Ochoa,,,,,Ochoa Household,Head,1984-09-05,4359,98 HUDSON ST APT 25G,NEW YORK,NY,10014,,,,Daniel Ochoa (spouse) 100%,
+C0415,Person,Daniel,C,Ochoa,,,,,Ochoa Household,Spouse,1970-08-25,6133,98 HUDSON ST APT 25G,NEW YORK,NY,10014,,,,Dorothy Ochoa (spouse) 100%,Spouse handles the paperwork.
+C0416,Person,Elizabeth,G,Ochoa,,,,,Ochoa Household,Child,2020-09-11,4730,98 HUDSON ST APT 25G,NEW YORK,NY,10014,,,,,
+C0417,Person,Isabel,F,Ochoa,,,,,Ochoa Household,Child,2002-06-12,6789,98 HUDSON ST APT 25G,NEW YORK,NY,10014,,,,,
+C0418,Person,Nicholas,K,Blum,,,,,Blum Household,Head,1951-02-26,3507,294 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,"Blum children, equal shares",
+C0419,Person,Eric,T,Duarte,,,,,Duarte Household,Head,1972-10-01,1377,480 E 86TH ST APT 8C,NEW YORK,NY,10028,,,,Linda Duarte (spouse) 100%,
+C0420,Person,Linda,P,Duarte,,,,,Duarte Household,Spouse,1976-12-03,1832,480 E 86TH ST APT 8C,NEW YORK,NY,10028,,,,Eric Duarte (spouse) 100%,Annual review in March.
+C0421,Person,Rebecca,D,Duarte,,,,,Duarte Household,Child,2017-01-25,6945,480 E 86TH ST APT 8C,NEW YORK,NY,10028,,,,,
+C0422,Person,Dennis,H,Gallagher,,,,,Gallagher Household,Head,1986-04-04,5910,162 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Miriam Gallagher (spouse) 100%,
+C0423,Person,Miriam,M,Gallagher,,,,,Gallagher Household,Spouse,1973-12-11,8050,162 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Dennis Gallagher (spouse) 100%,
+C0424,Person,Richard,P,Richter,,,,,Richter Household,Head,1979-10-20,0455,180 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,"Richter children, equal shares",
+C0425,Person,Arjun,E,Talbot,,,,,Talbot Household,Head,1962-12-18,6300,111 CLINTON ST APT 28F,BROOKLYN,NY,11201,,,,Susan Talbot (spouse) 100%,
+C0426,Person,Susan,G,Talbot,,,,,Talbot Household,Spouse,1955-08-09,8896,111 CLINTON ST APT 28F,BROOKLYN,NY,11201,,,,Arjun Talbot (spouse) 100%,
+C0427,Person,Omar,W,Langley,,,,,Langley Household,Head,1959-01-26,8004,435 W 72ND ST APT 3A,NEW YORK,NY,10023,,,,,
+C0428,Person,Emily,N,Langley,,,,,Langley Household,Spouse,1946-10-03,6898,435 W 72ND ST APT 3A,NEW YORK,NY,10023,,,,Omar Langley (spouse) 100%,
+C0429,Person,Nancy,C,Rothman,,,,,Rothman Household,Head,1946-04-25,2462,250 AUSTIN ST,FOREST HILLS,NY,11375,,,,Alexander Rothman (spouse) 100%,
+C0430,Person,Alexander,D,Rothman,,,,,Rothman Household,Spouse,1946-10-28,5142,250 AUSTIN ST,FOREST HILLS,NY,11375,,,,Nancy Rothman (spouse) 100%,
+C0431,Person,Eric,K,Santroo,,,,,Santoro Household,Head,1959-02-11,7187,284 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Sarah Santoro (spouse) 100%,
+C0432,Person,Sarah,P,Santoro,,,,,Sarah Santoro Household,Head,1955-10-14,5915,284 PALISADE AVE,ENGLEWOOD CLIFFS,NJ,07632,,,,Eric Santroo (spouse) 100%,
+C0433,Person,Margaret,F,Becker,,,,,Becker Household,Head,1976-12-25,9008,367 CLINTON ST APT 28G,BROOKLYN,NY,11201,,,,Charles Becker (spouse) 100%,
+C0434,Person,Charles,K,Becker,,,,,Becker Household,Spouse,1978-04-17,1488,367 CLINTON ST APT 28G,BROOKLYN,NY,11201,,,,,Annual review in March.
+C0435,Person,Sarah,R,Whitman,,,,,Whitman Household,Head,1962-11-14,3901,332 PROSPECT PARK W APT 9E,BROOKLYN,NY,11215,,,,"Whitman children, equal shares",Spouse handles the paperwork.
+C0436,Person,Claire,W,Moreno,,,,,Moreno Household,Head,1987-02-12,8611,19 ROUND HILL RD,GREENWICH,CT,06831,,,,Christopher Moreno (spouse) 100%,
+C0437,Person,Christopher,M,Moreno,,,,,Moreno Household,Spouse,1977-03-03,2720,19 ROUND HILL RD,GREENWICH,CT,06831,,,,Claire Moreno (spouse) 100%,Daughter starting college next fall.
+C0438,Person,Mei,A,Lindgren,,,,,Lindgren Household,Head,1961-04-25,1285,158 E 86TH ST APT 5B,NEW YORK,NY,10028,,,,Peter Lindgren (spouse) 100%,"Call before any trades over 50,000."
+C0439,Person,Peter,N,Lindgren,,,,,Lindgren Household,Spouse,1958-10-21,3975,158 E 86TH ST APT 5B,NEW YORK,NY,10028,,,,Mei Lindgren (spouse) 100%,
+C0440,Person,Karen,G,Singh,,,,,Singh Household,Head,1965-12-10,2619,198 W 72ND ST APT 19C,NEW YORK,NY,10023,,,,"Singh children, equal shares",IRA ending 6483 was inherited from Matthew Singh (died 2023).
+C0441,Person,Tariq,H,Ferraro,,,,,Ferraro Household,Head,1945-08-20,6006,233 RIVERSIDE DR APT 8D,NEW YORK,NY,10024,,,,"Ferraro children, equal shares",
+C0442,Person,Adrian,E,Annad,,,,,Anand Household,Head,1957-11-27,2954,27 PARK AVE APT 25D,NEW YORK,NY,10128,,,,"Anand children, equal shares",
+C0443,Person,Jun,A,Feldman,,,,,Feldman Household,Head,1948-12-21,0185,320 E 86TH ST APT 25C,NEW YORK,NY,10028,,,,Ellen Feldman (spouse) 100%,
+C0444,Person,Ellen,W,Feldman,,,,,Feldman Household,Spouse,1954-02-02,2139,320 E 86TH ST APT 25C,NEW YORK,NY,10028,,,,,
+C0445,Person,Deborah,E,Feldman,,,,,Feldman Household,Child,2003-01-16,4097,320 E 86TH ST APT 25C,NEW YORK,NY,10028,,,,,
+C0446,Person,Nicholas,E,Feldman,,,,,Feldman Household,Child,2005-04-16,5518,320 E 86TH ST APT 25C,NEW YORK,NY,10028,,,,,Annual review in March.
+C0447,Person,Peter,T,Parrish,,,,,Parrish Household,Head,1954-06-21,8429,304 WASHINGTON ST APT 30E,HOBOKEN,NJ,07030,,,,,
+C0448,Person,Patricia,C,Gentile,,,,,Gentile Household,Head,1951-03-06,2945,300 MAIN ST,SCARSDALE,NY,10583,,,,,Retired in 2024; wants monthly income from the portfolio.
+C0449,Person,Matthew,P,Gentile,,,,,Gentile Household,Spouse,1957-09-23,7190,300 MAIN ST,SCARSDALE,NY,10583,,,,Patricia Gentile (spouse) 100%,
+C0450,Person,Irene,W,Greenbaum,,,,,Greenbaum Household,Head,1967-11-11,8555,101 E 86TH ST APT 11C,NEW YORK,NY,10028,,,,,
+C0451,Person,Eric,L,Greenbaum,,,,,Greenbaum Household,Spouse,1986-01-24,3011,101 E 86TH ST APT 11C,NEW YORK,NY,10028,,,,Irene Greenbaum (spouse) 100%,
+C0452,Person,Ruth,N,Kimura,,,,,Kimura Household,Head,1975-02-11,8062,230 CLINTON ST APT 10D,BROOKLYN,NY,11201,,,,,
+C0453,Person,Leonard,S,Kimura,,,,,Kimura Household,Spouse,1970-09-12,5922,230 CLINTON ST APT 10D,BROOKLYN,NY,11201,,,,,
+C0454,Person,Ellen,W,Eckhart,,,,,DeLuca Household,Head,1972-04-18,7766,384 RIVERSIDE DR APT 26F,NEW YORK,NY,10024,,,,"Eckhart children, equal shares",
+C0455,Person,Thomas,P,Chen,,,,,Chen Household,Head,1975-04-23,2973,161 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0456,Person,Elizabeth,H,Chen,,,,,Chen Household,Spouse,1988-03-27,8260,161 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0457,Person,Margaret,H,Chen,,,,,Chen Household,Child,2005-02-26,9827,161 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0458,Person,David,H,Kirby,,,,,Kirby Household,Head,1965-03-02,0617,243 RIVERSIDE DR APT 21C,NEW YORK,NY,10024,,,,,
+C0459,Person,Linda,B,Kirby,,,Baker,,Kirby Household,Spouse,1974-06-25,9658,243 RIVERSIDE DR APT 21C,NEW YORK,NY,10024,,,,David Kirby (spouse) 100%,Annual review in March.
+C0460,Person,Amy,C,Suzuki,,,,,Suzuki Household,Head,1983-10-03,0986,14 WASHINGTON ST APT 3A,HOBOKEN,NJ,07030,,,,Stuart Suzuki (spouse) 100%,
+C0461,Person,Stuart,L,Suzuki,,,,,Suzuki Household,Spouse,1975-07-01,9176,14 WASHINGTON ST APT 3A,HOBOKEN,NJ,07030,,,,Amy Suzuki (spouse) 100%,Prefers email for statements.
+C0462,Person,Rebecca,W,Bristow,,,,,Bristow Household,Head,1980-04-17,3811,62 RIVERSIDE DR APT 7C,NEW YORK,NY,10024,,,,"Bristow children, equal shares",
+C0463,Person,Elizabeth,F,Hartley,,,,,Hartley Household,Head,1960-05-01,2015,313 HUDSON ST APT 7A,NEW YORK,NY,10014,,,,"Hartley children, equal shares",
+C0464,Person,Jennifer,P,Macias,,,,,Macias Household,Head,1949-07-27,5307,395 AUSTIN ST,FOREST HILLS,NY,11375,,,,Edward Macias (spouse) 100%,
+C0465,Person,Edward,S,Macias,,,,,Macias Household,Spouse,1946-09-12,5371,395 AUSTIN ST,FOREST HILLS,NY,11375,,,,Jennifer Macias (spouse) 100%,
+C0466,Person,Alexander,W,Macias,,,,,Macias Household,Child,2009-07-17,4712,395 AUSTIN ST,FOREST HILLS,NY,11375,,,,,"Call before any trades over 50,000."
+C0467,Person,Amy,F,Ivanova,,,,,Ivanova Household,Head,1957-06-09,6485,38 ROUND HILL RD,GREENWICH,CT,06831,,,,,Daughter starting college next fall.
+C0468,Person,Felix,S,Ivanova,,,,,Ivanova Household,Spouse,1957-04-22,4302,38 ROUND HILL RD,GREENWICH,CT,06831,,,,Amy Ivanova (spouse) 100%,Annual review in March.
+C0469,Person,Susan,B,Rosenthal,,,,,Rosenthal Household,Head,1959-11-05,8042,136 W 72ND ST APT 15D,NEW YORK,NY,10023,,,,,
+C0470,Person,Gloria,K,Rosenthal,,,,,Rosenthal Household,Child,2009-11-28,1781,136 W 72ND ST APT 15D,NEW YORK,NY,10023,,,,,Prefers email for statements.
+C0471,Person,Raymond,D,Rosenthal,,,,,Rosenthal Household,Child,2003-06-07,3980,136 W 72ND ST APT 15D,NEW YORK,NY,10023,,,,,
+C0472,Person,Nancy,M,Krishnan,,,,,Krishnan Household,Head,1945-04-28,0778,101 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0473,Person,Benjamin,E,Krishnan,,,,,Krishnan Household,Spouse,1957-04-15,1813,101 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0474,Person,Sylvia,S,Weinberg,,,,,Weinberg Household,Head,1951-04-22,5344,245 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0475,Person,Felix,F,Weinberg,,,,,Weinberg Household,Spouse,1950-03-16,6780,245 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0476,Person,Elizabeth,C,Birnbaum,,,,,Birnbaum Household,Head,1974-04-09,1250,319 HUDSON ST APT 21D,NEW YORK,NY,10014,,,,,
+C0477,Person,Felix,E,Birnbaum,,,,,Birnbaum Household,Spouse,1980-08-01,2864,319 HUDSON ST APT 21D,NEW YORK,NY,10014,,,,Elizabeth Birnbaum (spouse) 100%,
+C0478,Person,Jennifer,W,Arnaud,,,,,Arnaud Household,Head,1965-02-18,2965,101 E 86TH ST APT 25B,NEW YORK,NY,10028,,,,,
+C0479,Person,Michael,D,Arnaud,,,,,Arnaud Household,Spouse,1972-08-11,2758,101 E 86TH ST APT 25B,NEW YORK,NY,10028,,,,Jennifer Arnaud (spouse) 100%,
+C0480,Person,Daniel,K,Arnaud,,,,,Arnaud Household,Child,2004-11-21,2210,101 E 86TH ST APT 25B,NEW YORK,NY,10028,,,,,Retired in 2024; wants monthly income from the portfolio.
+C0481,Person,William,L,Arnaud,,,,,Arnaud Household,Child,2005-05-21,3039,101 E 86TH ST APT 25B,NEW YORK,NY,10028,,,,,
+C0482,Person,Naomi,S,Gould,,,,,Gould Household,Head,1947-09-16,7656,365 ROUND HILL RD,GREENWICH,CT,06831,,,,Jun Gould (spouse) 100%,
+C0483,Person,Jun,K,Gould,,,,,Gould Household,Spouse,1947-03-14,1655,365 ROUND HILL RD,GREENWICH,CT,06831,,,,Naomi Gould (spouse) 100%,
+C0484,Person,Richard,J,Lieberman,,,,,Lieberman Household,Head,1982-02-22,0837,189 ROUND HILL RD,GREENWICH,CT,06831,,,,,
+C0485,Person,Jennifer,J,Lieberman,,,,,Lieberman Household,Spouse,1987-07-28,2421,189 ROUND HILL RD,GREENWICH,CT,06831,,,,Richard Lieberman (spouse) 100%,
+C0486,Person,Eric,D,Mueller,,,,,Mueller Household,Head,1972-03-01,2507,349 CLINTON ST APT 17D,BROOKLYN,NY,11201,,,,Anna Mueller (spouse) 100%,Interested in a tax-loss harvesting review.
+C0487,Person,Anna,M,Mueller,,,,,Mueller Household,Spouse,1987-07-02,6737,349 CLINTON ST APT 17D,BROOKLYN,NY,11201,,,,Eric Mueller (spouse) 100%,Interested in a tax-loss harvesting review.
+C0488,Person,Fatima,N,Mueller,,,,,Mueller Household,Child,2012-01-05,4707,349 CLINTON ST APT 17D,BROOKLYN,NY,11201,,,,,
+C0489,Person,Yuki,N,Mueller,,,,,Mueller Household,Child,2014-02-06,5324,349 CLINTON ST APT 17D,BROOKLYN,NY,11201,,,,,
+C0490,Person,Lisa,C,Brennan,,,,,Brennan Household,Head,1962-09-26,7866,361 PROSPECT PARK W APT 19B,BROOKLYN,NY,11215,,,,,Daughter starting college next fall.
+C0491,Person,Edward,C,Brennan,,,,,Brennan Household,Spouse,1954-11-04,7667,361 PROSPECT PARK W APT 19B,BROOKLYN,NY,11215,,,,Lisa Brennan (spouse) 100%,
+C0492,Person,Nancy,L,Lombardi,,,,,Lombardi Household,Head,1966-10-01,8130,163 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Christopher Lombardi (spouse) 100%,
+C0493,Person,Christopher,W,Lombardi,,,,,Lombardi Household,Spouse,1981-12-13,8438,163 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Nancy Lombardi (spouse) 100%,Spouse handles the paperwork.
+C0494,Person,Anjali,B,Verma,,,,,Verma Household,Head,1946-05-19,3857,251 HUDSON ST APT 4D,NEW YORK,NY,10014,,,,Samuel Verma (spouse) 100%,
+C0495,Person,Samuel,G,Verma,,,,,Verma Household,Spouse,1952-04-14,9874,251 HUDSON ST APT 4D,NEW YORK,NY,10014,,,,Anjali Verma (spouse) 100%,
+C0496,Person,Oliver,D,Takahashi,,,,,Takahashi Household,Head,1957-12-05,3124,420 E 86TH ST APT 24B,NEW YORK,NY,10028,,,,,
+C0498,Person,Monica,P,Perlman,,,,,Perlman Household,Head,1956-06-06,4718,344 WASHINGTON ST APT 10A,HOBOKEN,NJ,07030,,,,"Perlman children, equal shares",Annual review in March.
+C0499,Person,Simon,F,Gaspard,,,,,Gaspard Household,Head,1958-06-20,8804,374 RIVERSIDE DR APT 10E,NEW YORK,NY,10024,,,,Lisa Gaspard (spouse) 100%,
+C0500,Person,Lisa,B,Gaspard,,,,,Gaspard Household,Spouse,1955-11-28,4535,374 RIVERSIDE DR APT 10E,NEW YORK,NY,10024,,,,Simon Gaspard (spouse) 100%,"Call before any trades over 50,000."
+C0501,Person,Julia,J,Bachman,,,,,Bachman Household,Head,1968-09-08,8740,81 PROSPECT PARK W APT 9C,BROOKLYN,NY,11215,,,,,
+C0502,Person,Gregory,J,Bachman,,,,,Bachman Household,Spouse,1971-12-14,2427,81 PROSPECT PARK W APT 9C,BROOKLYN,NY,11215,,,,Julia Bachman (spouse) 100%,
+C0503,Person,Yuki,W,Castellano,,,,,Richter Household,Head,1959-08-27,1628,160 WASHINGTON ST APT 18B,HOBOKEN,NJ,07030,,,,"Castellano children, equal shares",Retired in 2024; wants monthly income from the portfolio.
+C0504,Person,Priya,B,DeLuca,,,,,DeLuca Household,Head,1949-10-10,5796,10 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Luis DeLuca (spouse) 100%,
+C0505,Person,Luis,P,DeLuca,,,,,Luis DeLuca Household,Head,1958-04-23,0015,10 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,Priya DeLuca (spouse) 100%,
+C0506,Person,Debbie,E,Oakley,,,,,Oakley Household,Head,1955-02-27,3098,80 ROUND HILL RD,GREENWICH,CT,06831,,,,"Oakley children, equal shares",
+C0507,Person,Simon,H,Cullen,,,,,Cullen Household,Head,1958-01-20,3584,326 MAIN ST,SCARSDALE,NY,10583,,,,,
+C0509,Person,Paul,P,Kessler,,,,,Kessler Household,Head,1947-09-07,4635,201 PARK AVE APT 5C,NEW YORK,NY,10128,,,,Barbara Kessler (spouse) 100%,
+C0510,Person,Barbara,D,Kessler,,,Klein,,Kessler Household,Spouse,1953-12-20,4176,201 PARK AVE APT 5C,NEW YORK,NY,10128,,,,Paul Kessler (spouse) 100%,
+C0511,Person,Henry,K,Carver,,,,,Carver Household,Head,1951-07-12,7904,292 HUDSON ST APT 18F,NEW YORK,NY,10014,,,,,Annual review in March.
+C0512,Person,Deborah,L,Carver,,,,,Carver Household,Spouse,1945-07-06,9369,292 HUDSON ST APT 18F,NEW YORK,NY,10014,,,,Henry Carver (spouse) 100%,Prefers email for statements.
+C0513,Person,Mei,D,Fenwcik,,,,,Fenwick Household,Head,1975-10-08,3961,93 PARK AVE APT 18C,NEW YORK,NY,10128,,,,Tariq Fenwick (spouse) 100%,
+C0514,Person,Tariq,P,Fenwick,,,,,Fenwick Household,Spouse,1978-03-09,3219,93 PARK AVE APT 18C,NEW YORK,NY,10128,,,,,
+C0515,Person,Priya,B,Dietrich,,,,,Dietrich Household,Head,1947-03-27,9692,13 PROSPECT PARK W APT 19B,BROOKLYN,NY,11215,,,,Christopher Dietrich (spouse) 100%,Retired in 2024; wants monthly income from the portfolio.
+C0516,Person,Christopher,T,Dietrich,,,,,Dietrich Household,Spouse,1958-09-23,3433,13 PROSPECT PARK W APT 19B,BROOKLYN,NY,11215,,,,Priya Dietrich (spouse) 100%,Annual review in March.
+C0517,Person,Sylvia,F,Huang,,,,,Huang Household,Head,1978-12-27,0960,289 AUSTIN ST,FOREST HILLS,NY,11375,,,,"Huang children, equal shares",
+C0518,Person,Eric,H,Huang,,,,,Huang Household,Child,2007-12-22,3625,289 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0519,Person,Claire,L,Huang,,,,,Huang Household,Child,2015-01-03,6279,289 AUSTIN ST,FOREST HILLS,NY,11375,,,,,
+C0520,Person,Marcus,N,Lwoell,,,,,Lowell Household,Head,1963-04-27,5556,100 OCEAN BLVD,PALM BEACH,FL,33480,,,,Evelyn Lowell (spouse) 100%,
+C0521,Person,Evelyn,H,Lowell,,,,,Lowell Household,Spouse,1971-07-20,2832,100 OCEAN BLVD,PALM BEACH,FL,33480,,,,Marcus Lwoell (spouse) 100%,
+C0522,Person,Raymond,L,Lowell,,,,,Lowell Household,Child,2018-07-03,5580,100 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0523,Person,Anthony,B,Chandra,,,,,Chandra Household,Head,1972-07-19,4235,217 W 72ND ST APT 3A,NEW YORK,NY,10023,,,,Lillian Chandra (spouse) 100%,
+C0524,Person,Lillian,B,Chandra,,,,,Chandra Household,Spouse,1972-08-03,8848,217 W 72ND ST APT 3A,NEW YORK,NY,10023,,,,,
+C0525,Person,Daniel,S,Nair,,,,,Nair Household,Head,1985-04-20,8217,363 W 72ND ST APT 25F,NEW YORK,NY,10023,,,,Ruth Nair (spouse) 100%,
+C0526,Person,Ruth,T,Nair,,,,,Nair Household,Spouse,1983-06-20,4149,363 W 72ND ST APT 25F,NEW YORK,NY,10023,,,,,
+C0527,Person,Omar,R,Wagner,,,,,Wagner Household,Head,1988-09-21,5403,16 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0528,Person,Deborah,F,Wagner,,,,,Wagner Household,Spouse,1967-11-04,3776,16 OCEAN BLVD,PALM BEACH,FL,33480,,,,,Daughter starting college next fall.
+C0529,Person,Rachel,L,Wagner,,,,,Wagner Household,Child,2004-08-06,0590,16 OCEAN BLVD,PALM BEACH,FL,33480,,,,,
+C0530,Person,Patricia,G,Coleman,,,,,Coleman Household,Head,1963-09-04,4079,238 AUSTIN ST,FOREST HILLS,NY,11375,,,,Eric Coleman (spouse) 100%,
+C0531,Person,Eric,S,Coleman,,,,,Coleman Household,Spouse,1982-07-06,6464,238 AUSTIN ST,FOREST HILLS,NY,11375,,,,Patricia Coleman (spouse) 100%,
+C0532,Person,Gloria,G,Gordon,,,,,Gordon Household,Head,1979-01-02,4710,148 PROSPECT PARK W APT 29F,BROOKLYN,NY,11215,,,,,
+C0533,Person,Tariq,P,Gordon,,,,,Gordon Household,Spouse,1978-11-13,4967,148 PROSPECT PARK W APT 29F,BROOKLYN,NY,11215,,,,Gloria Gordon (spouse) 100%,
+C0534,Person,Ellen,G,Gordon,,,,,Gordon Household,Child,2004-03-20,5396,148 PROSPECT PARK W APT 29F,BROOKLYN,NY,11215,,,,,
+C0535,Person,Henry,B,Gordon,,,,,Gordon Household,Child,2007-12-18,1790,148 PROSPECT PARK W APT 29F,BROOKLYN,NY,11215,,,,,"Call before any trades over 50,000."
+C0536,Person,Anna,,Mueller,,,,,Mueller Household,Spouse,1987-07-02,6737,349 CLINTON ST APT 17D,BROOKLYN,NY,11201,,,,,Added from web form.
+C0537,Person,Sylvia,,Bose,,,,,Bose Household,Child,2012-11-22,9099,12 PROSPECT PARK W APT 18G,BROOKLYN,NY,11215,,,,,Added from web form.
+C0538,Person,Neil,,Hammond,,,,,Hammond Household,Head,1965-11-18,4207,206 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,Added from web form.
+C0539,Person,Ellen,,Eckhart,,,,,DeLuca Household,Head,1972-04-18,7766,384 RIVERSIDE DR APT 26F,NEW YORK,NY,10024,,,,,Added from web form.
+C0540,Person,Joe,,Lau,,,,,Lau Household,Spouse,1958-08-23,5933,221 AUSTIN ST,FOREST HILLS,NY,11375,,,,,Added from web form.
+C0541,Person,Sarah,,Volokv,,,,,Volkov Household,Head,1955-02-06,7779,185 PROSPECT PARK W APT 15G,BROOKLYN,NY,11215,,,,,Added from web form.
+C0542,Person,Nick,,Fleming,,,,,Fleming Household,Child,2015-07-09,3276,238 AUSTIN ST,FOREST HILLS,NY,11375,,,,,Added from web form.
+C0543,Person,Peggy,,Olsen,,,,,Olsen Household,Head,1947-05-15,2207,408 MAMARONECK AVE,WHITE PLAINS,NY,10605,,,,,Added from web form.
+C0544,Person,Joe,,Ibarra,,,,,Ibarra Household,Head,1955-02-15,2867,166 E 86TH ST APT 7G,NEW YORK,NY,10028,,,,,Added from web form.
+C0545,Person,Felix,,Alvarez,,,,,Alvarez Household,Head,1978-01-23,0292,452 RIVERSIDE DR APT 2E,NEW YORK,NY,10024,,,,,Added from web form.
+C0546,Person,Felix,,Weinberg,,,,,Weinberg Household,Spouse,1950-03-16,6780,245 OCEAN BLVD,PALM BEACH,FL,33480,,,,,Added from web form.
+C0547,Person,Kenji,,Varga,,,,,Harrington Household,Head,1959-05-03,6134,119 E 86TH ST APT 19B,NEW YORK,NY,10028,,,,,Added from web form.
+C0548,Person,David,,Kirby,,,,,Kirby Household,Head,1965-03-02,0617,243 RIVERSIDE DR APT 21C,NEW YORK,NY,10024,,,,,Added from web form.
+C0549,Person,Ellen,,Gordon,,,,,Gordon Household,Child,2004-03-20,5396,148 PROSPECT PARK W APT 29F,BROOKLYN,NY,11215,,,,,Added from web form.
+C0550,Person,Luis,,Oduya,,,,,Oduya Household,Spouse,1969-11-08,2917,274 ROUND HILL RD,GREENWICH,CT,06831,,,,,Added from web form.

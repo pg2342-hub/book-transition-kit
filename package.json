@@ -1,0 +1,21 @@
+{
+  "name": "book-transition-kit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild web/src/main.tsx --bundle --minify --format=esm --target=es2020 --outfile=docs/app.js --define:process.env.NODE_ENV='\"production\"'",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/parity.test.ts"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "esbuild": "0.25.5",
+    "typescript": "5.8.3",
+    "@types/node": "22.15.30"
+  }
+}

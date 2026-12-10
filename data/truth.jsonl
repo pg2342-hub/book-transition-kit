@@ -1,0 +1,1752 @@
+{"account": "41000528", "household": "Merritt Household", "kind": "map", "owners": ["C0001", "C0002"], "registration": "joint_wros"}
+{"account": "41000591", "household": "Merritt Household", "kind": "map", "owners": ["C0001"], "registration": "traditional_ira"}
+{"account": "41000676", "household": "Merritt Household", "kind": "map", "owners": ["C0002"], "registration": "traditional_ira"}
+{"account": "41001069", "household": "Merritt Household", "kind": "map", "owners": ["C0003"], "registration": "trust"}
+{"account": "41001515", "household": "Sheridan Household", "kind": "map", "owners": ["C0005"], "registration": "traditional_ira"}
+{"account": "41002308", "household": "Sheridan Household", "kind": "map", "owners": ["C0006"], "registration": "trust"}
+{"account": "41003126", "household": "Nyberg Household", "kind": "map", "owners": ["C0007"], "registration": "traditional_ira"}
+{"account": "41003503", "household": "Nyberg Household", "kind": "map", "owners": ["C0007"], "registration": "individual"}
+{"account": "41003592", "household": "Ortega Household", "kind": "map", "owners": ["C0008", "C0009"], "registration": "joint_tic"}
+{"account": "41003592", "contact": "C0008", "household": "Ortega Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41004302", "household": "Ortega Household", "kind": "map", "owners": ["C0008"], "registration": "traditional_ira"}
+{"account": "41004302", "contact": "C0008", "household": "Ortega Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41004882", "household": "Ortega Household", "kind": "map", "owners": ["C0008"], "registration": "sep_ira"}
+{"account": "41004882", "contact": "C0008", "household": "Ortega Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41005331", "household": "Herrera Household", "kind": "map", "owners": ["C0010", "C0011"], "registration": "joint_tic"}
+{"account": "41006233", "household": "Herrera Household", "kind": "map", "owners": ["C0011"], "registration": "traditional_ira"}
+{"contact": "C0012", "household": "Iyer Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41006855", "household": "Iyer Household", "kind": "map", "owners": ["C0012"], "registration": "traditional_ira"}
+{"account": "41007420", "household": "Iyer Household", "kind": "map", "owners": ["C0012"], "registration": "individual"}
+{"account": "41007857", "household": "Iyer Household", "kind": "map", "owners": ["C0014"], "registration": "trust"}
+{"account": "41008661", "household": "Pham Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41008661", "household": "Pham Household", "kind": "map", "owners": ["C0015", "C0016"], "registration": "joint_tic"}
+{"account": "41008963", "household": "Pham Household", "kind": "map", "owners": ["C0016"], "registration": "roth_ira"}
+{"account": "41009411", "household": "Pham Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41009411", "household": "Pham Household", "kind": "map", "owners": ["C0015"], "registration": "individual"}
+{"account": "41009685", "household": "Pham Household", "kind": "map", "owners": ["C0017"], "registration": "trust"}
+{"contact": "C0017", "household": "Pham Household", "kind": "issue", "type": "trust_no_trustee_cert"}
+{"contact": "C0018", "household": "Nolan Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41010066", "household": "Nolan Household", "kind": "map", "owners": ["C0018", "C0019"], "registration": "joint_wros"}
+{"account": "41010287", "household": "Nolan Household", "kind": "map", "owners": ["C0018"], "registration": "traditional_ira"}
+{"account": "41010859", "household": "Nolan Household", "kind": "map", "owners": ["C0018"], "registration": "roth_ira"}
+{"account": "41011229", "household": "Nolan Household", "kind": "map", "owners": ["C0019"], "registration": "traditional_ira"}
+{"account": "41011361", "household": "Nolan Household", "kind": "map", "owners": ["C0019"], "registration": "individual"}
+{"account": "41012168", "household": "Rinaldi Household", "kind": "map", "owners": ["C0020"], "registration": "traditional_ira"}
+{"account": "41012168", "contact": "C0020", "household": "Rinaldi Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41013059", "household": "Rinaldi Household", "kind": "map", "owners": ["C0020"], "registration": "rollover_ira"}
+{"account": "41013059", "contact": "C0020", "household": "Rinaldi Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41013731", "household": "Rinaldi Household", "kind": "map", "owners": ["C0020"], "registration": "individual"}
+{"account": "41013731", "contact": "C0020", "household": "Rinaldi Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41013867", "household": "Gilmore Household", "kind": "map", "owners": ["C0021"], "registration": "individual"}
+{"account": "41014693", "household": "Hale Household", "kind": "map", "owners": ["C0022", "C0023"], "registration": "joint_wros"}
+{"account": "41014990", "household": "Hale Household", "kind": "map", "owners": ["C0022"], "registration": "rollover_ira"}
+{"account": "41015354", "household": "Hale Household", "kind": "map", "owners": ["C0023"], "registration": "traditional_ira"}
+{"account": "41016350", "household": "Hale Household", "kind": "map", "owners": ["C0023"], "registration": "inherited_ira"}
+{"account": "41017079", "household": "Mortimer Household", "kind": "map", "owners": ["C0024"], "registration": "roth_ira"}
+{"account": "41017673", "household": "Mortimer Household", "kind": "map", "owners": ["C0024"], "registration": "individual"}
+{"account": "41017753", "household": "Underwood Household", "kind": "map", "owners": ["C0025"], "registration": "individual"}
+{"account": "41017962", "household": "Underwood Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41017962", "household": "Underwood Household", "kind": "map", "owners": ["C0026"], "registration": "utma"}
+{"account": "41018519", "household": "Kennedy Household", "kind": "map", "owners": ["C0029"], "registration": "traditional_ira"}
+{"account": "41019353", "household": "Kennedy Household", "kind": "map", "owners": ["C0029"], "registration": "roth_ira"}
+{"account": "41019851", "household": "Grady Household", "kind": "map", "owners": ["C0030"], "registration": "inherited_ira"}
+{"account": "41020748", "household": "Nakamura Household", "kind": "map", "owners": ["C0031"], "registration": "traditional_ira"}
+{"account": "41021318", "household": "Nakamura Household", "kind": "map", "owners": ["C0031"], "registration": "individual"}
+{"account": "41021479", "household": "Nakamura Household", "kind": "map", "owners": ["C0032"], "registration": "entity"}
+{"contact": "C0034", "household": "Dunleavy Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41021556", "household": "Dunleavy Household", "kind": "map", "owners": ["C0033", "C0034"], "registration": "joint_wros"}
+{"account": "41022506", "household": "Dunleavy Household", "kind": "map", "owners": ["C0033"], "registration": "traditional_ira"}
+{"account": "41023485", "household": "Dunleavy Household", "kind": "map", "owners": ["C0033"], "registration": "roth_ira"}
+{"account": "41024329", "household": "Dunleavy Household", "kind": "map", "owners": ["C0033"], "registration": "inherited_ira"}
+{"account": "41025267", "household": "Dunleavy Household", "kind": "map", "owners": ["C0034"], "registration": "traditional_ira"}
+{"account": "41025430", "household": "Dunleavy Household", "kind": "map", "owners": ["C0034"], "registration": "roth_ira"}
+{"account": "41025691", "household": "Dunleavy Household", "kind": "map", "owners": ["C0033"], "registration": "individual"}
+{"account": "41025871", "household": "Dunleavy Household", "kind": "map", "owners": ["C0035"], "registration": "trust"}
+{"account": "41026185", "household": "Dunleavy Household", "kind": "map", "owners": ["C0036"], "registration": "entity"}
+{"contact": "C0036", "household": "Dunleavy Household", "kind": "issue", "type": "entity_missing_signer"}
+{"account": "41027071", "household": "Holloway Household", "kind": "map", "owners": ["C0037"], "registration": "individual"}
+{"contact": "C0040", "household": "Lau Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41027656", "household": "Lau Household", "kind": "map", "owners": ["C0040"], "registration": "roth_ira"}
+{"account": "41028653", "household": "Lau Household", "kind": "map", "owners": ["C0041"], "registration": "traditional_ira"}
+{"account": "41029606", "household": "Lau Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41029606", "household": "Lau Household", "kind": "map", "owners": ["C0042"], "registration": "utma"}
+{"account": "41030359", "household": "Lau Household", "kind": "map", "owners": ["C0043"], "registration": "utma"}
+{"account": "41030674", "household": "Delgado Household", "kind": "map", "owners": ["C0044", "C0045"], "registration": "joint_wros"}
+{"account": "41030674", "contact": "C0045", "household": "Delgado Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41031309", "household": "Delgado Household", "kind": "map", "owners": ["C0044"], "registration": "traditional_ira"}
+{"account": "41031370", "household": "Delgado Household", "kind": "map", "owners": ["C0046"], "registration": "trust"}
+{"account": "41031370", "contact": "C0045", "household": "Delgado Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41031971", "household": "Kowalski Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41031971", "household": "Kowalski Household", "kind": "map", "owners": ["C0047", "C0048"], "registration": "joint_wros"}
+{"account": "41032263", "household": "Kowalski Household", "kind": "map", "owners": ["C0047"], "registration": "traditional_ira"}
+{"account": "41032374", "household": "Kowalski Household", "kind": "map", "owners": ["C0048"], "registration": "traditional_ira"}
+{"account": "41033135", "household": "Kowalski Household", "kind": "map", "owners": ["C0048"], "registration": "rollover_ira"}
+{"account": "41033227", "household": "Dempsey Household", "kind": "map", "owners": ["C0049", "C0050"], "registration": "joint_wros"}
+{"account": "41033700", "household": "Dempsey Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41033700", "household": "Dempsey Household", "kind": "map", "owners": ["C0050"], "registration": "traditional_ira"}
+{"account": "41034222", "household": "Dempsey Household", "kind": "map", "owners": ["C0050"], "registration": "roth_ira"}
+{"account": "41034328", "household": "Dempsey Household", "kind": "map", "owners": ["C0050"], "registration": "individual"}
+{"account": "41034499", "household": "Dempsey Household", "kind": "map", "owners": ["C0051"], "registration": "trust"}
+{"account": "41035149", "household": "Dempsey Household", "kind": "map", "owners": ["C0052"], "registration": "entity"}
+{"contact": "C0052", "household": "Dempsey Household", "kind": "issue", "type": "entity_missing_signer"}
+{"account": "41035419", "household": "Cheng Household", "kind": "map", "owners": ["C0053", "C0054"], "registration": "joint_wros"}
+{"account": "41035419", "contact": "C0053", "household": "Cheng Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41036287", "household": "Cheng Household", "kind": "map", "owners": ["C0054"], "registration": "traditional_ira"}
+{"account": "41036408", "household": "Cheng Household", "kind": "map", "owners": ["C0055"], "registration": "utma"}
+{"account": "41036408", "contact": "C0053", "household": "Cheng Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41037262", "household": "Galloway Household", "kind": "map", "owners": ["C0056"], "registration": "traditional_ira"}
+{"account": "41037713", "household": "Galloway Household", "kind": "map", "owners": ["C0057"], "registration": "utma"}
+{"account": "41038682", "household": "Xu Household", "kind": "map", "owners": ["C0059"], "registration": "traditional_ira"}
+{"account": "41039403", "household": "Xu Household", "kind": "map", "owners": ["C0059"], "registration": "individual"}
+{"account": "41039748", "household": "Hurwitz Household", "kind": "map", "owners": ["C0060"], "registration": "individual"}
+{"contact": "C0062", "household": "Wolfe Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41040123", "household": "Wolfe Household", "kind": "map", "owners": ["C0061"], "registration": "roth_ira"}
+{"account": "41040549", "household": "Wolfe Household", "kind": "map", "owners": ["C0062"], "registration": "traditional_ira"}
+{"account": "41041436", "household": "Wolfe Household", "kind": "map", "owners": ["C0062"], "registration": "individual"}
+{"account": "41041491", "household": "Wolfe Household", "kind": "map", "owners": ["C0063"], "registration": "trust"}
+{"account": "41042078", "household": "Navarro Household", "kind": "map", "owners": ["C0064", "C0065"], "registration": "joint_tic"}
+{"account": "41042764", "household": "Navarro Household", "kind": "map", "owners": ["C0064"], "registration": "traditional_ira"}
+{"account": "41043325", "household": "Navarro Household", "kind": "map", "owners": ["C0064"], "registration": "roth_ira"}
+{"account": "41043676", "household": "Navarro Household", "kind": "map", "owners": ["C0065"], "registration": "traditional_ira"}
+{"account": "41044110", "household": "Palmer Household", "kind": "map", "owners": ["C0066", "C0067"], "registration": "joint_wros"}
+{"account": "41044892", "household": "Palmer Household", "kind": "map", "owners": ["C0067"], "registration": "traditional_ira"}
+{"account": "41045401", "household": "Palmer Household", "kind": "map", "owners": ["C0067"], "registration": "roth_ira"}
+{"account": "41045524", "household": "Palmer Household", "kind": "map", "owners": ["C0066"], "registration": "individual"}
+{"account": "41046042", "household": "Palmer Household", "kind": "map", "owners": ["C0068"], "registration": "trust"}
+{"contact": "C0068", "household": "Palmer Household", "kind": "issue", "type": "trust_no_trustee_cert"}
+{"account": "41046240", "household": "Winslow Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41046240", "household": "Winslow Household", "kind": "map", "owners": ["C0069"], "registration": "sep_ira"}
+{"account": "41046422", "household": "Winslow Household", "kind": "issue", "type": "inherited_ira_titled_wrong"}
+{"account": "41046422", "household": "Winslow Household", "kind": "map", "owners": ["C0069"], "registration": "inherited_ira"}
+{"account": "41046609", "household": "Winslow Household", "kind": "map", "owners": ["C0070"], "registration": "traditional_ira"}
+{"account": "41047279", "household": "Sullivan Household", "kind": "map", "owners": ["C0071"], "registration": "traditional_ira"}
+{"account": "41047934", "household": "Sullivan Household", "kind": "map", "owners": ["C0071"], "registration": "rollover_ira"}
+{"account": "41048214", "household": "Sullivan Household", "kind": "map", "owners": ["C0071"], "registration": "individual"}
+{"account": "41048850", "household": "Sullivan Household", "kind": "map", "owners": ["C0072"], "registration": "trust"}
+{"contact": "C0074", "household": "Matsuda Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41049804", "household": "Matsuda Household", "kind": "map", "owners": ["C0073"], "registration": "traditional_ira"}
+{"account": "41050686", "household": "Matsuda Household", "kind": "map", "owners": ["C0074"], "registration": "traditional_ira"}
+{"account": "41050686", "contact": "C0074", "household": "Matsuda Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41051636", "household": "Matsuda Household", "kind": "map", "owners": ["C0074"], "registration": "roth_ira"}
+{"account": "41051636", "contact": "C0074", "household": "Matsuda Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41052270", "household": "Matsuda Household", "kind": "map", "owners": ["C0073"], "registration": "individual"}
+{"contact": "C0075", "household": "Zimmerman Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41053142", "household": "Zimmerman Household", "kind": "map", "owners": ["C0075"], "registration": "traditional_ira"}
+{"account": "41053558", "household": "Keller Household", "kind": "map", "owners": ["C0076", "C0077"], "registration": "joint_wros"}
+{"account": "41053626", "household": "Keller Household", "kind": "map", "owners": ["C0077"], "registration": "traditional_ira"}
+{"account": "41054579", "household": "Keller Household", "kind": "map", "owners": ["C0077"], "registration": "sep_ira"}
+{"contact": "C0079", "household": "Kramer Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41055164", "household": "Kramer Household", "kind": "map", "owners": ["C0078", "C0079"], "registration": "joint_wros"}
+{"account": "41055164", "contact": "C0078", "household": "Kramer Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41055685", "household": "Kramer Household", "kind": "map", "owners": ["C0079"], "registration": "traditional_ira"}
+{"account": "41056237", "household": "Thorne Household", "kind": "map", "owners": ["C0080"], "registration": "traditional_ira"}
+{"account": "41056420", "household": "Thorne Household", "kind": "map", "owners": ["C0080"], "registration": "individual"}
+{"account": "41056523", "household": "Thorne Household", "kind": "map", "owners": ["C0081"], "registration": "entity"}
+{"account": "41057458", "household": "Zhou Household", "kind": "map", "owners": ["C0082", "C0083"], "registration": "joint_wros"}
+{"account": "41058444", "household": "Zhou Household", "kind": "map", "owners": ["C0082"], "registration": "traditional_ira"}
+{"account": "41059423", "household": "Zhou Household", "kind": "map", "owners": ["C0084"], "registration": "trust"}
+{"account": "41059860", "household": "Patel Household", "kind": "map", "owners": ["C0085"], "registration": "traditional_ira"}
+{"account": "41060509", "household": "Patel Household", "kind": "map", "owners": ["C0086"], "registration": "traditional_ira"}
+{"account": "41060892", "household": "Patel Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41060892", "household": "Patel Household", "kind": "map", "owners": ["C0086"], "registration": "roth_ira"}
+{"contact": "C0087", "household": "Rafferty Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41061187", "household": "Rafferty Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41061187", "household": "Rafferty Household", "kind": "map", "owners": ["C0087", "C0088"], "registration": "joint_wros"}
+{"account": "41061897", "household": "Rafferty Household", "kind": "map", "owners": ["C0087"], "registration": "traditional_ira"}
+{"account": "41062487", "household": "Rafferty Household", "kind": "map", "owners": ["C0088"], "registration": "traditional_ira"}
+{"account": "41063150", "household": "Murata Household", "kind": "map", "owners": ["C0089"], "registration": "roth_ira"}
+{"account": "41063993", "household": "Forsythe Household", "kind": "map", "owners": ["C0092", "C0093"], "registration": "joint_wros"}
+{"account": "41064090", "household": "Forsythe Household", "kind": "map", "owners": ["C0092"], "registration": "roth_ira"}
+{"account": "41065042", "household": "Forsythe Household", "kind": "map", "owners": ["C0093"], "registration": "traditional_ira"}
+{"account": "41065080", "household": "Forsythe Household", "kind": "map", "owners": ["C0093"], "registration": "roth_ira"}
+{"account": "41065935", "household": "Forsythe Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41065935", "household": "Forsythe Household", "kind": "map", "owners": ["C0093"], "registration": "individual"}
+{"account": "41066167", "household": "Engel Household", "kind": "map", "owners": ["C0094"], "registration": "traditional_ira"}
+{"account": "41066797", "household": "Bancroft Household", "kind": "map", "owners": ["C0095"], "registration": "traditional_ira"}
+{"account": "41066797", "contact": "C0095", "household": "Bancroft Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41067706", "household": "Porter Household", "kind": "map", "owners": ["C0096"], "registration": "traditional_ira"}
+{"account": "41068663", "household": "Porter Household", "kind": "map", "owners": ["C0096"], "registration": "rollover_ira"}
+{"account": "41069597", "household": "Porter Household", "kind": "map", "owners": ["C0096"], "registration": "individual"}
+{"account": "41069975", "household": "Pierce Household", "kind": "map", "owners": ["C0097"], "registration": "traditional_ira"}
+{"account": "41070283", "household": "Pierce Household", "kind": "map", "owners": ["C0097"], "registration": "individual"}
+{"account": "41070925", "household": "Pierce Household", "kind": "map", "owners": ["C0099"], "registration": "trust"}
+{"account": "41071256", "household": "Haddad Household", "kind": "map", "owners": ["C0100"], "registration": "roth_ira"}
+{"account": "41072149", "household": "Haddad Household", "kind": "map", "owners": ["C0100"], "registration": "sep_ira"}
+{"account": "41072549", "household": "Haddad Household", "kind": "map", "owners": ["C0101"], "registration": "traditional_ira"}
+{"account": "41072928", "household": "Haddad Household", "kind": "map", "owners": ["C0101"], "registration": "roth_ira"}
+{"account": "41073678", "household": "Ingram Household", "kind": "map", "owners": ["C0102"], "registration": "traditional_ira"}
+{"account": "41073678", "contact": "C0102", "household": "Ingram Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41073802", "household": "Ingram Household", "kind": "issue", "type": "inherited_ira_titled_wrong"}
+{"account": "41073802", "household": "Ingram Household", "kind": "map", "owners": ["C0103"], "registration": "inherited_ira"}
+{"account": "41074250", "household": "Calloway Household", "kind": "map", "owners": ["C0104", "C0105"], "registration": "joint_tic"}
+{"account": "41074250", "contact": "C0104", "household": "Calloway Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41074250", "contact": "C0105", "household": "Calloway Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41074285", "household": "Calloway Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41074285", "household": "Calloway Household", "kind": "map", "owners": ["C0105"], "registration": "traditional_ira"}
+{"account": "41074285", "contact": "C0105", "household": "Calloway Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41074540", "household": "Cohen Household", "kind": "map", "owners": ["C0106", "C0107"], "registration": "joint_tic"}
+{"account": "41075488", "household": "Cohen Household", "kind": "map", "owners": ["C0106"], "registration": "traditional_ira"}
+{"account": "41075956", "household": "Lillian Koenig Household", "kind": "map", "owners": ["C0107"], "registration": "roth_ira"}
+{"account": "41076504", "household": "McCarthy Household", "kind": "map", "owners": ["C0108", "C0109"], "registration": "joint_wros"}
+{"account": "41077495", "household": "McCarthy Household", "kind": "map", "owners": ["C0108"], "registration": "rollover_ira"}
+{"account": "41077779", "household": "McCarthy Household", "kind": "map", "owners": ["C0109"], "registration": "traditional_ira"}
+{"account": "41077893", "household": "McCarthy Household", "kind": "map", "owners": ["C0109"], "registration": "roth_ira"}
+{"account": "41078752", "household": "McCarthy Household", "kind": "map", "owners": ["C0108"], "registration": "individual"}
+{"account": "41079508", "household": "Pacheco Household", "kind": "map", "owners": ["C0110"], "registration": "traditional_ira"}
+{"account": "41079508", "contact": "C0110", "household": "Pacheco Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41080279", "household": "Pacheco Household", "kind": "map", "owners": ["C0110"], "registration": "roth_ira"}
+{"account": "41080279", "contact": "C0110", "household": "Pacheco Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41080806", "household": "Pacheco Household", "kind": "map", "owners": ["C0110"], "registration": "sep_ira"}
+{"account": "41080806", "contact": "C0110", "household": "Pacheco Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41081577", "household": "Pacheco Household", "kind": "map", "owners": ["C0111"], "registration": "traditional_ira"}
+{"account": "41081667", "household": "Pacheco Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41081667", "household": "Pacheco Household", "kind": "map", "owners": ["C0112"], "registration": "utma"}
+{"account": "41081667", "contact": "C0110", "household": "Pacheco Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41082614", "household": "Reyes Household", "kind": "map", "owners": ["C0114"], "registration": "traditional_ira"}
+{"contact": "C0115", "household": "Jensen Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41083379", "household": "Jensen Household", "kind": "map", "owners": ["C0115"], "registration": "traditional_ira"}
+{"account": "41083401", "household": "Jensen Household", "kind": "map", "owners": ["C0115"], "registration": "roth_ira"}
+{"account": "41084166", "household": "Jensen Household", "kind": "map", "owners": ["C0115"], "registration": "sep_ira"}
+{"account": "41084577", "household": "Jankowski Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41084577", "household": "Jankowski Household", "kind": "map", "owners": ["C0116", "C0117"], "registration": "joint_wros"}
+{"account": "41084577", "contact": "C0117", "household": "Jankowski Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41085179", "household": "Pruitt Household", "kind": "map", "owners": ["C0118", "C0119"], "registration": "joint_wros"}
+{"account": "41086050", "household": "Pruitt Household", "kind": "map", "owners": ["C0119"], "registration": "traditional_ira"}
+{"account": "41086685", "household": "Pruitt Household", "kind": "map", "owners": ["C0118"], "registration": "individual"}
+{"account": "41086937", "household": "Kagan Household", "kind": "map", "owners": ["C0120", "C0121"], "registration": "joint_wros"}
+{"account": "41086937", "contact": "C0121", "household": "Kagan Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41087207", "household": "Kagan Household", "kind": "map", "owners": ["C0121"], "registration": "inherited_ira"}
+{"account": "41087207", "contact": "C0121", "household": "Kagan Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41087538", "household": "Kagan Household", "kind": "map", "owners": ["C0122"], "registration": "entity"}
+{"account": "41088326", "household": "Ostrowski Household", "kind": "map", "owners": ["C0123", "C0124"], "registration": "joint_wros"}
+{"account": "41088889", "household": "Ostrowski Household", "kind": "map", "owners": ["C0124"], "registration": "inherited_ira"}
+{"account": "41089646", "household": "Quinn Household", "kind": "map", "owners": ["C0125"], "registration": "joint_wros"}
+{"contact": "C0127", "household": "Porter Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41090493", "household": "Porter Household", "kind": "map", "owners": ["C0127"], "registration": "traditional_ira"}
+{"contact": "C0128", "household": "Bennett Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41090597", "household": "Bennett Household", "kind": "map", "owners": ["C0128", "C0129"], "registration": "joint_wros"}
+{"account": "41090742", "household": "Bennett Household", "kind": "map", "owners": ["C0128"], "registration": "traditional_ira"}
+{"account": "41090860", "household": "Bennett Household", "kind": "map", "owners": ["C0128"], "registration": "sep_ira"}
+{"account": "41091169", "household": "Bennett Household", "kind": "map", "owners": ["C0129"], "registration": "traditional_ira"}
+{"account": "41091622", "household": "Bennett Household", "kind": "map", "owners": ["C0129"], "registration": "roth_ira"}
+{"account": "41091838", "household": "Bennett Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41091838", "household": "Bennett Household", "kind": "map", "owners": ["C0130"], "registration": "utma"}
+{"account": "41092260", "household": "Bennett Household", "kind": "map", "owners": ["C0131"], "registration": "utma"}
+{"account": "41092295", "household": "Roche Household", "kind": "map", "owners": ["C0132"], "registration": "roth_ira"}
+{"account": "41092655", "household": "Roche Household", "kind": "map", "owners": ["C0132"], "registration": "rollover_ira"}
+{"account": "41093082", "household": "Roche Household", "kind": "map", "owners": ["C0133"], "registration": "traditional_ira"}
+{"account": "41093198", "household": "Roche Household", "kind": "map", "owners": ["C0133"], "registration": "individual"}
+{"account": "41093662", "household": "Roche Household", "kind": "map", "owners": ["C0134"], "registration": "trust"}
+{"contact": "C0135", "household": "Petrov Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41094497", "household": "Petrov Household", "kind": "map", "owners": ["C0135"], "registration": "traditional_ira"}
+{"account": "41095383", "household": "Petrov Household", "kind": "map", "owners": ["C0135"], "registration": "individual"}
+{"account": "41096103", "household": "Landry Household", "kind": "map", "owners": ["C0136", "C0137"], "registration": "joint_wros"}
+{"account": "41096626", "household": "Landry Household", "kind": "map", "owners": ["C0136"], "registration": "traditional_ira"}
+{"account": "41097011", "household": "Landry Household", "kind": "map", "owners": ["C0136"], "registration": "roth_ira"}
+{"account": "41097718", "household": "Landry Household", "kind": "map", "owners": ["C0137"], "registration": "traditional_ira"}
+{"account": "41097813", "household": "Landry Household", "kind": "map", "owners": ["C0137"], "registration": "rollover_ira"}
+{"account": "41097898", "household": "Doherty Household", "kind": "map", "owners": ["C0138"], "registration": "traditional_ira"}
+{"account": "41098469", "household": "Doherty Household", "kind": "map", "owners": ["C0138"], "registration": "roth_ira"}
+{"account": "41099203", "household": "Doherty Household", "kind": "map", "owners": ["C0138"], "registration": "rollover_ira"}
+{"account": "41099404", "household": "Rao Household", "kind": "map", "owners": ["C0139", "C0140"], "registration": "joint_wros"}
+{"account": "41099538", "household": "Rao Household", "kind": "issue", "type": "inherited_ira_titled_wrong"}
+{"account": "41099538", "household": "Rao Household", "kind": "map", "owners": ["C0140"], "registration": "inherited_ira"}
+{"account": "41100413", "household": "Rao Household", "kind": "map", "owners": ["C0139"], "registration": "individual"}
+{"contact": "C0142", "household": "Lerner Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41101185", "household": "Lerner Household", "kind": "map", "owners": ["C0141", "C0142"], "registration": "joint_wros"}
+{"account": "41101585", "household": "Lerner Household", "kind": "map", "owners": ["C0141"], "registration": "traditional_ira"}
+{"account": "41101733", "household": "Lerner Household", "kind": "map", "owners": ["C0141"], "registration": "rollover_ira"}
+{"account": "41102378", "household": "Lerner Household", "kind": "map", "owners": ["C0142"], "registration": "traditional_ira"}
+{"account": "41103075", "household": "Lerner Household", "kind": "map", "owners": ["C0141"], "registration": "individual"}
+{"account": "41104068", "household": "Vance Household", "kind": "map", "owners": ["C0143", "C0144"], "registration": "joint_tic"}
+{"account": "41105056", "household": "Vance Household", "kind": "map", "owners": ["C0143"], "registration": "traditional_ira"}
+{"account": "41105184", "household": "Vance Household", "kind": "map", "owners": ["C0144"], "registration": "traditional_ira"}
+{"account": "41105888", "household": "Vance Household", "kind": "map", "owners": ["C0144"], "registration": "individual"}
+{"account": "41106341", "household": "Vance Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41106341", "household": "Vance Household", "kind": "map", "owners": ["C0145"], "registration": "trust"}
+{"contact": "C0145", "household": "Vance Household", "kind": "issue", "type": "trust_no_trustee_cert"}
+{"account": "41106926", "household": "Kaplan Household", "kind": "map", "owners": ["C0146"], "registration": "traditional_ira"}
+{"account": "41107606", "household": "Kaplan Household", "kind": "map", "owners": ["C0147"], "registration": "rollover_ira"}
+{"account": "41108483", "household": "Saito Household", "kind": "map", "owners": ["C0148", "C0149"], "registration": "joint_wros"}
+{"account": "41108483", "contact": "C0149", "household": "Saito Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41109269", "household": "Saito Household", "kind": "map", "owners": ["C0149"], "registration": "sep_ira"}
+{"account": "41109269", "contact": "C0149", "household": "Saito Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41109297", "household": "Saito Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41109297", "household": "Saito Household", "kind": "map", "owners": ["C0150"], "registration": "utma"}
+{"account": "41109297", "contact": "C0149", "household": "Saito Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41109893", "household": "Saito Household", "kind": "map", "owners": ["C0152"], "registration": "entity"}
+{"account": "41110771", "household": "Drummond Household", "kind": "map", "owners": ["C0153"], "registration": "traditional_ira"}
+{"account": "41111378", "household": "Drummond Household", "kind": "map", "owners": ["C0154"], "registration": "trust"}
+{"contact": "C0155", "household": "Hurwitz Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41111688", "household": "Hurwitz Household", "kind": "map", "owners": ["C0155"], "registration": "traditional_ira"}
+{"account": "41111688", "contact": "C0155", "household": "Hurwitz Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41112432", "household": "Hurwitz Household", "kind": "map", "owners": ["C0155"], "registration": "rollover_ira"}
+{"account": "41112432", "contact": "C0155", "household": "Hurwitz Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41112757", "household": "Pellegrino Household", "kind": "map", "owners": ["C0156", "C0157"], "registration": "joint_wros"}
+{"account": "41112757", "contact": "C0156", "household": "Pellegrino Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41112956", "household": "Pellegrino Household", "kind": "map", "owners": ["C0156"], "registration": "traditional_ira"}
+{"account": "41112956", "contact": "C0156", "household": "Pellegrino Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41113928", "household": "Pellegrino Household", "kind": "map", "owners": ["C0156"], "registration": "rollover_ira"}
+{"account": "41113928", "contact": "C0156", "household": "Pellegrino Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41114708", "household": "Pellegrino Household", "kind": "map", "owners": ["C0157"], "registration": "roth_ira"}
+{"account": "41115232", "household": "Abrams Household", "kind": "map", "owners": ["C0159"], "registration": "traditional_ira"}
+{"account": "41115866", "household": "Abrams Household", "kind": "map", "owners": ["C0160"], "registration": "trust"}
+{"contact": "C0160", "household": "Abrams Household", "kind": "issue", "type": "trust_no_trustee_cert"}
+{"contact": "C0162", "household": "Barlow Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41116310", "household": "Barlow Household", "kind": "map", "owners": ["C0161", "C0162"], "registration": "joint_wros"}
+{"account": "41117211", "household": "Barlow Household", "kind": "map", "owners": ["C0162"], "registration": "traditional_ira"}
+{"account": "41117552", "household": "Barlow Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41117552", "household": "Barlow Household", "kind": "map", "owners": ["C0163"], "registration": "utma"}
+{"account": "41117873", "household": "Barlow Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41117873", "household": "Barlow Household", "kind": "map", "owners": ["C0164"], "registration": "utma"}
+{"account": "41117884", "household": "Barlow Household", "kind": "map", "owners": ["C0165"], "registration": "trust"}
+{"account": "41118602", "household": "Ibarra Household", "kind": "map", "owners": ["C0166", "C0167"], "registration": "joint_wros"}
+{"account": "41119195", "household": "Ibarra Household", "kind": "map", "owners": ["C0166"], "registration": "traditional_ira"}
+{"account": "41119927", "household": "Ibarra Household", "kind": "map", "owners": ["C0167"], "registration": "traditional_ira"}
+{"account": "41120054", "household": "Ibarra Household", "kind": "map", "owners": ["C0167"], "registration": "roth_ira"}
+{"account": "41120142", "household": "Lachance Household", "kind": "map", "owners": ["C0168"], "registration": "traditional_ira"}
+{"account": "41120827", "household": "Lachance Household", "kind": "map", "owners": ["C0168"], "registration": "roth_ira"}
+{"account": "41121135", "household": "Tanaka Household", "kind": "map", "owners": ["C0170", "C0171"], "registration": "joint_wros"}
+{"account": "41121764", "household": "Tanaka Household", "kind": "map", "owners": ["C0170"], "registration": "traditional_ira"}
+{"account": "41122161", "household": "Tanaka Household", "kind": "map", "owners": ["C0171"], "registration": "traditional_ira"}
+{"account": "41122858", "household": "Tanaka Household", "kind": "map", "owners": ["C0172"], "registration": "utma"}
+{"contact": "C0173", "household": "Ueda Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41123239", "household": "Ueda Household", "kind": "map", "owners": ["C0173", "C0174"], "registration": "joint_wros"}
+{"account": "41123239", "contact": "C0174", "household": "Ueda Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41123998", "household": "Ueda Household", "kind": "map", "owners": ["C0173"], "registration": "traditional_ira"}
+{"account": "41124120", "household": "Ueda Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41124120", "household": "Ueda Household", "kind": "map", "owners": ["C0173"], "registration": "roth_ira"}
+{"account": "41124232", "household": "Ueda Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41124232", "household": "Ueda Household", "kind": "map", "owners": ["C0174"], "registration": "traditional_ira"}
+{"account": "41124232", "contact": "C0174", "household": "Ueda Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41125198", "household": "Ueda Household", "kind": "map", "owners": ["C0174"], "registration": "rollover_ira"}
+{"account": "41125198", "contact": "C0174", "household": "Ueda Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41125863", "household": "Vasquez Household", "kind": "map", "owners": ["C0175", "C0176"], "registration": "joint_wros"}
+{"account": "41126107", "household": "Vasquez Household", "kind": "map", "owners": ["C0175"], "registration": "traditional_ira"}
+{"contact": "C0177", "household": "Yamamoto Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"contact": "C0178", "household": "Yamamoto Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41127000", "household": "Yamamoto Household", "kind": "map", "owners": ["C0177", "C0178"], "registration": "joint_wros"}
+{"account": "41127087", "household": "Yamamoto Household", "kind": "map", "owners": ["C0177"], "registration": "traditional_ira"}
+{"account": "41127160", "household": "Yamamoto Household", "kind": "issue", "type": "inherited_ira_titled_wrong"}
+{"account": "41127160", "household": "Yamamoto Household", "kind": "map", "owners": ["C0177"], "registration": "inherited_ira"}
+{"account": "41127717", "household": "Yamamoto Household", "kind": "map", "owners": ["C0178"], "registration": "traditional_ira"}
+{"account": "41128666", "household": "Fitzgerald Household", "kind": "map", "owners": ["C0179", "C0180"], "registration": "joint_tic"}
+{"account": "41129492", "household": "Fitzgerald Household", "kind": "map", "owners": ["C0179"], "registration": "traditional_ira"}
+{"account": "41130102", "household": "Fitzgerald Household", "kind": "map", "owners": ["C0182"], "registration": "utma"}
+{"account": "41130946", "household": "Fitzgerald Household", "kind": "map", "owners": ["C0183"], "registration": "trust"}
+{"account": "41131429", "household": "Archer Household", "kind": "map", "owners": ["C0184", "C0185"], "registration": "joint_wros"}
+{"account": "41131776", "household": "Archer Household", "kind": "map", "owners": ["C0185"], "registration": "traditional_ira"}
+{"account": "41132498", "household": "Archer Household", "kind": "map", "owners": ["C0185"], "registration": "rollover_ira"}
+{"account": "41133122", "household": "Archer Household", "kind": "map", "owners": ["C0184"], "registration": "individual"}
+{"account": "41133168", "household": "Bose Household", "kind": "map", "owners": ["C0186"], "registration": "rollover_ira"}
+{"account": "41133872", "household": "Bose Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41133872", "household": "Bose Household", "kind": "map", "owners": ["C0189"], "registration": "trust"}
+{"account": "41134737", "household": "Esposito Household", "kind": "map", "owners": ["C0190", "C0191"], "registration": "joint_tic"}
+{"account": "41134952", "household": "Esposito Household", "kind": "map", "owners": ["C0190"], "registration": "traditional_ira"}
+{"account": "41135160", "household": "Hendricks Household", "kind": "map", "owners": ["C0192", "C0193"], "registration": "joint_wros"}
+{"account": "41135465", "household": "Hendricks Household", "kind": "map", "owners": ["C0192"], "registration": "traditional_ira"}
+{"account": "41136100", "household": "Hendricks Household", "kind": "map", "owners": ["C0192"], "registration": "sep_ira"}
+{"account": "41136798", "household": "Hendricks Household", "kind": "map", "owners": ["C0193"], "registration": "roth_ira"}
+{"account": "41137524", "household": "Hayashi Household", "kind": "map", "owners": ["C0194", "C0195"], "registration": "joint_wros"}
+{"account": "41137578", "household": "Hayashi Household", "kind": "map", "owners": ["C0195"], "registration": "traditional_ira"}
+{"account": "41138068", "household": "Hayashi Household", "kind": "map", "owners": ["C0195"], "registration": "roth_ira"}
+{"account": "41138886", "household": "Hayashi Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41138886", "household": "Hayashi Household", "kind": "map", "owners": ["C0194"], "registration": "individual"}
+{"account": "41139311", "household": "Molina Household", "kind": "map", "owners": ["C0196", "C0197"], "registration": "joint_wros"}
+{"account": "41139311", "contact": "C0197", "household": "Molina Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41139468", "household": "Molina Household", "kind": "map", "owners": ["C0197"], "registration": "traditional_ira"}
+{"account": "41139468", "contact": "C0197", "household": "Molina Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41139754", "household": "Molina Household", "kind": "map", "owners": ["C0197"], "registration": "individual"}
+{"account": "41139754", "contact": "C0197", "household": "Molina Household", "kind": "issue", "type": "name_mismatch"}
+{"contact": "C0198", "household": "Seidel Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"contact": "C0199", "household": "Seidel Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41140211", "household": "Seidel Household", "kind": "map", "owners": ["C0198", "C0199"], "registration": "joint_wros"}
+{"account": "41141204", "household": "Seidel Household", "kind": "map", "owners": ["C0198"], "registration": "traditional_ira"}
+{"account": "41141523", "household": "Seidel Household", "kind": "issue", "type": "inherited_ira_titled_wrong"}
+{"account": "41141523", "household": "Seidel Household", "kind": "map", "owners": ["C0198"], "registration": "inherited_ira"}
+{"account": "41141668", "household": "Seidel Household", "kind": "map", "owners": ["C0199"], "registration": "traditional_ira"}
+{"account": "41142055", "household": "Seidel Household", "kind": "map", "owners": ["C0199"], "registration": "sep_ira"}
+{"account": "41142597", "household": "Sandoval Household", "kind": "map", "owners": ["C0200", "C0201"], "registration": "joint_wros"}
+{"account": "41143489", "household": "Sandoval Household", "kind": "map", "owners": ["C0200"], "registration": "traditional_ira"}
+{"account": "41144203", "household": "Sandoval Household", "kind": "map", "owners": ["C0201"], "registration": "roth_ira"}
+{"account": "41144509", "household": "Marsh Household", "kind": "map", "owners": ["C0202", "C0203"], "registration": "joint_tic"}
+{"account": "41145188", "household": "Marsh Household", "kind": "map", "owners": ["C0202"], "registration": "roth_ira"}
+{"account": "41145729", "household": "Marsh Household", "kind": "issue", "type": "inherited_ira_titled_wrong"}
+{"account": "41145729", "household": "Marsh Household", "kind": "map", "owners": ["C0202"], "registration": "inherited_ira"}
+{"account": "41146311", "household": "Marsh Household", "kind": "map", "owners": ["C0203"], "registration": "rollover_ira"}
+{"contact": "C0205", "household": "Park Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41146884", "household": "Park Household", "kind": "map", "owners": ["C0204"], "registration": "traditional_ira"}
+{"account": "41147691", "household": "Park Household", "kind": "map", "owners": ["C0204"], "registration": "roth_ira"}
+{"account": "41148555", "household": "Park Household", "kind": "map", "owners": ["C0205"], "registration": "sep_ira"}
+{"account": "41148996", "household": "Steiner Household", "kind": "map", "owners": ["C0206", "C0207"], "registration": "joint_wros"}
+{"account": "41149208", "household": "Steiner Household", "kind": "map", "owners": ["C0206"], "registration": "traditional_ira"}
+{"account": "41149388", "household": "Steiner Household", "kind": "map", "owners": ["C0206"], "registration": "rollover_ira"}
+{"account": "41149922", "household": "Steiner Household", "kind": "map", "owners": ["C0207"], "registration": "traditional_ira"}
+{"account": "41150040", "household": "Steiner Household", "kind": "map", "owners": ["C0207"], "registration": "rollover_ira"}
+{"account": "41150062", "household": "Steiner Household", "kind": "map", "owners": ["C0206"], "registration": "individual"}
+{"account": "41150255", "household": "Wexler Household", "kind": "map", "owners": ["C0208", "C0209"], "registration": "joint_wros"}
+{"account": "41150255", "contact": "C0208", "household": "Wexler Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41150255", "contact": "C0209", "household": "Wexler Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41150632", "household": "Wexler Household", "kind": "map", "owners": ["C0208"], "registration": "roth_ira"}
+{"account": "41150632", "contact": "C0208", "household": "Wexler Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41151399", "household": "Wexler Household", "kind": "map", "owners": ["C0209"], "registration": "traditional_ira"}
+{"account": "41151399", "contact": "C0209", "household": "Wexler Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41152042", "household": "Wexler Household", "kind": "map", "owners": ["C0209"], "registration": "roth_ira"}
+{"account": "41152042", "contact": "C0209", "household": "Wexler Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41152873", "household": "Everett Household", "kind": "map", "owners": ["C0210", "C0211"], "registration": "joint_tic"}
+{"account": "41152873", "contact": "C0211", "household": "Everett Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41153428", "household": "Everett Household", "kind": "map", "owners": ["C0210"], "registration": "traditional_ira"}
+{"account": "41153458", "household": "Everett Household", "kind": "map", "owners": ["C0211"], "registration": "traditional_ira"}
+{"account": "41153458", "contact": "C0211", "household": "Everett Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41153505", "household": "Everett Household", "kind": "map", "owners": ["C0211"], "registration": "roth_ira"}
+{"account": "41153505", "contact": "C0211", "household": "Everett Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41154467", "household": "Everett Household", "kind": "map", "owners": ["C0211"], "registration": "rollover_ira"}
+{"account": "41154467", "contact": "C0211", "household": "Everett Household", "kind": "issue", "type": "name_mismatch"}
+{"contact": "C0212", "household": "Jansen Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"contact": "C0213", "household": "Jansen Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41155286", "household": "Jansen Household", "kind": "map", "owners": ["C0212", "C0213"], "registration": "joint_wros"}
+{"account": "41155487", "household": "Jansen Household", "kind": "map", "owners": ["C0212"], "registration": "traditional_ira"}
+{"account": "41155742", "household": "Jansen Household", "kind": "map", "owners": ["C0212"], "registration": "roth_ira"}
+{"account": "41156466", "household": "Jansen Household", "kind": "map", "owners": ["C0213"], "registration": "traditional_ira"}
+{"account": "41156867", "household": "Jansen Household", "kind": "map", "owners": ["C0212"], "registration": "individual"}
+{"account": "41157669", "household": "Trevino Household", "kind": "map", "owners": ["C0214"], "registration": "individual"}
+{"account": "41157939", "household": "Hoffman Household", "kind": "map", "owners": ["C0215", "C0216"], "registration": "joint_wros"}
+{"account": "41157939", "contact": "C0216", "household": "Hoffman Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41158928", "household": "Hoffman Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41158928", "household": "Hoffman Household", "kind": "map", "owners": ["C0215"], "registration": "traditional_ira"}
+{"account": "41158949", "household": "Hoffman Household", "kind": "map", "owners": ["C0215"], "registration": "roth_ira"}
+{"account": "41159454", "household": "Dalton Household", "kind": "map", "owners": ["C0217", "C0218"], "registration": "joint_wros"}
+{"account": "41160182", "household": "Dalton Household", "kind": "map", "owners": ["C0217"], "registration": "traditional_ira"}
+{"account": "41160941", "household": "Dalton Household", "kind": "map", "owners": ["C0218"], "registration": "traditional_ira"}
+{"account": "41160983", "household": "Novak Household", "kind": "map", "owners": ["C0219", "C0220"], "registration": "joint_wros"}
+{"account": "41161178", "household": "Novak Household", "kind": "map", "owners": ["C0220"], "registration": "roth_ira"}
+{"account": "41161939", "household": "Novak Household", "kind": "map", "owners": ["C0220"], "registration": "sep_ira"}
+{"contact": "C0222", "household": "Nancy Varga Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41162333", "household": "Harrington Household", "kind": "map", "owners": ["C0221", "C0222"], "registration": "joint_wros"}
+{"account": "41163037", "household": "Harrington Household", "kind": "map", "owners": ["C0221"], "registration": "traditional_ira"}
+{"account": "41163771", "household": "Harrington Household", "kind": "map", "owners": ["C0221"], "registration": "rollover_ira"}
+{"account": "41164572", "household": "Harrington Household", "kind": "map", "owners": ["C0221"], "registration": "sep_ira"}
+{"account": "41165548", "household": "Nancy Varga Household", "kind": "map", "owners": ["C0222"], "registration": "traditional_ira"}
+{"account": "41166291", "household": "Albright Household", "kind": "map", "owners": ["C0223"], "registration": "roth_ira"}
+{"account": "41166431", "household": "Albright Household", "kind": "map", "owners": ["C0223"], "registration": "individual"}
+{"account": "41167083", "household": "Madden Household", "kind": "map", "owners": ["C0225"], "registration": "traditional_ira"}
+{"account": "41167266", "household": "Madden Household", "kind": "map", "owners": ["C0225"], "registration": "sep_ira"}
+{"contact": "C0226", "household": "Jacobs Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41167811", "household": "Jacobs Household", "kind": "map", "owners": ["C0226", "C0227"], "registration": "joint_wros"}
+{"account": "41167811", "contact": "C0227", "household": "Alice Jacobs Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41168799", "household": "Jacobs Household", "kind": "map", "owners": ["C0226"], "registration": "inherited_ira"}
+{"account": "41169043", "household": "Jacobs Household", "kind": "map", "owners": ["C0229"], "registration": "utma"}
+{"account": "41169379", "household": "Ellison Household", "kind": "map", "owners": ["C0230"], "registration": "joint_wros"}
+{"account": "41169428", "household": "Ellison Household", "kind": "map", "owners": ["C0230"], "registration": "roth_ira"}
+{"account": "41169768", "household": "Fujita Household", "kind": "map", "owners": ["C0232"], "registration": "roth_ira"}
+{"account": "41169768", "contact": "C0232", "household": "Fujita Household", "kind": "issue", "type": "name_mismatch"}
+{"contact": "C0233", "household": "Nadler Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41170346", "household": "Nadler Household", "kind": "map", "owners": ["C0233", "C0234"], "registration": "joint_wros"}
+{"account": "41170346", "contact": "C0233", "household": "Nadler Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41170455", "household": "Nadler Household", "kind": "map", "owners": ["C0233"], "registration": "traditional_ira"}
+{"account": "41170455", "contact": "C0233", "household": "Nadler Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41171372", "household": "Nadler Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41171372", "household": "Nadler Household", "kind": "map", "owners": ["C0235"], "registration": "utma"}
+{"contact": "C0236", "household": "Fischer Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41171492", "household": "Fischer Household", "kind": "map", "owners": ["C0236"], "registration": "traditional_ira"}
+{"account": "41171976", "household": "Fischer Household", "kind": "map", "owners": ["C0236"], "registration": "roth_ira"}
+{"account": "41172166", "household": "Fischer Household", "kind": "map", "owners": ["C0236"], "registration": "individual"}
+{"account": "41172442", "household": "Strand Household", "kind": "map", "owners": ["C0237", "C0238"], "registration": "joint_wros"}
+{"account": "41173196", "household": "Strand Household", "kind": "map", "owners": ["C0237"], "registration": "traditional_ira"}
+{"account": "41174092", "household": "Strand Household", "kind": "map", "owners": ["C0238"], "registration": "traditional_ira"}
+{"account": "41174338", "household": "Strand Household", "kind": "map", "owners": ["C0239"], "registration": "utma"}
+{"account": "41174693", "household": "Volkov Household", "kind": "map", "owners": ["C0240", "C0241"], "registration": "joint_wros"}
+{"account": "41174693", "contact": "C0240", "household": "Volkov Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41175056", "household": "Volkov Household", "kind": "map", "owners": ["C0240"], "registration": "roth_ira"}
+{"account": "41175056", "contact": "C0240", "household": "Volkov Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41175710", "household": "Volkov Household", "kind": "map", "owners": ["C0241"], "registration": "rollover_ira"}
+{"account": "41176657", "household": "Salazar Household", "kind": "map", "owners": ["C0242", "C0243"], "registration": "joint_tic"}
+{"account": "41176960", "household": "Silva Household", "kind": "map", "owners": ["C0244"], "registration": "traditional_ira"}
+{"account": "41177924", "household": "Silva Household", "kind": "map", "owners": ["C0244"], "registration": "rollover_ira"}
+{"contact": "C0247", "household": "Lefebvre Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41178513", "household": "Lefebvre Household", "kind": "map", "owners": ["C0246", "C0247"], "registration": "joint_wros"}
+{"account": "41178688", "household": "Lefebvre Household", "kind": "map", "owners": ["C0247"], "registration": "traditional_ira"}
+{"contact": "C0248", "household": "Markowitz Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41178850", "household": "Markowitz Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41178850", "household": "Markowitz Household", "kind": "map", "owners": ["C0248"], "registration": "traditional_ira"}
+{"account": "41179282", "household": "Markowitz Household", "kind": "map", "owners": ["C0249"], "registration": "traditional_ira"}
+{"account": "41180026", "household": "Khoury Household", "kind": "map", "owners": ["C0250"], "registration": "traditional_ira"}
+{"account": "41180046", "household": "Khoury Household", "kind": "map", "owners": ["C0250"], "registration": "roth_ira"}
+{"account": "41180991", "household": "Khoury Household", "kind": "map", "owners": ["C0251"], "registration": "utma"}
+{"account": "41181266", "household": "Khoury Household", "kind": "map", "owners": ["C0252"], "registration": "utma"}
+{"account": "41181456", "household": "Shah Household", "kind": "map", "owners": ["C0253"], "registration": "individual"}
+{"account": "41182274", "household": "Mendel Household", "kind": "map", "owners": ["C0254"], "registration": "roth_ira"}
+{"account": "41182274", "contact": "C0254", "household": "Mendel Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41182525", "household": "Mendel Household", "kind": "map", "owners": ["C0254"], "registration": "individual"}
+{"account": "41182525", "contact": "C0254", "household": "Mendel Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41183075", "household": "Lund Household", "kind": "map", "owners": ["C0255"], "registration": "traditional_ira"}
+{"account": "41183397", "household": "Lund Household", "kind": "map", "owners": ["C0255"], "registration": "rollover_ira"}
+{"account": "41183710", "household": "Lund Household", "kind": "map", "owners": ["C0255"], "registration": "individual"}
+{"account": "41184391", "household": "Lund Household", "kind": "map", "owners": ["C0257"], "registration": "utma"}
+{"account": "41185045", "household": "Olsen Household", "kind": "map", "owners": ["C0259"], "registration": "traditional_ira"}
+{"account": "41185415", "household": "Olsen Household", "kind": "issue", "type": "inherited_ira_titled_wrong"}
+{"account": "41185415", "household": "Olsen Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41185415", "household": "Olsen Household", "kind": "map", "owners": ["C0259"], "registration": "inherited_ira"}
+{"account": "41186074", "household": "Morrow Household", "kind": "map", "owners": ["C0260"], "registration": "individual"}
+{"account": "41186204", "household": "Brandt Household", "kind": "map", "owners": ["C0262"], "registration": "traditional_ira"}
+{"account": "41186951", "household": "Montague Household", "kind": "map", "owners": ["C0264"], "registration": "traditional_ira"}
+{"account": "41187714", "household": "Montague Household", "kind": "map", "owners": ["C0265"], "registration": "traditional_ira"}
+{"account": "41187967", "household": "Montague Household", "kind": "map", "owners": ["C0265"], "registration": "roth_ira"}
+{"account": "41188821", "household": "Meyer Household", "kind": "map", "owners": ["C0266"], "registration": "traditional_ira"}
+{"account": "41188964", "household": "Falkner Household", "kind": "map", "owners": ["C0268"], "registration": "traditional_ira"}
+{"account": "41189029", "household": "Falkner Household", "kind": "map", "owners": ["C0268"], "registration": "roth_ira"}
+{"account": "41189868", "household": "Falkner Household", "kind": "map", "owners": ["C0268"], "registration": "individual"}
+{"account": "41190841", "household": "Schaefer Household", "kind": "map", "owners": ["C0269"], "registration": "traditional_ira"}
+{"account": "41191439", "household": "Schaefer Household", "kind": "map", "owners": ["C0270"], "registration": "traditional_ira"}
+{"account": "41191671", "household": "Schaefer Household", "kind": "map", "owners": ["C0270"], "registration": "rollover_ira"}
+{"account": "41192267", "household": "Schaefer Household", "kind": "map", "owners": ["C0270"], "registration": "sep_ira"}
+{"account": "41193226", "household": "Costa Household", "kind": "map", "owners": ["C0271"], "registration": "traditional_ira"}
+{"account": "41193347", "household": "Costa Household", "kind": "map", "owners": ["C0271"], "registration": "individual"}
+{"account": "41193875", "household": "Kumar Household", "kind": "map", "owners": ["C0272"], "registration": "traditional_ira"}
+{"account": "41194774", "household": "Kumar Household", "kind": "map", "owners": ["C0273"], "registration": "traditional_ira"}
+{"account": "41194793", "household": "Kumar Household", "kind": "map", "owners": ["C0273"], "registration": "roth_ira"}
+{"account": "41194880", "household": "Kumar Household", "kind": "map", "owners": ["C0274"], "registration": "utma"}
+{"account": "41194951", "household": "Fleming Household", "kind": "map", "owners": ["C0275"], "registration": "traditional_ira"}
+{"account": "41195120", "household": "Fleming Household", "kind": "map", "owners": ["C0277"], "registration": "utma"}
+{"account": "41195903", "household": "Travers Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41195903", "household": "Travers Household", "kind": "map", "owners": ["C0279"], "registration": "traditional_ira"}
+{"account": "41196144", "household": "Travers Household", "kind": "map", "owners": ["C0278"], "registration": "individual"}
+{"account": "41196991", "household": "Medina Household", "kind": "map", "owners": ["C0280"], "registration": "traditional_ira"}
+{"account": "41197692", "household": "Medina Household", "kind": "map", "owners": ["C0280"], "registration": "individual"}
+{"account": "41198021", "household": "Ashworth Household", "kind": "map", "owners": ["C0281", "C0282"], "registration": "joint_wros"}
+{"account": "41198544", "household": "Ashworth Household", "kind": "map", "owners": ["C0282"], "registration": "traditional_ira"}
+{"account": "41198888", "household": "Ashworth Household", "kind": "map", "owners": ["C0283"], "registration": "utma"}
+{"account": "41199117", "household": "Sachs Household", "kind": "map", "owners": ["C0284", "C0285"], "registration": "joint_wros"}
+{"account": "41199117", "contact": "C0284", "household": "Sachs Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41199493", "household": "Sachs Household", "kind": "map", "owners": ["C0284"], "registration": "roth_ira"}
+{"account": "41199493", "contact": "C0284", "household": "Sachs Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41199873", "household": "Sachs Household", "kind": "map", "owners": ["C0284"], "registration": "inherited_ira"}
+{"account": "41199873", "contact": "C0284", "household": "Sachs Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41200276", "household": "Sachs Household", "kind": "map", "owners": ["C0285"], "registration": "roth_ira"}
+{"account": "41200583", "household": "Sachs Household", "kind": "map", "owners": ["C0284"], "registration": "individual"}
+{"account": "41200583", "contact": "C0284", "household": "Sachs Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41201056", "household": "Sachs Household", "kind": "map", "owners": ["C0286"], "registration": "utma"}
+{"account": "41201056", "contact": "C0284", "household": "Sachs Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41201087", "household": "Joshi Household", "kind": "map", "owners": ["C0287"], "registration": "individual"}
+{"account": "41201958", "household": "Amsel Household", "kind": "map", "owners": ["C0289"], "registration": "traditional_ira"}
+{"account": "41202593", "household": "Amsel Household", "kind": "map", "owners": ["C0290"], "registration": "utma"}
+{"account": "41202593", "contact": "C0288", "household": "Amsel Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41202691", "household": "Calderon Household", "kind": "map", "owners": ["C0292", "C0293"], "registration": "joint_tic"}
+{"account": "41203030", "household": "Calderon Household", "kind": "map", "owners": ["C0292"], "registration": "traditional_ira"}
+{"account": "41203817", "household": "Calderon Household", "kind": "map", "owners": ["C0292"], "registration": "individual"}
+{"account": "41204436", "household": "Stanhope Household", "kind": "map", "owners": ["C0294", "C0295"], "registration": "joint_wros"}
+{"account": "41205012", "household": "Stanhope Household", "kind": "map", "owners": ["C0294"], "registration": "traditional_ira"}
+{"account": "41205631", "household": "Stanhope Household", "kind": "map", "owners": ["C0295"], "registration": "traditional_ira"}
+{"contact": "C0297", "household": "Oduya Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41205961", "household": "Oduya Household", "kind": "map", "owners": ["C0296", "C0297"], "registration": "joint_wros"}
+{"account": "41206038", "household": "Oduya Household", "kind": "map", "owners": ["C0296"], "registration": "roth_ira"}
+{"account": "41206157", "household": "Oduya Household", "kind": "map", "owners": ["C0297"], "registration": "roth_ira"}
+{"account": "41206396", "household": "Oduya Household", "kind": "map", "owners": ["C0298"], "registration": "utma"}
+{"contact": "C0301", "household": "Brody Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41207281", "household": "Brody Household", "kind": "map", "owners": ["C0300", "C0301"], "registration": "joint_wros"}
+{"account": "41208067", "household": "Brody Household", "kind": "map", "owners": ["C0301"], "registration": "traditional_ira"}
+{"account": "41208708", "household": "Brody Household", "kind": "map", "owners": ["C0301"], "registration": "roth_ira"}
+{"account": "41209303", "household": "Brody Household", "kind": "map", "owners": ["C0302"], "registration": "utma"}
+{"account": "41209836", "household": "Zeller Household", "kind": "map", "owners": ["C0303", "C0304"], "registration": "joint_tic"}
+{"account": "41209997", "household": "Zeller Household", "kind": "map", "owners": ["C0303"], "registration": "traditional_ira"}
+{"account": "41210831", "household": "Crane Household", "kind": "map", "owners": ["C0305", "C0306"], "registration": "joint_wros"}
+{"account": "41210831", "contact": "C0306", "household": "Crane Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41211385", "household": "Crane Household", "kind": "map", "owners": ["C0305"], "registration": "traditional_ira"}
+{"account": "41211972", "household": "Crane Household", "kind": "map", "owners": ["C0305"], "registration": "rollover_ira"}
+{"account": "41212264", "household": "Crane Household", "kind": "issue", "type": "inherited_ira_titled_wrong"}
+{"account": "41212264", "household": "Crane Household", "kind": "map", "owners": ["C0305"], "registration": "inherited_ira"}
+{"account": "41212670", "household": "Caruso Household", "kind": "map", "owners": ["C0307"], "registration": "individual"}
+{"account": "41212973", "household": "Schultz Household", "kind": "map", "owners": ["C0308"], "registration": "traditional_ira"}
+{"account": "41212973", "contact": "C0308", "household": "Schultz Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41213531", "household": "Schultz Household", "kind": "map", "owners": ["C0309"], "registration": "rollover_ira"}
+{"account": "41213689", "household": "Kalra Household", "kind": "map", "owners": ["C0311"], "registration": "traditional_ira"}
+{"account": "41214050", "household": "Torres Household", "kind": "map", "owners": ["C0313", "C0314"], "registration": "joint_wros"}
+{"account": "41214487", "household": "Torres Household", "kind": "map", "owners": ["C0313"], "registration": "traditional_ira"}
+{"account": "41215080", "household": "Torres Household", "kind": "map", "owners": ["C0313"], "registration": "roth_ira"}
+{"account": "41215766", "household": "Torres Household", "kind": "map", "owners": ["C0315"], "registration": "utma"}
+{"account": "41216018", "household": "Farrell Household", "kind": "map", "owners": ["C0316"], "registration": "individual"}
+{"account": "41216587", "household": "Yeung Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41216587", "household": "Yeung Household", "kind": "map", "owners": ["C0317"], "registration": "roth_ira"}
+{"account": "41217110", "household": "Yeung Household", "kind": "map", "owners": ["C0317"], "registration": "sep_ira"}
+{"account": "41217521", "household": "Yeung Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41217521", "household": "Yeung Household", "kind": "map", "owners": ["C0318"], "registration": "roth_ira"}
+{"account": "41217664", "household": "Yeung Household", "kind": "map", "owners": ["C0317"], "registration": "individual"}
+{"account": "41218489", "household": "Lindqvist Household", "kind": "map", "owners": ["C0319", "C0320"], "registration": "joint_wros"}
+{"account": "41219271", "household": "Lindqvist Household", "kind": "map", "owners": ["C0320"], "registration": "traditional_ira"}
+{"account": "41219572", "household": "Lindqvist Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41219572", "household": "Lindqvist Household", "kind": "map", "owners": ["C0321"], "registration": "utma"}
+{"account": "41219815", "household": "Kerrigan Household", "kind": "map", "owners": ["C0323", "C0324"], "registration": "joint_tic"}
+{"account": "41220681", "household": "Kerrigan Household", "kind": "map", "owners": ["C0323"], "registration": "roth_ira"}
+{"account": "41221257", "household": "Kerrigan Household", "kind": "map", "owners": ["C0324"], "registration": "traditional_ira"}
+{"account": "41221277", "household": "Kerrigan Household", "kind": "map", "owners": ["C0324"], "registration": "rollover_ira"}
+{"account": "41221336", "household": "Nancy Varga Household", "kind": "map", "owners": ["C0325"], "registration": "traditional_ira"}
+{"account": "41221524", "household": "Nancy Varga Household", "kind": "map", "owners": ["C0325"], "registration": "individual"}
+{"account": "41221982", "household": "Hammond Household", "kind": "map", "owners": ["C0326"], "registration": "traditional_ira"}
+{"account": "41222423", "household": "Bhatt Household", "kind": "map", "owners": ["C0328"], "registration": "rollover_ira"}
+{"account": "41222825", "household": "Medina Household", "kind": "map", "owners": ["C0329", "C0330"], "registration": "joint_wros"}
+{"account": "41223688", "household": "John Sloane Household", "kind": "map", "owners": ["C0330"], "registration": "traditional_ira"}
+{"account": "41223889", "household": "Osborne Household", "kind": "map", "owners": ["C0331", "C0332"], "registration": "joint_wros"}
+{"account": "41224761", "household": "Osborne Household", "kind": "map", "owners": ["C0332"], "registration": "traditional_ira"}
+{"account": "41225657", "household": "Osborne Household", "kind": "map", "owners": ["C0332"], "registration": "roth_ira"}
+{"account": "41225669", "household": "Osborne Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41225669", "household": "Osborne Household", "kind": "map", "owners": ["C0333"], "registration": "utma"}
+{"account": "41226624", "household": "Prescott Household", "kind": "map", "owners": ["C0334", "C0335"], "registration": "joint_wros"}
+{"account": "41226624", "contact": "C0334", "household": "Prescott Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41227175", "household": "Prescott Household", "kind": "map", "owners": ["C0334"], "registration": "traditional_ira"}
+{"account": "41227175", "contact": "C0334", "household": "Prescott Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41227780", "household": "Prescott Household", "kind": "map", "owners": ["C0334"], "registration": "roth_ira"}
+{"account": "41227780", "contact": "C0334", "household": "Prescott Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41228098", "household": "Prescott Household", "kind": "map", "owners": ["C0334"], "registration": "inherited_ira"}
+{"account": "41228098", "contact": "C0334", "household": "Prescott Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41228811", "household": "Prescott Household", "kind": "map", "owners": ["C0335"], "registration": "traditional_ira"}
+{"account": "41229305", "household": "Prescott Household", "kind": "map", "owners": ["C0335"], "registration": "inherited_ira"}
+{"account": "41229670", "household": "Prescott Household", "kind": "map", "owners": ["C0334"], "registration": "individual"}
+{"account": "41229670", "contact": "C0334", "household": "Prescott Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41230378", "household": "Tierney Household", "kind": "map", "owners": ["C0336"], "registration": "individual"}
+{"account": "41231094", "household": "Harrington Household", "kind": "map", "owners": ["C0337"], "registration": "individual"}
+{"account": "41231366", "household": "Larsen Household", "kind": "map", "owners": ["C0338"], "registration": "traditional_ira"}
+{"account": "41232233", "household": "Larsen Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41232233", "household": "Larsen Household", "kind": "map", "owners": ["C0338"], "registration": "roth_ira"}
+{"account": "41233191", "household": "Larsen Household", "kind": "map", "owners": ["C0339"], "registration": "traditional_ira"}
+{"contact": "C0341", "household": "Balakrishnan Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41233796", "household": "Balakrishnan Household", "kind": "map", "owners": ["C0340", "C0341"], "registration": "joint_wros"}
+{"account": "41234177", "household": "Balakrishnan Household", "kind": "map", "owners": ["C0340"], "registration": "traditional_ira"}
+{"account": "41234864", "household": "Balakrishnan Household", "kind": "map", "owners": ["C0341"], "registration": "traditional_ira"}
+{"account": "41234957", "household": "Jarvis Household", "kind": "map", "owners": ["C0342", "C0343"], "registration": "joint_wros"}
+{"account": "41235323", "household": "Jarvis Household", "kind": "map", "owners": ["C0342"], "registration": "traditional_ira"}
+{"account": "41235717", "household": "Jarvis Household", "kind": "map", "owners": ["C0342"], "registration": "roth_ira"}
+{"account": "41236325", "household": "Jarvis Household", "kind": "map", "owners": ["C0343"], "registration": "traditional_ira"}
+{"account": "41237214", "household": "Jarvis Household", "kind": "map", "owners": ["C0343"], "registration": "roth_ira"}
+{"account": "41237840", "household": "Horvath Household", "kind": "map", "owners": ["C0344", "C0345"], "registration": "joint_wros"}
+{"account": "41238002", "household": "Horvath Household", "kind": "map", "owners": ["C0345"], "registration": "traditional_ira"}
+{"account": "41238559", "household": "Horvath Household", "kind": "map", "owners": ["C0345"], "registration": "roth_ira"}
+{"account": "41239336", "household": "Ramirez Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41239336", "household": "Ramirez Household", "kind": "map", "owners": ["C0346", "C0347"], "registration": "joint_wros"}
+{"account": "41239336", "contact": "C0346", "household": "Ramirez Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41239460", "household": "Ramirez Household", "kind": "map", "owners": ["C0346"], "registration": "traditional_ira"}
+{"account": "41239460", "contact": "C0346", "household": "Ramirez Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41240012", "household": "Ramirez Household", "kind": "map", "owners": ["C0346"], "registration": "rollover_ira"}
+{"account": "41240012", "contact": "C0346", "household": "Ramirez Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41240057", "household": "Ramirez Household", "kind": "map", "owners": ["C0347"], "registration": "rollover_ira"}
+{"account": "41240363", "household": "Ramirez Household", "kind": "map", "owners": ["C0348"], "registration": "utma"}
+{"account": "41240363", "contact": "C0346", "household": "Ramirez Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41241010", "household": "Ishikawa Household", "kind": "map", "owners": ["C0349", "C0350"], "registration": "joint_wros"}
+{"account": "41241378", "household": "Ishikawa Household", "kind": "map", "owners": ["C0349"], "registration": "traditional_ira"}
+{"account": "41241590", "household": "Ishikawa Household", "kind": "map", "owners": ["C0349"], "registration": "roth_ira"}
+{"account": "41242203", "household": "Ishikawa Household", "kind": "map", "owners": ["C0349"], "registration": "rollover_ira"}
+{"account": "41243128", "household": "Ishikawa Household", "kind": "map", "owners": ["C0350"], "registration": "traditional_ira"}
+{"account": "41243556", "household": "Ishikawa Household", "kind": "map", "owners": ["C0350"], "registration": "rollover_ira"}
+{"account": "41244350", "household": "Ishikawa Household", "kind": "map", "owners": ["C0351"], "registration": "utma"}
+{"account": "41244972", "household": "Ellery Household", "kind": "map", "owners": ["C0352", "C0353"], "registration": "joint_wros"}
+{"account": "41245526", "household": "Ellery Household", "kind": "map", "owners": ["C0352"], "registration": "traditional_ira"}
+{"account": "41246038", "household": "Ellery Household", "kind": "map", "owners": ["C0353"], "registration": "traditional_ira"}
+{"account": "41246074", "household": "Valente Household", "kind": "map", "owners": ["C0354"], "registration": "roth_ira"}
+{"account": "41246146", "household": "Valente Household", "kind": "map", "owners": ["C0354"], "registration": "individual"}
+{"account": "41246671", "household": "Jaffe Household", "kind": "map", "owners": ["C0356", "C0357"], "registration": "joint_wros"}
+{"account": "41246671", "contact": "C0356", "household": "Jaffe Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41247578", "household": "Jaffe Household", "kind": "map", "owners": ["C0357"], "registration": "roth_ira"}
+{"account": "41247787", "household": "Stavros Household", "kind": "map", "owners": ["C0358"], "registration": "traditional_ira"}
+{"account": "41247787", "contact": "C0358", "household": "Stavros Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41248407", "household": "Stavros Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41248407", "household": "Stavros Household", "kind": "map", "owners": ["C0358"], "registration": "roth_ira"}
+{"account": "41248407", "contact": "C0358", "household": "Stavros Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41248706", "household": "Berglund Household", "kind": "map", "owners": ["C0362"], "registration": "traditional_ira"}
+{"account": "41248809", "household": "Abernathy Household", "kind": "map", "owners": ["C0364", "C0365"], "registration": "joint_wros"}
+{"account": "41249241", "household": "Abernathy Household", "kind": "map", "owners": ["C0365"], "registration": "traditional_ira"}
+{"account": "41249891", "household": "Radcliffe Household", "kind": "map", "owners": ["C0366"], "registration": "roth_ira"}
+{"account": "41250370", "household": "Klopp Household", "kind": "map", "owners": ["C0367", "C0368"], "registration": "joint_wros"}
+{"account": "41250951", "household": "Klopp Household", "kind": "map", "owners": ["C0367"], "registration": "traditional_ira"}
+{"account": "41251727", "household": "Klopp Household", "kind": "map", "owners": ["C0368"], "registration": "traditional_ira"}
+{"account": "41252188", "household": "Klopp Household", "kind": "map", "owners": ["C0368"], "registration": "roth_ira"}
+{"account": "41252347", "household": "Spector Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41252347", "household": "Spector Household", "kind": "map", "owners": ["C0369"], "registration": "traditional_ira"}
+{"account": "41252635", "household": "Spector Household", "kind": "map", "owners": ["C0370"], "registration": "traditional_ira"}
+{"account": "41252710", "household": "Spector Household", "kind": "map", "owners": ["C0369"], "registration": "individual"}
+{"account": "41253243", "household": "Gupta Household", "kind": "map", "owners": ["C0371", "C0372"], "registration": "joint_wros"}
+{"account": "41253625", "household": "Eriksen Household", "kind": "map", "owners": ["C0373", "C0374"], "registration": "joint_wros"}
+{"account": "41254075", "household": "Eriksen Household", "kind": "map", "owners": ["C0374"], "registration": "traditional_ira"}
+{"account": "41254938", "household": "Desai Household", "kind": "map", "owners": ["C0375"], "registration": "roth_ira"}
+{"account": "41255782", "household": "Desai Household", "kind": "map", "owners": ["C0375"], "registration": "rollover_ira"}
+{"account": "41255909", "household": "Desai Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41255909", "household": "Desai Household", "kind": "map", "owners": ["C0376"], "registration": "traditional_ira"}
+{"account": "41256113", "household": "Desai Household", "kind": "map", "owners": ["C0376"], "registration": "individual"}
+{"account": "41256850", "household": "Whitaker Household", "kind": "map", "owners": ["C0377", "C0378"], "registration": "joint_wros"}
+{"account": "41257697", "household": "Whitaker Household", "kind": "map", "owners": ["C0378"], "registration": "traditional_ira"}
+{"account": "41258593", "household": "Schneider Household", "kind": "map", "owners": ["C0379"], "registration": "joint_wros"}
+{"account": "41259335", "household": "Schneider Household", "kind": "map", "owners": ["C0379"], "registration": "roth_ira"}
+{"account": "41259763", "household": "Pearce Household", "kind": "map", "owners": ["C0381", "C0382"], "registration": "joint_wros"}
+{"account": "41260690", "household": "Pearce Household", "kind": "map", "owners": ["C0381"], "registration": "rollover_ira"}
+{"account": "41261676", "household": "Reddy Household", "kind": "map", "owners": ["C0383"], "registration": "individual"}
+{"account": "41262446", "household": "Vogel Household", "kind": "map", "owners": ["C0384", "C0385"], "registration": "joint_wros"}
+{"account": "41262521", "household": "Vogel Household", "kind": "map", "owners": ["C0385"], "registration": "roth_ira"}
+{"account": "41262683", "household": "Okafor Household", "kind": "map", "owners": ["C0386", "C0387"], "registration": "joint_wros"}
+{"account": "41263307", "household": "Okafor Household", "kind": "map", "owners": ["C0386"], "registration": "traditional_ira"}
+{"account": "41263671", "household": "Okafor Household", "kind": "map", "owners": ["C0387"], "registration": "traditional_ira"}
+{"account": "41263918", "household": "Okafor Household", "kind": "map", "owners": ["C0387"], "registration": "inherited_ira"}
+{"account": "41264313", "household": "Okafor Household", "kind": "map", "owners": ["C0388"], "registration": "utma"}
+{"account": "41265031", "household": "McAllister Household", "kind": "map", "owners": ["C0390"], "registration": "traditional_ira"}
+{"account": "41265989", "household": "McAllister Household", "kind": "map", "owners": ["C0391"], "registration": "utma"}
+{"contact": "C0392", "household": "Koenig Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41266158", "household": "Koenig Household", "kind": "map", "owners": ["C0392", "C0393"], "registration": "joint_tic"}
+{"account": "41266579", "household": "Koenig Household", "kind": "map", "owners": ["C0392"], "registration": "traditional_ira"}
+{"account": "41266930", "household": "Lillian Koenig Household", "kind": "map", "owners": ["C0393"], "registration": "traditional_ira"}
+{"contact": "C0395", "household": "Conti Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41267083", "household": "Conti Household", "kind": "map", "owners": ["C0394", "C0395"], "registration": "joint_wros"}
+{"account": "41267083", "contact": "C0394", "household": "Conti Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41267311", "household": "Conti Household", "kind": "map", "owners": ["C0394"], "registration": "traditional_ira"}
+{"account": "41267311", "contact": "C0394", "household": "Conti Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41267342", "household": "Conti Household", "kind": "map", "owners": ["C0394"], "registration": "roth_ira"}
+{"account": "41267342", "contact": "C0394", "household": "Conti Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41268153", "household": "Conti Household", "kind": "map", "owners": ["C0394"], "registration": "rollover_ira"}
+{"account": "41268153", "contact": "C0394", "household": "Conti Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41268278", "household": "Conti Household", "kind": "map", "owners": ["C0395"], "registration": "roth_ira"}
+{"contact": "C0396", "household": "Mitra Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41269157", "household": "Mitra Household", "kind": "map", "owners": ["C0396", "C0397"], "registration": "joint_wros"}
+{"account": "41269218", "household": "Mitra Household", "kind": "map", "owners": ["C0396"], "registration": "sep_ira"}
+{"account": "41269461", "household": "Mitra Household", "kind": "map", "owners": ["C0397"], "registration": "traditional_ira"}
+{"account": "41270376", "household": "Mitra Household", "kind": "map", "owners": ["C0396"], "registration": "individual"}
+{"account": "41271306", "household": "Hadley Household", "kind": "map", "owners": ["C0398", "C0399"], "registration": "joint_tic"}
+{"account": "41271571", "household": "Halvorsen Household", "kind": "map", "owners": ["C0400"], "registration": "traditional_ira"}
+{"account": "41272171", "household": "Halvorsen Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41272171", "household": "Halvorsen Household", "kind": "map", "owners": ["C0400"], "registration": "individual"}
+{"account": "41272996", "household": "Blackwell Household", "kind": "map", "owners": ["C0401"], "registration": "rollover_ira"}
+{"account": "41273094", "household": "Blackwell Household", "kind": "map", "owners": ["C0401"], "registration": "individual"}
+{"account": "41273923", "household": "Sen Household", "kind": "map", "owners": ["C0402"], "registration": "traditional_ira"}
+{"account": "41274565", "household": "Sen Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41274565", "household": "Sen Household", "kind": "map", "owners": ["C0404"], "registration": "utma"}
+{"account": "41274996", "household": "Alvarez Household", "kind": "map", "owners": ["C0405", "C0406"], "registration": "joint_wros"}
+{"account": "41275800", "household": "Alvarez Household", "kind": "map", "owners": ["C0405"], "registration": "traditional_ira"}
+{"account": "41276209", "household": "Alvarez Household", "kind": "map", "owners": ["C0405"], "registration": "individual"}
+{"account": "41276899", "household": "Obi Household", "kind": "map", "owners": ["C0407", "C0408"], "registration": "joint_tic"}
+{"account": "41277607", "household": "Obi Household", "kind": "map", "owners": ["C0407"], "registration": "traditional_ira"}
+{"account": "41278098", "household": "Obi Household", "kind": "map", "owners": ["C0407"], "registration": "roth_ira"}
+{"account": "41278149", "household": "Obi Household", "kind": "map", "owners": ["C0407"], "registration": "rollover_ira"}
+{"account": "41278487", "household": "Obi Household", "kind": "map", "owners": ["C0407"], "registration": "individual"}
+{"account": "41278897", "household": "Baird Household", "kind": "map", "owners": ["C0410"], "registration": "traditional_ira"}
+{"account": "41279575", "household": "Baird Household", "kind": "map", "owners": ["C0409"], "registration": "individual"}
+{"account": "41280429", "household": "Heller Household", "kind": "map", "owners": ["C0411", "C0412"], "registration": "joint_wros"}
+{"account": "41280753", "household": "Heller Household", "kind": "map", "owners": ["C0411"], "registration": "traditional_ira"}
+{"account": "41281432", "household": "Heller Household", "kind": "map", "owners": ["C0412"], "registration": "roth_ira"}
+{"account": "41282390", "household": "Heller Household", "kind": "map", "owners": ["C0412"], "registration": "individual"}
+{"account": "41282546", "household": "Heller Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41282546", "household": "Heller Household", "kind": "map", "owners": ["C0413"], "registration": "utma"}
+{"account": "41283400", "household": "Ochoa Household", "kind": "map", "owners": ["C0414", "C0415"], "registration": "joint_wros"}
+{"account": "41283672", "household": "Ochoa Household", "kind": "map", "owners": ["C0414"], "registration": "traditional_ira"}
+{"account": "41284209", "household": "Ochoa Household", "kind": "map", "owners": ["C0415"], "registration": "traditional_ira"}
+{"account": "41284469", "household": "Ochoa Household", "kind": "map", "owners": ["C0415"], "registration": "roth_ira"}
+{"account": "41285092", "household": "Ochoa Household", "kind": "map", "owners": ["C0415"], "registration": "individual"}
+{"account": "41285841", "household": "Ochoa Household", "kind": "map", "owners": ["C0416"], "registration": "utma"}
+{"account": "41286499", "household": "Ochoa Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41286499", "household": "Ochoa Household", "kind": "map", "owners": ["C0417"], "registration": "utma"}
+{"account": "41286642", "household": "Blum Household", "kind": "map", "owners": ["C0418"], "registration": "traditional_ira"}
+{"account": "41287544", "household": "Blum Household", "kind": "map", "owners": ["C0418"], "registration": "individual"}
+{"account": "41287682", "household": "Duarte Household", "kind": "map", "owners": ["C0419", "C0420"], "registration": "joint_wros"}
+{"account": "41287682", "contact": "C0420", "household": "Duarte Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41287998", "household": "Duarte Household", "kind": "map", "owners": ["C0419"], "registration": "roth_ira"}
+{"account": "41288672", "household": "Duarte Household", "kind": "map", "owners": ["C0420"], "registration": "traditional_ira"}
+{"account": "41288672", "contact": "C0420", "household": "Duarte Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41289249", "household": "Gallagher Household", "kind": "map", "owners": ["C0422", "C0423"], "registration": "joint_tic"}
+{"account": "41289249", "contact": "C0423", "household": "Gallagher Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41290126", "household": "Gallagher Household", "kind": "map", "owners": ["C0422"], "registration": "traditional_ira"}
+{"account": "41290572", "household": "Gallagher Household", "kind": "map", "owners": ["C0422"], "registration": "rollover_ira"}
+{"account": "41291157", "household": "Gallagher Household", "kind": "map", "owners": ["C0423"], "registration": "traditional_ira"}
+{"account": "41291157", "contact": "C0423", "household": "Gallagher Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41291865", "household": "Gallagher Household", "kind": "map", "owners": ["C0423"], "registration": "roth_ira"}
+{"account": "41291865", "contact": "C0423", "household": "Gallagher Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41292652", "household": "Richter Household", "kind": "map", "owners": ["C0424"], "registration": "traditional_ira"}
+{"account": "41292816", "household": "Richter Household", "kind": "map", "owners": ["C0424"], "registration": "roth_ira"}
+{"account": "41293127", "household": "Richter Household", "kind": "map", "owners": ["C0424"], "registration": "individual"}
+{"account": "41293909", "household": "Talbot Household", "kind": "map", "owners": ["C0425", "C0426"], "registration": "joint_tic"}
+{"account": "41294438", "household": "Talbot Household", "kind": "map", "owners": ["C0425"], "registration": "traditional_ira"}
+{"account": "41295168", "household": "Talbot Household", "kind": "map", "owners": ["C0425"], "registration": "roth_ira"}
+{"account": "41295459", "household": "Talbot Household", "kind": "map", "owners": ["C0425"], "registration": "sep_ira"}
+{"account": "41296322", "household": "Talbot Household", "kind": "map", "owners": ["C0426"], "registration": "rollover_ira"}
+{"account": "41297111", "household": "Langley Household", "kind": "map", "owners": ["C0428"], "registration": "roth_ira"}
+{"account": "41298011", "household": "Rothman Household", "kind": "map", "owners": ["C0429", "C0430"], "registration": "joint_wros"}
+{"account": "41298417", "household": "Rothman Household", "kind": "map", "owners": ["C0429"], "registration": "traditional_ira"}
+{"account": "41299092", "household": "Rothman Household", "kind": "map", "owners": ["C0429"], "registration": "roth_ira"}
+{"account": "41299106", "household": "Rothman Household", "kind": "map", "owners": ["C0430"], "registration": "traditional_ira"}
+{"account": "41299324", "household": "Rothman Household", "kind": "map", "owners": ["C0430"], "registration": "roth_ira"}
+{"account": "41299486", "household": "Santoro Household", "kind": "map", "owners": ["C0431", "C0432"], "registration": "joint_wros"}
+{"account": "41299486", "contact": "C0431", "household": "Santoro Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41299551", "household": "Santoro Household", "kind": "map", "owners": ["C0431"], "registration": "traditional_ira"}
+{"account": "41299551", "contact": "C0431", "household": "Santoro Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41300332", "household": "Santoro Household", "kind": "map", "owners": ["C0431"], "registration": "roth_ira"}
+{"account": "41300332", "contact": "C0431", "household": "Santoro Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41301107", "household": "Santoro Household", "kind": "map", "owners": ["C0431"], "registration": "sep_ira"}
+{"account": "41301107", "contact": "C0431", "household": "Santoro Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41301992", "household": "Santoro Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41301992", "household": "Sarah Santoro Household", "kind": "map", "owners": ["C0432"], "registration": "roth_ira"}
+{"account": "41302424", "household": "Becker Household", "kind": "map", "owners": ["C0433", "C0434"], "registration": "joint_tic"}
+{"account": "41302633", "household": "Becker Household", "kind": "map", "owners": ["C0433"], "registration": "rollover_ira"}
+{"account": "41302938", "household": "Whitman Household", "kind": "map", "owners": ["C0435"], "registration": "traditional_ira"}
+{"account": "41303408", "household": "Moreno Household", "kind": "map", "owners": ["C0436", "C0437"], "registration": "joint_wros"}
+{"account": "41303698", "household": "Moreno Household", "kind": "map", "owners": ["C0436"], "registration": "traditional_ira"}
+{"account": "41304367", "household": "Moreno Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41304367", "household": "Moreno Household", "kind": "map", "owners": ["C0436"], "registration": "rollover_ira"}
+{"account": "41304897", "household": "Moreno Household", "kind": "map", "owners": ["C0437"], "registration": "traditional_ira"}
+{"account": "41305149", "household": "Lindgren Household", "kind": "map", "owners": ["C0438", "C0439"], "registration": "joint_wros"}
+{"account": "41305243", "household": "Lindgren Household", "kind": "map", "owners": ["C0438"], "registration": "traditional_ira"}
+{"account": "41305343", "household": "Lindgren Household", "kind": "map", "owners": ["C0439"], "registration": "traditional_ira"}
+{"account": "41306188", "household": "Singh Household", "kind": "map", "owners": ["C0440"], "registration": "roth_ira"}
+{"account": "41306483", "household": "Singh Household", "kind": "issue", "type": "inherited_ira_titled_wrong"}
+{"account": "41306483", "household": "Singh Household", "kind": "map", "owners": ["C0440"], "registration": "inherited_ira"}
+{"account": "41307253", "household": "Ferraro Household", "kind": "map", "owners": ["C0441"], "registration": "traditional_ira"}
+{"account": "41307905", "household": "Ferraro Household", "kind": "map", "owners": ["C0441"], "registration": "individual"}
+{"account": "41308454", "household": "Anand Household", "kind": "map", "owners": ["C0442"], "registration": "traditional_ira"}
+{"account": "41308454", "contact": "C0442", "household": "Anand Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41308561", "household": "Anand Household", "kind": "map", "owners": ["C0442"], "registration": "individual"}
+{"account": "41308561", "contact": "C0442", "household": "Anand Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41309343", "household": "Feldman Household", "kind": "map", "owners": ["C0443", "C0444"], "registration": "joint_wros"}
+{"account": "41309639", "household": "Feldman Household", "kind": "map", "owners": ["C0443"], "registration": "traditional_ira"}
+{"account": "41310180", "household": "Feldman Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41310180", "household": "Feldman Household", "kind": "map", "owners": ["C0446"], "registration": "utma"}
+{"account": "41310863", "household": "Parrish Household", "kind": "map", "owners": ["C0447"], "registration": "individual"}
+{"account": "41311337", "household": "Gentile Household", "kind": "map", "owners": ["C0448", "C0449"], "registration": "joint_wros"}
+{"account": "41312118", "household": "Gentile Household", "kind": "map", "owners": ["C0449"], "registration": "roth_ira"}
+{"contact": "C0450", "household": "Greenbaum Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41312920", "household": "Greenbaum Household", "kind": "map", "owners": ["C0450", "C0451"], "registration": "joint_wros"}
+{"account": "41313244", "household": "Greenbaum Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41313244", "household": "Greenbaum Household", "kind": "map", "owners": ["C0450"], "registration": "traditional_ira"}
+{"account": "41313696", "household": "Greenbaum Household", "kind": "map", "owners": ["C0451"], "registration": "traditional_ira"}
+{"account": "41314601", "household": "Greenbaum Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41314601", "household": "Greenbaum Household", "kind": "map", "owners": ["C0451"], "registration": "inherited_ira"}
+{"contact": "C0452", "household": "Kimura Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41315495", "household": "Kimura Household", "kind": "map", "owners": ["C0452", "C0453"], "registration": "joint_wros"}
+{"account": "41316007", "household": "Kimura Household", "kind": "map", "owners": ["C0452"], "registration": "traditional_ira"}
+{"account": "41316241", "household": "Kimura Household", "kind": "map", "owners": ["C0452"], "registration": "roth_ira"}
+{"account": "41316571", "household": "Kimura Household", "kind": "map", "owners": ["C0452"], "registration": "sep_ira"}
+{"account": "41316672", "household": "DeLuca Household", "kind": "map", "owners": ["C0454"], "registration": "roth_ira"}
+{"account": "41316709", "household": "DeLuca Household", "kind": "map", "owners": ["C0454"], "registration": "rollover_ira"}
+{"account": "41317013", "household": "DeLuca Household", "kind": "map", "owners": ["C0454"], "registration": "individual"}
+{"account": "41317403", "household": "Chen Household", "kind": "map", "owners": ["C0456"], "registration": "individual"}
+{"account": "41318015", "household": "Chen Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41318015", "household": "Chen Household", "kind": "map", "owners": ["C0457"], "registration": "utma"}
+{"account": "41318192", "household": "Kirby Household", "kind": "map", "owners": ["C0458", "C0459"], "registration": "joint_wros"}
+{"account": "41318192", "contact": "C0459", "household": "Kirby Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41318743", "household": "Kirby Household", "kind": "map", "owners": ["C0459"], "registration": "traditional_ira"}
+{"account": "41318743", "contact": "C0459", "household": "Kirby Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41319165", "household": "Kirby Household", "kind": "map", "owners": ["C0459"], "registration": "roth_ira"}
+{"account": "41319165", "contact": "C0459", "household": "Kirby Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41319832", "household": "Kirby Household", "kind": "map", "owners": ["C0458"], "registration": "individual"}
+{"account": "41320585", "household": "Suzuki Household", "kind": "map", "owners": ["C0460", "C0461"], "registration": "joint_wros"}
+{"account": "41321139", "household": "Suzuki Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41321139", "household": "Suzuki Household", "kind": "map", "owners": ["C0460"], "registration": "traditional_ira"}
+{"account": "41321504", "household": "Suzuki Household", "kind": "map", "owners": ["C0461"], "registration": "traditional_ira"}
+{"account": "41322069", "household": "Bristow Household", "kind": "map", "owners": ["C0462"], "registration": "roth_ira"}
+{"account": "41322611", "household": "Bristow Household", "kind": "map", "owners": ["C0462"], "registration": "individual"}
+{"account": "41323030", "household": "Hartley Household", "kind": "map", "owners": ["C0463"], "registration": "traditional_ira"}
+{"account": "41324025", "household": "Macias Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41324025", "household": "Macias Household", "kind": "map", "owners": ["C0464", "C0465"], "registration": "joint_wros"}
+{"account": "41324879", "household": "Macias Household", "kind": "map", "owners": ["C0464"], "registration": "traditional_ira"}
+{"account": "41325129", "household": "Macias Household", "kind": "map", "owners": ["C0465"], "registration": "traditional_ira"}
+{"account": "41325453", "household": "Macias Household", "kind": "map", "owners": ["C0465"], "registration": "roth_ira"}
+{"account": "41325785", "household": "Macias Household", "kind": "map", "owners": ["C0465"], "registration": "rollover_ira"}
+{"account": "41326655", "household": "Ivanova Household", "kind": "map", "owners": ["C0467", "C0468"], "registration": "joint_tic"}
+{"account": "41327542", "household": "Ivanova Household", "kind": "map", "owners": ["C0468"], "registration": "traditional_ira"}
+{"account": "41328240", "household": "Ivanova Household", "kind": "map", "owners": ["C0468"], "registration": "rollover_ira"}
+{"account": "41329214", "household": "Rosenthal Household", "kind": "map", "owners": ["C0469"], "registration": "individual"}
+{"contact": "C0472", "household": "Krishnan Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41329890", "household": "Krishnan Household", "kind": "map", "owners": ["C0472", "C0473"], "registration": "joint_wros"}
+{"account": "41330260", "household": "Krishnan Household", "kind": "map", "owners": ["C0472"], "registration": "traditional_ira"}
+{"account": "41330407", "household": "Krishnan Household", "kind": "map", "owners": ["C0473"], "registration": "individual"}
+{"account": "41330566", "household": "Weinberg Household", "kind": "map", "owners": ["C0474", "C0475"], "registration": "joint_tic"}
+{"account": "41331004", "household": "Birnbaum Household", "kind": "map", "owners": ["C0476", "C0477"], "registration": "joint_wros"}
+{"account": "41331703", "household": "Birnbaum Household", "kind": "map", "owners": ["C0477"], "registration": "traditional_ira"}
+{"account": "41332304", "household": "Birnbaum Household", "kind": "map", "owners": ["C0477"], "registration": "roth_ira"}
+{"account": "41332627", "household": "Arnaud Household", "kind": "map", "owners": ["C0478", "C0479"], "registration": "joint_wros"}
+{"account": "41333064", "household": "Arnaud Household", "kind": "map", "owners": ["C0479"], "registration": "traditional_ira"}
+{"account": "41333996", "household": "Arnaud Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41333996", "household": "Arnaud Household", "kind": "map", "owners": ["C0480"], "registration": "utma"}
+{"account": "41334927", "household": "Arnaud Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41334927", "household": "Arnaud Household", "kind": "map", "owners": ["C0481"], "registration": "utma"}
+{"account": "41335482", "household": "Gould Household", "kind": "map", "owners": ["C0482", "C0483"], "registration": "joint_tic"}
+{"account": "41335522", "household": "Gould Household", "kind": "map", "owners": ["C0482"], "registration": "traditional_ira"}
+{"account": "41336205", "household": "Gould Household", "kind": "map", "owners": ["C0483"], "registration": "traditional_ira"}
+{"account": "41336553", "household": "Gould Household", "kind": "map", "owners": ["C0483"], "registration": "rollover_ira"}
+{"contact": "C0484", "household": "Lieberman Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41336646", "household": "Lieberman Household", "kind": "map", "owners": ["C0484", "C0485"], "registration": "joint_wros"}
+{"account": "41337240", "household": "Lieberman Household", "kind": "map", "owners": ["C0484"], "registration": "traditional_ira"}
+{"account": "41337814", "household": "Lieberman Household", "kind": "map", "owners": ["C0485"], "registration": "traditional_ira"}
+{"account": "41338784", "household": "Lieberman Household", "kind": "map", "owners": ["C0485"], "registration": "roth_ira"}
+{"account": "41339565", "household": "Mueller Household", "kind": "map", "owners": ["C0486", "C0487"], "registration": "joint_wros"}
+{"account": "41340015", "household": "Mueller Household", "kind": "map", "owners": ["C0486"], "registration": "traditional_ira"}
+{"account": "41340643", "household": "Mueller Household", "kind": "map", "owners": ["C0486"], "registration": "roth_ira"}
+{"account": "41341359", "household": "Mueller Household", "kind": "map", "owners": ["C0487"], "registration": "traditional_ira"}
+{"account": "41341639", "household": "Mueller Household", "kind": "map", "owners": ["C0487"], "registration": "roth_ira"}
+{"account": "41341845", "household": "Mueller Household", "kind": "map", "owners": ["C0488"], "registration": "utma"}
+{"contact": "C0490", "household": "Brennan Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41341970", "household": "Brennan Household", "kind": "map", "owners": ["C0490", "C0491"], "registration": "joint_wros"}
+{"account": "41342247", "household": "Brennan Household", "kind": "map", "owners": ["C0490"], "registration": "traditional_ira"}
+{"account": "41343183", "household": "Brennan Household", "kind": "map", "owners": ["C0491"], "registration": "traditional_ira"}
+{"account": "41343519", "household": "Lombardi Household", "kind": "map", "owners": ["C0492", "C0493"], "registration": "joint_wros"}
+{"account": "41343974", "household": "Lombardi Household", "kind": "map", "owners": ["C0492"], "registration": "traditional_ira"}
+{"account": "41344384", "household": "Lombardi Household", "kind": "map", "owners": ["C0492"], "registration": "inherited_ira"}
+{"account": "41344785", "household": "Lombardi Household", "kind": "map", "owners": ["C0493"], "registration": "traditional_ira"}
+{"account": "41345361", "household": "Lombardi Household", "kind": "map", "owners": ["C0493"], "registration": "roth_ira"}
+{"account": "41346043", "household": "Lombardi Household", "kind": "map", "owners": ["C0493"], "registration": "rollover_ira"}
+{"account": "41346872", "household": "Verma Household", "kind": "map", "owners": ["C0494"], "registration": "traditional_ira"}
+{"account": "41347592", "household": "Verma Household", "kind": "map", "owners": ["C0495"], "registration": "traditional_ira"}
+{"account": "41348251", "household": "Takahashi Household", "kind": "map", "owners": ["C0496"], "registration": "joint_wros"}
+{"account": "41348972", "household": "Perlman Household", "kind": "map", "owners": ["C0498"], "registration": "traditional_ira"}
+{"account": "41349368", "household": "Perlman Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41349368", "household": "Perlman Household", "kind": "map", "owners": ["C0498"], "registration": "individual"}
+{"account": "41349995", "household": "Gaspard Household", "kind": "map", "owners": ["C0499", "C0500"], "registration": "joint_wros"}
+{"account": "41350627", "household": "Gaspard Household", "kind": "map", "owners": ["C0499"], "registration": "roth_ira"}
+{"account": "41351211", "household": "Gaspard Household", "kind": "map", "owners": ["C0500"], "registration": "traditional_ira"}
+{"account": "41351615", "household": "Gaspard Household", "kind": "map", "owners": ["C0500"], "registration": "rollover_ira"}
+{"account": "41351716", "household": "Gaspard Household", "kind": "map", "owners": ["C0499"], "registration": "individual"}
+{"contact": "C0501", "household": "Bachman Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41352148", "household": "Bachman Household", "kind": "map", "owners": ["C0501"], "registration": "traditional_ira"}
+{"account": "41352414", "household": "Bachman Household", "kind": "map", "owners": ["C0501"], "registration": "roth_ira"}
+{"account": "41353021", "household": "Bachman Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41353021", "household": "Bachman Household", "kind": "map", "owners": ["C0502"], "registration": "traditional_ira"}
+{"account": "41353686", "household": "Bachman Household", "kind": "map", "owners": ["C0502"], "registration": "roth_ira"}
+{"account": "41353782", "household": "Richter Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41353782", "household": "Richter Household", "kind": "map", "owners": ["C0503"], "registration": "traditional_ira"}
+{"account": "41354438", "household": "Richter Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41354438", "household": "Richter Household", "kind": "map", "owners": ["C0503"], "registration": "individual"}
+{"account": "41355294", "household": "DeLuca Household", "kind": "map", "owners": ["C0504", "C0505"], "registration": "joint_wros"}
+{"account": "41355329", "household": "DeLuca Household", "kind": "map", "owners": ["C0504"], "registration": "traditional_ira"}
+{"account": "41355367", "household": "DeLuca Household", "kind": "map", "owners": ["C0504"], "registration": "roth_ira"}
+{"account": "41355899", "household": "Luis DeLuca Household", "kind": "map", "owners": ["C0505"], "registration": "traditional_ira"}
+{"account": "41356073", "household": "Oakley Household", "kind": "map", "owners": ["C0506"], "registration": "roth_ira"}
+{"account": "41356073", "contact": "C0506", "household": "Oakley Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41356435", "household": "Cullen Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41356435", "household": "Cullen Household", "kind": "map", "owners": ["C0507"], "registration": "joint_wros"}
+{"account": "41357273", "household": "Kessler Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41357273", "household": "Kessler Household", "kind": "map", "owners": ["C0509"], "registration": "roth_ira"}
+{"account": "41357459", "household": "Kessler Household", "kind": "map", "owners": ["C0510"], "registration": "traditional_ira"}
+{"account": "41357459", "contact": "C0510", "household": "Kessler Household", "kind": "issue", "type": "name_mismatch"}
+{"contact": "C0511", "household": "Carver Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41358209", "household": "Carver Household", "kind": "map", "owners": ["C0511"], "registration": "traditional_ira"}
+{"account": "41358756", "household": "Carver Household", "kind": "map", "owners": ["C0511"], "registration": "roth_ira"}
+{"account": "41359641", "household": "Carver Household", "kind": "map", "owners": ["C0511"], "registration": "rollover_ira"}
+{"account": "41359854", "household": "Carver Household", "kind": "map", "owners": ["C0511"], "registration": "sep_ira"}
+{"account": "41360592", "household": "Carver Household", "kind": "map", "owners": ["C0512"], "registration": "traditional_ira"}
+{"account": "41361074", "household": "Carver Household", "kind": "map", "owners": ["C0512"], "registration": "roth_ira"}
+{"account": "41361815", "household": "Fenwick Household", "kind": "map", "owners": ["C0513", "C0514"], "registration": "joint_tic"}
+{"account": "41361815", "contact": "C0513", "household": "Fenwick Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41361841", "household": "Fenwick Household", "kind": "map", "owners": ["C0513"], "registration": "traditional_ira"}
+{"account": "41361841", "contact": "C0513", "household": "Fenwick Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41362715", "household": "Dietrich Household", "kind": "map", "owners": ["C0515", "C0516"], "registration": "joint_wros"}
+{"account": "41363179", "household": "Dietrich Household", "kind": "map", "owners": ["C0515"], "registration": "traditional_ira"}
+{"account": "41363653", "household": "Dietrich Household", "kind": "map", "owners": ["C0516"], "registration": "traditional_ira"}
+{"account": "41363871", "household": "Dietrich Household", "kind": "map", "owners": ["C0515"], "registration": "individual"}
+{"account": "41364160", "household": "Huang Household", "kind": "map", "owners": ["C0517"], "registration": "traditional_ira"}
+{"account": "41364425", "household": "Lowell Household", "kind": "map", "owners": ["C0520", "C0521"], "registration": "joint_wros"}
+{"account": "41364425", "contact": "C0520", "household": "Lowell Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41364720", "household": "Lowell Household", "kind": "map", "owners": ["C0520"], "registration": "roth_ira"}
+{"account": "41364720", "contact": "C0520", "household": "Lowell Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41365444", "household": "Lowell Household", "kind": "map", "owners": ["C0521"], "registration": "rollover_ira"}
+{"account": "41365756", "household": "Lowell Household", "kind": "map", "owners": ["C0522"], "registration": "utma"}
+{"account": "41365756", "contact": "C0520", "household": "Lowell Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41366699", "household": "Chandra Household", "kind": "map", "owners": ["C0523", "C0524"], "registration": "joint_wros"}
+{"account": "41366699", "contact": "C0524", "household": "Chandra Household", "kind": "issue", "type": "name_mismatch"}
+{"account": "41366930", "household": "Chandra Household", "kind": "map", "owners": ["C0523"], "registration": "traditional_ira"}
+{"account": "41366976", "household": "Chandra Household", "kind": "map", "owners": ["C0523"], "registration": "individual"}
+{"contact": "C0526", "household": "Nair Household", "kind": "issue", "type": "ira_no_beneficiary"}
+{"account": "41367128", "household": "Nair Household", "kind": "map", "owners": ["C0525", "C0526"], "registration": "joint_wros"}
+{"account": "41367786", "household": "Nair Household", "kind": "map", "owners": ["C0525"], "registration": "traditional_ira"}
+{"account": "41368691", "household": "Nair Household", "kind": "map", "owners": ["C0526"], "registration": "rollover_ira"}
+{"account": "41369007", "household": "Wagner Household", "kind": "map", "owners": ["C0527", "C0528"], "registration": "joint_wros"}
+{"account": "41369116", "household": "Wagner Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41369116", "household": "Wagner Household", "kind": "map", "owners": ["C0529"], "registration": "utma"}
+{"account": "41369497", "household": "Coleman Household", "kind": "map", "owners": ["C0530"], "registration": "traditional_ira"}
+{"account": "41370025", "household": "Coleman Household", "kind": "map", "owners": ["C0531"], "registration": "traditional_ira"}
+{"account": "41370313", "household": "Gordon Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41370313", "household": "Gordon Household", "kind": "map", "owners": ["C0532", "C0533"], "registration": "joint_wros"}
+{"account": "41371106", "household": "Gordon Household", "kind": "map", "owners": ["C0533"], "registration": "traditional_ira"}
+{"account": "41371327", "household": "Gordon Household", "kind": "issue", "type": "address_mismatch"}
+{"account": "41371327", "household": "Gordon Household", "kind": "map", "owners": ["C0533"], "registration": "roth_ira"}
+{"account": "41371950", "household": "Gordon Household", "kind": "map", "owners": ["C0533"], "registration": "rollover_ira"}
+{"account": "41372465", "household": "Gordon Household", "kind": "issue", "type": "utma_past_majority"}
+{"account": "41372465", "household": "Gordon Household", "kind": "map", "owners": ["C0534"], "registration": "utma"}
+{"account": "41373151", "household": "Gordon Household", "kind": "map", "owners": ["C0535"], "registration": "utma"}
+{"account": "41089646", "household": "Quinn Household", "kind": "issue", "type": "jt_missing_owner"}
+{"account": "41169379", "household": "Ellison Household", "kind": "issue", "type": "jt_missing_owner"}
+{"account": "41258593", "household": "Schneider Household", "kind": "issue", "type": "jt_missing_owner"}
+{"account": "41348251", "household": "Takahashi Household", "kind": "issue", "type": "jt_missing_owner"}
+{"account": "41356435", "household": "Cullen Household", "kind": "issue", "type": "jt_missing_owner"}
+{"account": "41266158", "household": "Koenig Household", "kind": "issue", "type": "household_split"}
+{"account": "41222825", "household": "Medina Household", "kind": "issue", "type": "household_split"}
+{"account": "41299486", "household": "Santoro Household", "kind": "issue", "type": "household_split"}
+{"account": "41167811", "household": "Jacobs Household", "kind": "issue", "type": "household_split"}
+{"account": "41074540", "household": "Cohen Household", "kind": "issue", "type": "household_split"}
+{"account": "41355294", "household": "DeLuca Household", "kind": "issue", "type": "household_split"}
+{"account": "41162333", "household": "Harrington Household", "kind": "issue", "type": "household_split"}
+{"household": "Porter Household", "kind": "issue", "type": "household_merged"}
+{"household": "Harrington Household", "kind": "issue", "type": "household_merged"}
+{"household": "Richter Household", "kind": "issue", "type": "household_merged"}
+{"household": "Medina Household", "kind": "issue", "type": "household_merged"}
+{"household": "Hurwitz Household", "kind": "issue", "type": "household_merged"}
+{"household": "Nancy Varga Household", "kind": "issue", "type": "household_merged"}
+{"household": "DeLuca Household", "kind": "issue", "type": "household_merged"}
+{"household": "Lillian Koenig Household", "kind": "issue", "type": "household_merged"}
+{"contact": "C0487 C0536", "household": "Mueller Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0188 C0537", "household": "Bose Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0326 C0538", "household": "Hammond Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0454 C0539", "household": "DeLuca Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0041 C0540", "household": "Lau Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0240 C0541", "household": "Volkov Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0276 C0542", "household": "Fleming Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0258 C0543", "household": "Olsen Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0166 C0544", "household": "Ibarra Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0405 C0545", "household": "Alvarez Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0475 C0546", "household": "Weinberg Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0221 C0547", "household": "Harrington Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0458 C0548", "household": "Kirby Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0534 C0549", "household": "Gordon Household", "kind": "issue", "type": "duplicate_contact"}
+{"contact": "C0297 C0550", "household": "Oduya Household", "kind": "issue", "type": "duplicate_contact"}
+{"account": "41000591", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41000676", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41001069", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41001069", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41001515", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41001515", "kind": "blocker", "line": 10, "type": "advisor_approval_fund"}
+{"account": "41002308", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41003126", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41003503", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41003592", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41003592", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41004302", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41004882", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41004882", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41005331", "kind": "blocker", "line": 10, "type": "foreign_ordinary"}
+{"account": "41006233", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41006233", "kind": "blocker", "line": 12, "type": "annuity_held_away"}
+{"account": "41007857", "kind": "blocker", "line": 11, "type": "non_dtc_alternative"}
+{"account": "41008661", "kind": "blocker", "line": 5, "type": "foreign_ordinary"}
+{"account": "41008661", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41008661", "kind": "blocker", "line": 6, "type": "cd_missing_cusip"}
+{"account": "41008963", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41009411", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41010066", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41010066", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41010066", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41010066", "kind": "blocker", "line": 7, "type": "non_dtc_alternative"}
+{"account": "41010287", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41010859", "kind": "blocker", "line": 5, "type": "advisor_approval_fund"}
+{"account": "41011229", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41011361", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41012168", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41013059", "kind": "blocker", "line": 13, "type": "money_market"}
+{"account": "41013731", "kind": "blocker", "line": 10, "type": "non_dtc_alternative"}
+{"account": "41013867", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41013867", "kind": "blocker", "line": 8, "type": "non_dtc_alternative"}
+{"account": "41014693", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41014693", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41015354", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41015354", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41017079", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41017079", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41017673", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41019353", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41019851", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41020748", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41020748", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41021318", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41021479", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41021479", "kind": "blocker", "line": 12, "type": "money_market"}
+{"account": "41021556", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41021556", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41022506", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41023485", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41024329", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41024329", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41025267", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41025267", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41025267", "kind": "blocker", "line": 9, "type": "cd_missing_cusip"}
+{"account": "41025430", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41025430", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41025691", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41025691", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41025691", "kind": "blocker", "line": 9, "type": "non_dtc_alternative"}
+{"account": "41025871", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41025871", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41027071", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41027656", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41028653", "kind": "blocker", "line": 6, "type": "annuity_held_away"}
+{"account": "41030359", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41030674", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41031309", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41031370", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41031971", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41031971", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41032263", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41032374", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41033135", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41033135", "kind": "blocker", "line": 6, "type": "restricted_or_control"}
+{"account": "41033227", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41033227", "kind": "blocker", "line": 12, "type": "non_dtc_alternative"}
+{"account": "41033700", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41033700", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41034222", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41034222", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41034222", "kind": "blocker", "line": 9, "type": "advisor_approval_fund"}
+{"account": "41034499", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41034499", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41034499", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41034499", "kind": "blocker", "line": 10, "type": "advisor_approval_fund"}
+{"account": "41035149", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41035419", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41036287", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41036408", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41037262", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41037262", "kind": "blocker", "line": 6, "type": "cd_missing_cusip"}
+{"account": "41038682", "kind": "blocker", "line": 8, "type": "restricted_or_control"}
+{"account": "41039403", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41039403", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41039748", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41040549", "kind": "blocker", "line": 9, "type": "cd_missing_cusip"}
+{"account": "41041436", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41041491", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41041491", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41042078", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41042078", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41042078", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41042764", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41042764", "kind": "blocker", "line": 9, "type": "restricted_or_control"}
+{"account": "41043325", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41044110", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41044110", "kind": "blocker", "line": 8, "type": "restricted_or_control"}
+{"account": "41044892", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41044892", "kind": "blocker", "line": 9, "type": "advisor_approval_fund"}
+{"account": "41044892", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41045401", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41045524", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41046240", "kind": "blocker", "line": 11, "type": "advisor_approval_fund"}
+{"account": "41046422", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41047279", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41047279", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41047279", "kind": "blocker", "line": 10, "type": "advisor_approval_fund"}
+{"account": "41047279", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41047934", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41048214", "kind": "blocker", "line": 4, "type": "restricted_or_control"}
+{"account": "41048214", "kind": "blocker", "line": 8, "type": "annuity_held_away"}
+{"account": "41048214", "kind": "blocker", "line": 9, "type": "cd_missing_cusip"}
+{"account": "41048850", "kind": "blocker", "line": 6, "type": "foreign_ordinary"}
+{"account": "41049804", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41050686", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41050686", "kind": "blocker", "line": 9, "type": "advisor_approval_fund"}
+{"account": "41051636", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41051636", "kind": "blocker", "line": 8, "type": "restricted_or_control"}
+{"account": "41052270", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41052270", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41053142", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41054579", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41054579", "kind": "blocker", "line": 10, "type": "foreign_ordinary"}
+{"account": "41056237", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41056237", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41056420", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41056420", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41056420", "kind": "blocker", "line": 10, "type": "non_dtc_alternative"}
+{"account": "41057458", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41057458", "kind": "blocker", "line": 10, "type": "advisor_approval_fund"}
+{"account": "41058444", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41058444", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41058444", "kind": "blocker", "line": 9, "type": "cd_missing_cusip"}
+{"account": "41060509", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41060892", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41061187", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41061187", "kind": "blocker", "line": 12, "type": "non_dtc_alternative"}
+{"account": "41061897", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41061897", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41062487", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41062487", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41063993", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41064090", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41065042", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41065080", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41065080", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41065080", "kind": "blocker", "line": 13, "type": "fractional"}
+{"account": "41066167", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41066797", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41066797", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41067706", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41067706", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41068663", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41068663", "kind": "blocker", "line": 5, "type": "advisor_approval_fund"}
+{"account": "41069597", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41069975", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41070283", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41070925", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41070925", "kind": "blocker", "line": 13, "type": "money_market"}
+{"account": "41071256", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41072549", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41072928", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41072928", "kind": "blocker", "line": 10, "type": "advisor_approval_fund"}
+{"account": "41072928", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41073678", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41073678", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41073678", "kind": "blocker", "line": 9, "type": "restricted_or_control"}
+{"account": "41073802", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41074250", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41074285", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41074540", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41077495", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41077495", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41077495", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41078752", "kind": "blocker", "line": 10, "type": "foreign_ordinary"}
+{"account": "41078752", "kind": "blocker", "line": 10, "type": "fractional"}
+{"account": "41079508", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41080279", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41080279", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41080806", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41081577", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41083379", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41083379", "kind": "blocker", "line": 9, "type": "foreign_ordinary"}
+{"account": "41083401", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41083401", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41083401", "kind": "blocker", "line": 11, "type": "fractional"}
+{"account": "41083401", "kind": "blocker", "line": 13, "type": "money_market"}
+{"account": "41083401", "kind": "blocker", "line": 14, "type": "cd_missing_cusip"}
+{"account": "41084577", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41085179", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41086050", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41086050", "kind": "blocker", "line": 10, "type": "annuity_held_away"}
+{"account": "41086050", "kind": "blocker", "line": 11, "type": "cd_missing_cusip"}
+{"account": "41086937", "kind": "blocker", "line": 9, "type": "non_dtc_alternative"}
+{"account": "41087207", "kind": "blocker", "line": 5, "type": "advisor_approval_fund"}
+{"account": "41088326", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41089646", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41090493", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41090597", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41090742", "kind": "blocker", "line": 5, "type": "annuity_held_away"}
+{"account": "41090860", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41091169", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41091169", "kind": "blocker", "line": 14, "type": "money_market"}
+{"account": "41092295", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41092655", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41093082", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41093082", "kind": "blocker", "line": 11, "type": "foreign_ordinary"}
+{"account": "41093198", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41093198", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41093662", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41094497", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41094497", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41096103", "kind": "blocker", "line": 11, "type": "advisor_approval_fund"}
+{"account": "41096626", "kind": "blocker", "line": 11, "type": "advisor_approval_fund"}
+{"account": "41097011", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41097718", "kind": "blocker", "line": 9, "type": "fractional"}
+{"account": "41097718", "kind": "blocker", "line": 10, "type": "foreign_ordinary"}
+{"account": "41097718", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41097898", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41099203", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41099404", "kind": "blocker", "line": 6, "type": "foreign_ordinary"}
+{"account": "41099404", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41101185", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41101185", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41101733", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41101733", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41105056", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41105184", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41105184", "kind": "blocker", "line": 10, "type": "advisor_approval_fund"}
+{"account": "41105184", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41105184", "kind": "blocker", "line": 12, "type": "annuity_held_away"}
+{"account": "41105888", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41106341", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41106926", "kind": "blocker", "line": 4, "type": "money_market"}
+{"account": "41107606", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41108483", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41108483", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41108483", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41109269", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41109269", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41109893", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41110771", "kind": "blocker", "line": 5, "type": "foreign_ordinary"}
+{"account": "41110771", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41111378", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41111688", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41112432", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41112432", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41112432", "kind": "blocker", "line": 8, "type": "annuity_held_away"}
+{"account": "41112757", "kind": "blocker", "line": 9, "type": "non_dtc_alternative"}
+{"account": "41112956", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41113928", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41113928", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41113928", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41114708", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41115866", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41116310", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41117211", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41117884", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41119195", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41120142", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41120827", "kind": "blocker", "line": 5, "type": "restricted_or_control"}
+{"account": "41120827", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41122858", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41123239", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41123239", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41125198", "kind": "blocker", "line": 4, "type": "money_market"}
+{"account": "41126107", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41126107", "kind": "blocker", "line": 9, "type": "fractional"}
+{"account": "41126107", "kind": "blocker", "line": 12, "type": "advisor_approval_fund"}
+{"account": "41127000", "kind": "blocker", "line": 13, "type": "money_market"}
+{"account": "41127160", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41128666", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41128666", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41128666", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41128666", "kind": "blocker", "line": 11, "type": "advisor_approval_fund"}
+{"account": "41131429", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41131429", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41131776", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41132498", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41132498", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41132498", "kind": "blocker", "line": 8, "type": "cd_missing_cusip"}
+{"account": "41133168", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41134737", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41134737", "kind": "blocker", "line": 8, "type": "restricted_or_control"}
+{"account": "41134952", "kind": "blocker", "line": 5, "type": "cd_missing_cusip"}
+{"account": "41136100", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41136798", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41137578", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41138068", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41138886", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41138886", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41138886", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41139311", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41139311", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41139468", "kind": "blocker", "line": 5, "type": "cd_missing_cusip"}
+{"account": "41139754", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41139754", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41140211", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41140211", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41141668", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41142597", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41142597", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41143489", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41143489", "kind": "blocker", "line": 10, "type": "advisor_approval_fund"}
+{"account": "41144203", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41144203", "kind": "blocker", "line": 10, "type": "foreign_ordinary"}
+{"account": "41144509", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41144509", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41145729", "kind": "blocker", "line": 4, "type": "money_market"}
+{"account": "41146311", "kind": "blocker", "line": 8, "type": "foreign_ordinary"}
+{"account": "41147691", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41147691", "kind": "blocker", "line": 8, "type": "cd_missing_cusip"}
+{"account": "41148996", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41149208", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41149388", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41149922", "kind": "blocker", "line": 8, "type": "annuity_held_away"}
+{"account": "41150062", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41150632", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41152873", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41153428", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41153428", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41153458", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41153505", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41154467", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41154467", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41156466", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41156466", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41156466", "kind": "blocker", "line": 8, "type": "annuity_held_away"}
+{"account": "41156867", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41156867", "kind": "blocker", "line": 7, "type": "annuity_held_away"}
+{"account": "41158928", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41158949", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41160182", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41160182", "kind": "blocker", "line": 11, "type": "cd_missing_cusip"}
+{"account": "41160941", "kind": "blocker", "line": 6, "type": "cd_missing_cusip"}
+{"account": "41161939", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41162333", "kind": "blocker", "line": 4, "type": "foreign_ordinary"}
+{"account": "41163037", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41163037", "kind": "blocker", "line": 5, "type": "annuity_held_away"}
+{"account": "41163771", "kind": "blocker", "line": 8, "type": "annuity_held_away"}
+{"account": "41165548", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41166291", "kind": "blocker", "line": 9, "type": "foreign_ordinary"}
+{"account": "41166431", "kind": "blocker", "line": 7, "type": "cd_missing_cusip"}
+{"account": "41167266", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41167811", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41169043", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41169379", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41169379", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41169768", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41169768", "kind": "blocker", "line": 5, "type": "foreign_ordinary"}
+{"account": "41169768", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41169768", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41170346", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41170346", "kind": "blocker", "line": 8, "type": "cd_missing_cusip"}
+{"account": "41171492", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41172166", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41172166", "kind": "blocker", "line": 9, "type": "annuity_held_away"}
+{"account": "41172442", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41173196", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41174092", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41174338", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41175056", "kind": "blocker", "line": 7, "type": "restricted_or_control"}
+{"account": "41175710", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41175710", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41175710", "kind": "blocker", "line": 7, "type": "cd_missing_cusip"}
+{"account": "41176657", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41176657", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41177924", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41177924", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41177924", "kind": "blocker", "line": 10, "type": "cd_missing_cusip"}
+{"account": "41178513", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41178513", "kind": "blocker", "line": 12, "type": "money_market"}
+{"account": "41178688", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41178688", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41178688", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41178850", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41178850", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41180026", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41180991", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41182525", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41182525", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41182525", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41183075", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41183075", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41183397", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41183710", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41184391", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41185045", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41185045", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41185045", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41186074", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41186204", "kind": "blocker", "line": 9, "type": "annuity_held_away"}
+{"account": "41187967", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41189029", "kind": "blocker", "line": 7, "type": "foreign_ordinary"}
+{"account": "41189868", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41190841", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41191671", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41191671", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41191671", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41192267", "kind": "blocker", "line": 5, "type": "cd_missing_cusip"}
+{"account": "41193226", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41193226", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41193347", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41194774", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41194880", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41194880", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41194880", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41195120", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41195120", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41197692", "kind": "blocker", "line": 4, "type": "advisor_approval_fund"}
+{"account": "41198544", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41199117", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41199493", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41199873", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41199873", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41199873", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41199873", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41200583", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41200583", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41201056", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41201087", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41201958", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41201958", "kind": "blocker", "line": 4, "type": "annuity_held_away"}
+{"account": "41202691", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41202691", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41203817", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41203817", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41203817", "kind": "blocker", "line": 10, "type": "advisor_approval_fund"}
+{"account": "41204436", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41204436", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41206038", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41206038", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41206157", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41206157", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41206396", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41206396", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41207281", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41207281", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41207281", "kind": "blocker", "line": 10, "type": "cd_missing_cusip"}
+{"account": "41208067", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41209997", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41211972", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41211972", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41211972", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41212264", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41212670", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41213531", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41213689", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41214050", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41214050", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41215080", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41215766", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41216018", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41217110", "kind": "blocker", "line": 11, "type": "cd_missing_cusip"}
+{"account": "41217521", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41218489", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41219572", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41219815", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41220681", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41220681", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41221257", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41221336", "kind": "blocker", "line": 4, "type": "restricted_or_control"}
+{"account": "41221524", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41221982", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41221982", "kind": "blocker", "line": 8, "type": "annuity_held_away"}
+{"account": "41222423", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41222825", "kind": "blocker", "line": 4, "type": "money_market"}
+{"account": "41223688", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41223889", "kind": "blocker", "line": 9, "type": "advisor_approval_fund"}
+{"account": "41224761", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41224761", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41224761", "kind": "blocker", "line": 4, "type": "annuity_held_away"}
+{"account": "41226624", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41226624", "kind": "blocker", "line": 7, "type": "cd_missing_cusip"}
+{"account": "41227175", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41228098", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41228098", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41228098", "kind": "blocker", "line": 7, "type": "foreign_ordinary"}
+{"account": "41228811", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41228811", "kind": "blocker", "line": 5, "type": "advisor_approval_fund"}
+{"account": "41228811", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41229305", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41229305", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41229670", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41230378", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41231094", "kind": "blocker", "line": 7, "type": "cd_missing_cusip"}
+{"account": "41232233", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41233191", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41233796", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41233796", "kind": "blocker", "line": 7, "type": "foreign_ordinary"}
+{"account": "41234864", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41235323", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41235323", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41237840", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41238002", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41239336", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41239460", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41239460", "kind": "blocker", "line": 4, "type": "money_market"}
+{"account": "41240057", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41242203", "kind": "blocker", "line": 7, "type": "cd_missing_cusip"}
+{"account": "41244350", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41244350", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41244972", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41244972", "kind": "blocker", "line": 9, "type": "cd_missing_cusip"}
+{"account": "41245526", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41246038", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41246146", "kind": "blocker", "line": 8, "type": "cd_missing_cusip"}
+{"account": "41247578", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41247578", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41247787", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41248407", "kind": "blocker", "line": 6, "type": "cd_missing_cusip"}
+{"account": "41248706", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41248809", "kind": "blocker", "line": 4, "type": "cd_missing_cusip"}
+{"account": "41249241", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41249241", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41249891", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41249891", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41250370", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41250951", "kind": "blocker", "line": 5, "type": "advisor_approval_fund"}
+{"account": "41250951", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41251727", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41251727", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41252347", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41252635", "kind": "blocker", "line": 5, "type": "foreign_ordinary"}
+{"account": "41252710", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41253243", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41253243", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41253625", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41253625", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41254938", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41254938", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41255782", "kind": "blocker", "line": 12, "type": "money_market"}
+{"account": "41261676", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41262446", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41262446", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41263307", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41263307", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41264313", "kind": "blocker", "line": 4, "type": "money_market"}
+{"account": "41265989", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41266579", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41266930", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41266930", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41266930", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41267083", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41268153", "kind": "blocker", "line": 8, "type": "cd_missing_cusip"}
+{"account": "41269218", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41269218", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41269461", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41270376", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41270376", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41271306", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41272171", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41273923", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41273923", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41274565", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41274996", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41274996", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41274996", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41276209", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41276899", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41276899", "kind": "blocker", "line": 11, "type": "money_market"}
+{"account": "41278098", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41278149", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41278487", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41278487", "kind": "blocker", "line": 7, "type": "foreign_ordinary"}
+{"account": "41280429", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41282390", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41283400", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41283400", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41284209", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41284469", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41284469", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41285092", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41285841", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41285841", "kind": "blocker", "line": 8, "type": "cd_missing_cusip"}
+{"account": "41286499", "kind": "blocker", "line": 7, "type": "cd_missing_cusip"}
+{"account": "41287544", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41287682", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41287682", "kind": "blocker", "line": 7, "type": "foreign_ordinary"}
+{"account": "41287682", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41287998", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41288672", "kind": "blocker", "line": 9, "type": "annuity_held_away"}
+{"account": "41289249", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41289249", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41290126", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41293127", "kind": "blocker", "line": 6, "type": "cd_missing_cusip"}
+{"account": "41293909", "kind": "blocker", "line": 8, "type": "cd_missing_cusip"}
+{"account": "41294438", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41295168", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41297111", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41298011", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41298417", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41299092", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41299106", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41299324", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41299324", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41299486", "kind": "blocker", "line": 9, "type": "advisor_approval_fund"}
+{"account": "41299551", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41300332", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41302424", "kind": "blocker", "line": 6, "type": "restricted_or_control"}
+{"account": "41302424", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41302424", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41303408", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41304367", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41304367", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41304367", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41304367", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41304897", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41304897", "kind": "blocker", "line": 9, "type": "foreign_ordinary"}
+{"account": "41304897", "kind": "blocker", "line": 10, "type": "money_market"}
+{"account": "41305149", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41305243", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41306188", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41307253", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41307905", "kind": "blocker", "line": 4, "type": "restricted_or_control"}
+{"account": "41307905", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41307905", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41308454", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41309343", "kind": "blocker", "line": 7, "type": "advisor_approval_fund"}
+{"account": "41311337", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41312118", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41312920", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41313244", "kind": "blocker", "line": 6, "type": "advisor_approval_fund"}
+{"account": "41313244", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41313696", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41314601", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41315495", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41315495", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41316007", "kind": "blocker", "line": 5, "type": "cd_missing_cusip"}
+{"account": "41316241", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41316571", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41316571", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41316672", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41316709", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41318015", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41318015", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41318192", "kind": "blocker", "line": 11, "type": "foreign_ordinary"}
+{"account": "41318743", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41318743", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41318743", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41319832", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41321139", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41321139", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41321504", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41322069", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41322069", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41322611", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41325129", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41325129", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41325129", "kind": "blocker", "line": 5, "type": "cd_missing_cusip"}
+{"account": "41325453", "kind": "blocker", "line": 6, "type": "foreign_ordinary"}
+{"account": "41326655", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41327542", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41328240", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41329214", "kind": "blocker", "line": 4, "type": "annuity_held_away"}
+{"account": "41330407", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41331703", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41331703", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41332304", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41332627", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41333064", "kind": "blocker", "line": 5, "type": "cd_missing_cusip"}
+{"account": "41333996", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41333996", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41335482", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41336205", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41336205", "kind": "blocker", "line": 8, "type": "foreign_ordinary"}
+{"account": "41336553", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41337240", "kind": "blocker", "line": 9, "type": "advisor_approval_fund"}
+{"account": "41339565", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41341359", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41341639", "kind": "blocker", "line": 4, "type": "money_market"}
+{"account": "41341845", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41341970", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41341970", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41342247", "kind": "blocker", "line": 6, "type": "cd_missing_cusip"}
+{"account": "41343183", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41343519", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41344785", "kind": "blocker", "line": 10, "type": "advisor_approval_fund"}
+{"account": "41345361", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41345361", "kind": "blocker", "line": 8, "type": "fractional"}
+{"account": "41345361", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41346043", "kind": "blocker", "line": 5, "type": "advisor_approval_fund"}
+{"account": "41346872", "kind": "blocker", "line": 5, "type": "cd_missing_cusip"}
+{"account": "41348251", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41349368", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41349368", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41349995", "kind": "blocker", "line": 6, "type": "cd_missing_cusip"}
+{"account": "41350627", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41351211", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41351211", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41351615", "kind": "blocker", "line": 8, "type": "annuity_held_away"}
+{"account": "41352148", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41353021", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41353021", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41353686", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41353686", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41353782", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41353782", "kind": "blocker", "line": 7, "type": "cd_missing_cusip"}
+{"account": "41354438", "kind": "blocker", "line": 7, "type": "restricted_or_control"}
+{"account": "41355367", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41355899", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41355899", "kind": "blocker", "line": 7, "type": "cd_missing_cusip"}
+{"account": "41356073", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41357459", "kind": "blocker", "line": 3, "type": "fractional"}
+{"account": "41358209", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41359641", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41359641", "kind": "blocker", "line": 9, "type": "money_market"}
+{"account": "41359854", "kind": "blocker", "line": 4, "type": "money_market"}
+{"account": "41361074", "kind": "blocker", "line": 6, "type": "money_market"}
+{"account": "41361815", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41361815", "kind": "blocker", "line": 6, "type": "cd_missing_cusip"}
+{"account": "41361841", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41361841", "kind": "blocker", "line": 6, "type": "fractional"}
+{"account": "41361841", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41363179", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41363653", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41364425", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41364720", "kind": "blocker", "line": 5, "type": "advisor_approval_fund"}
+{"account": "41365444", "kind": "blocker", "line": 6, "type": "foreign_ordinary"}
+{"account": "41365444", "kind": "blocker", "line": 7, "type": "money_market"}
+{"account": "41366699", "kind": "blocker", "line": 1, "type": "fractional"}
+{"account": "41366699", "kind": "blocker", "line": 7, "type": "fractional"}
+{"account": "41366930", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41366930", "kind": "blocker", "line": 7, "type": "annuity_held_away"}
+{"account": "41366976", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41366976", "kind": "blocker", "line": 6, "type": "restricted_or_control"}
+{"account": "41367128", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41367128", "kind": "blocker", "line": 8, "type": "money_market"}
+{"account": "41367786", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41369007", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41369007", "kind": "blocker", "line": 9, "type": "foreign_ordinary"}
+{"account": "41369116", "kind": "blocker", "line": 4, "type": "fractional"}
+{"account": "41369497", "kind": "blocker", "line": 5, "type": "money_market"}
+{"account": "41370025", "kind": "blocker", "line": 2, "type": "fractional"}
+{"account": "41371106", "kind": "blocker", "line": 5, "type": "fractional"}
+{"account": "41371106", "kind": "blocker", "line": 8, "type": "advisor_approval_fund"}
+{"account": "41373151", "kind": "blocker", "line": 1, "type": "fractional"}

@@ -1,0 +1,6446 @@
+{
+ "answers": {
+  "41003503|NYBERG MARGARET F|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0007"
+   ],
+   "people": [
+    {
+     "contact_id": "C0007",
+     "crm_quote": "Street Line 1: 447 OCEAN BLVD",
+     "first_as_printed": "MARGARET",
+     "last_as_printed": "NYBERG",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41003592|HENRY T ORTEGA & FRANCES K ORTEGA\nTEN IN COM|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0008",
+    "C0009"
+   ],
+   "people": [
+    {
+     "contact_id": "C0008",
+     "crm_quote": "Household: Ortega Household",
+     "first_as_printed": "HENRY",
+     "last_as_printed": "ORTEGA",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0009",
+     "crm_quote": "First Name: Frances | Middle Name: K | Last Name: Ortega",
+     "first_as_printed": "FRANCES",
+     "last_as_printed": "ORTEGA",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_tic"
+  },
+  "41004302|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO HENRY T ORTEGA|8:CLIENT ASKED TO HOLD UNTIL JANUARY FOR TAX REASONS": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0008"
+   ],
+   "people": [
+    {
+     "contact_id": "C0008",
+     "crm_quote": "Street Line 1: 44 PALISADE AVE",
+     "first_as_printed": "HENRY",
+     "last_as_printed": "ORTEGA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally and honor the client's request to hold until January for tax reasons.",
+     "blocker": "none",
+     "line": 8,
+     "quote": "CLIENT ASKED TO HOLD UNTIL JANUARY FOR TAX REASONS"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41004882|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO HENRY T ORTEGA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0008"
+   ],
+   "people": [
+    {
+     "contact_id": "C0008",
+     "crm_quote": "Street Line 1: 44 PALISADE AVE",
+     "first_as_printed": "HENRY",
+     "last_as_printed": "ORTEGA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "sep_ira"
+  },
+  "41006233|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JUDITH N HERRERA|9:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0011"
+   ],
+   "people": [
+    {
+     "contact_id": "C0011",
+     "crm_quote": "Street Line 1: 239 PARK AVE APT 30A",
+     "first_as_printed": "JUDITH",
+     "last_as_printed": "HERRERA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally and carry over the adjusted cost basis.",
+     "blocker": "none",
+     "line": 9,
+     "quote": "COST BASIS ADJUSTED FOR 2024 SPIN-OFF"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41010287|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ELIZABETH M NOLAN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0018"
+   ],
+   "people": [
+    {
+     "contact_id": "C0018",
+     "crm_quote": "Street Line 1: 240 PROSPECT PARK W APT 15D",
+     "first_as_printed": "ELIZABETH",
+     "last_as_printed": "NOLAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41010859|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ELIZABETH M NOLAN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0018"
+   ],
+   "people": [
+    {
+     "contact_id": "C0018",
+     "crm_quote": "Street Line 1: 240 PROSPECT PARK W APT 15D",
+     "first_as_printed": "ELIZABETH",
+     "last_as_printed": "NOLAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41012168|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO THEODORE F RINALDI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0020"
+   ],
+   "people": [
+    {
+     "contact_id": "C0020",
+     "crm_quote": "Street Line 1: 88 MAIN ST | City: SCARSDALE",
+     "first_as_printed": "THEODORE",
+     "last_as_printed": "RINALDI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41013059|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO THEODORE F RINALDI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0020"
+   ],
+   "people": [
+    {
+     "contact_id": "C0020",
+     "crm_quote": "Street Line 1: 88 MAIN ST",
+     "first_as_printed": "THEODORE",
+     "last_as_printed": "RINALDI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41013731|THEODORE F RINALDI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0020"
+   ],
+   "people": [
+    {
+     "contact_id": "C0020",
+     "crm_quote": "Street Line 1: 88 MAIN ST",
+     "first_as_printed": "THEODORE",
+     "last_as_printed": "RINALDI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41013867|BENJAMIN M GILMORE|5:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0021"
+   ],
+   "people": [
+    {
+     "contact_id": "C0021",
+     "crm_quote": "Street Line 1: 443 PARK AVE APT 12C",
+     "first_as_printed": "BENJAMIN",
+     "last_as_printed": "GILMORE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally with cost basis.",
+     "blocker": "none",
+     "line": 5,
+     "quote": "COST BASIS ADJUSTED FOR 2024 SPIN-OFF"
+    }
+   ],
+   "registration": "individual"
+  },
+  "41014990|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO PAUL H HALE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0022"
+   ],
+   "people": [
+    {
+     "contact_id": "C0022",
+     "crm_quote": "Street Line 1: 39 W 72ND ST APT 8D",
+     "first_as_printed": "PAUL",
+     "last_as_printed": "HALE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41016350|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF ASTRID HALE DECD\nFBO HALE SUSAN F|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0023"
+   ],
+   "people": [
+    {
+     "contact_id": "C0023",
+     "crm_quote": "Street Line 1: 39 W 72ND ST APT 8D",
+     "first_as_printed": "SUSAN",
+     "last_as_printed": "HALE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "inherited_ira"
+  },
+  "41017079|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO MORTIMER MIRIAM F|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0024"
+   ],
+   "people": [
+    {
+     "contact_id": "C0024",
+     "crm_quote": "Street Line 1: 312 WASHINGTON ST APT 4D",
+     "first_as_printed": "MIRIAM",
+     "last_as_printed": "MORTIMER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41018519|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO KENNEDY MICHAEL R|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0029"
+   ],
+   "people": [
+    {
+     "contact_id": "C0029",
+     "crm_quote": "Street Line 1: 136 PARK AVE APT 19G",
+     "first_as_printed": "MICHAEL",
+     "last_as_printed": "KENNEDY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41022506|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DOROTHY H DUNLEAVY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0033"
+   ],
+   "people": [
+    {
+     "contact_id": "C0033",
+     "crm_quote": "Street Line 1: 206 HUDSON ST APT 6B",
+     "first_as_printed": "DOROTHY",
+     "last_as_printed": "DUNLEAVY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41023485|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO DOROTHY H DUNLEAVY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0033"
+   ],
+   "people": [
+    {
+     "contact_id": "C0033",
+     "crm_quote": "Street Line 1: 206 HUDSON ST APT 6B",
+     "first_as_printed": "DOROTHY",
+     "last_as_printed": "DUNLEAVY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41024329|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF DAVID DUNLEAVY DECD\nFBO DOROTHY H DUNLEAVY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0033"
+   ],
+   "people": [
+    {
+     "contact_id": "C0033",
+     "crm_quote": "Street Line 1: 206 HUDSON ST APT 6B",
+     "first_as_printed": "DOROTHY",
+     "last_as_printed": "DUNLEAVY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "inherited_ira"
+  },
+  "41030674|MIRIAM R DELGADO &\nWILLIAM N SHAPIRO JTWROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0044",
+    "C0045"
+   ],
+   "people": [
+    {
+     "contact_id": "C0044",
+     "crm_quote": "Street Line 1: 401 CLINTON ST APT 6E",
+     "first_as_printed": "MIRIAM",
+     "last_as_printed": "DELGADO",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0045",
+     "crm_quote": "Maiden Name: Shapiro",
+     "first_as_printed": "WILLIAM",
+     "last_as_printed": "SHAPIRO",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41031370|MIRIAM R DELGADO & WILLIAM N SHAPIRO TTEE\nDELGADO FAMILY TRUST\nU/A DTD 05/21/2020|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0046"
+   ],
+   "people": [
+    {
+     "contact_id": "C0044",
+     "crm_quote": "Street Line 1: 401 CLINTON ST APT 6E",
+     "first_as_printed": "MIRIAM",
+     "last_as_printed": "DELGADO",
+     "role": "trustee"
+    },
+    {
+     "contact_id": "C0045",
+     "crm_quote": "Maiden Name: Shapiro",
+     "first_as_printed": "WILLIAM",
+     "last_as_printed": "SHAPIRO",
+     "role": "trustee"
+    }
+   ],
+   "position_notes": [],
+   "registration": "trust"
+  },
+  "41032374|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO WEI T KOWALSKI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0048"
+   ],
+   "people": [
+    {
+     "contact_id": "C0048",
+     "crm_quote": "Street Line 1: 387 E 86TH ST APT 11G",
+     "first_as_printed": "WEI",
+     "last_as_printed": "KOWALSKI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41033135|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO WEI T KOWALSKI|6:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0048"
+   ],
+   "people": [
+    {
+     "contact_id": "C0048",
+     "crm_quote": "Street Line 1: 387 E 86TH ST APT 11G",
+     "first_as_printed": "WEI",
+     "last_as_printed": "KOWALSKI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Get the Rule 144 legend removed (issuer/transfer agent opinion letter) before transfer, or move it separately as restricted stock; it cannot go on a standard transfer.",
+     "blocker": "restricted_or_control",
+     "line": 6,
+     "quote": "RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE"
+    }
+   ],
+   "registration": "rollover_ira"
+  },
+  "41033227|DEMPSEY FRANCES E &\nDEMPSEY WEI S JT TEN WROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0049",
+    "C0050"
+   ],
+   "people": [
+    {
+     "contact_id": "C0049",
+     "crm_quote": "Street Line 1: 199 W 72ND ST APT 20E",
+     "first_as_printed": "FRANCES",
+     "last_as_printed": "DEMPSEY",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0050",
+     "crm_quote": "Street Line 1: 199 W 72ND ST APT 20E",
+     "first_as_printed": "WEI",
+     "last_as_printed": "DEMPSEY",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41035419|BENJAMIN C CHENG &\nLAURA B CHENG JT TEN WROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0053",
+    "C0054"
+   ],
+   "people": [
+    {
+     "contact_id": "C0053",
+     "crm_quote": "Street Line 1: 235 HUDSON ST APT 9B",
+     "first_as_printed": "BENJAMIN",
+     "last_as_printed": "CHENG",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0054",
+     "crm_quote": "IRA Beneficiaries: Ben Cheng (spouse) 100%",
+     "first_as_printed": "LAURA",
+     "last_as_printed": "CHENG",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41036287|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LAURA B CHENG|5:GIFTED SHARES; DONOR BASIS ON FILE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0054"
+   ],
+   "people": [
+    {
+     "contact_id": "C0054",
+     "crm_quote": "Street Line 1: 235 HUDSON ST APT 9B",
+     "first_as_printed": "LAURA",
+     "last_as_printed": "CHENG",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally and carry over the donor cost basis.",
+     "blocker": "none",
+     "line": 5,
+     "quote": "GIFTED SHARES; DONOR BASIS ON FILE"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41036408|BENJAMIN C CHENG CUST\nLINDA L CHENG\nUTMA NY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0055"
+   ],
+   "people": [
+    {
+     "contact_id": "C0053",
+     "crm_quote": "First Name: Ben | Middle Name: C | Last Name: Cheng",
+     "first_as_printed": "BENJAMIN",
+     "last_as_printed": "CHENG",
+     "role": "utma_custodian"
+    },
+    {
+     "contact_id": "C0055",
+     "crm_quote": "First Name: Linda | Middle Name: L | Last Name: Cheng | Household: Cheng Household | Household Title: Child",
+     "first_as_printed": "LINDA",
+     "last_as_printed": "CHENG",
+     "role": "minor"
+    }
+   ],
+   "position_notes": [],
+   "registration": "utma"
+  },
+  "41037262|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CLAIRE J GALLOWAY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0056"
+   ],
+   "people": [
+    {
+     "contact_id": "C0056",
+     "crm_quote": "Street Line 1: 348 AUSTIN ST",
+     "first_as_printed": "CLAIRE",
+     "last_as_printed": "GALLOWAY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41038682|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ALEXANDER F XU|8:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0059"
+   ],
+   "people": [
+    {
+     "contact_id": "C0059",
+     "crm_quote": "Street Line 1: 98 MAMARONECK AVE",
+     "first_as_printed": "ALEXANDER",
+     "last_as_printed": "XU",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Client is an affiliate (control person) of Procter & Gamble. Do not move this position on a standard transfer. Confirm affiliate status with the issuer and the receiving custodian, and file Form 144 before any sale.",
+     "blocker": "restricted_or_control",
+     "line": 8,
+     "quote": "CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41039748|LEILA E WALSH|4:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0060"
+   ],
+   "people": [
+    {
+     "contact_id": "C0060",
+     "crm_quote": "Street Line 1: 221 ROUND HILL RD",
+     "first_as_printed": "LEILA",
+     "last_as_printed": "WALSH",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally and carry over the adjusted cost basis.",
+     "blocker": "none",
+     "line": 4,
+     "quote": "COST BASIS ADJUSTED FOR 2024 SPIN-OFF"
+    }
+   ],
+   "registration": "individual"
+  },
+  "41042764|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO YUKI B NAVARRO|9:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0064"
+   ],
+   "people": [
+    {
+     "contact_id": "C0064",
+     "crm_quote": "Street Line 1: 94 E 86TH ST APT 29B",
+     "first_as_printed": "YUKI",
+     "last_as_printed": "NAVARRO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Client is an affiliate of the issuer: confirm control-stock status with the issuer and prepare Form 144 before any sale; transfer this position separately rather than on the standard transfer.",
+     "blocker": "restricted_or_control",
+     "line": 9,
+     "quote": "CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41044110|RUTH F PALMER & ANDREW K PALMER\nJTWROS|8:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0066",
+    "C0067"
+   ],
+   "people": [
+    {
+     "contact_id": "C0066",
+     "crm_quote": "Street Line 1: 204 PALISADE AVE",
+     "first_as_printed": "RUTH",
+     "last_as_printed": "PALMER",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0067",
+     "crm_quote": "Street Line 1: 204 PALISADE AVE",
+     "first_as_printed": "ANDREW",
+     "last_as_printed": "PALMER",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Client is an affiliate of the issuer: file Form 144 and get issuer/transfer agent clearance before this position can move or be sold; do not include it in the standard transfer.",
+     "blocker": "restricted_or_control",
+     "line": 8,
+     "quote": "CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE"
+    }
+   ],
+   "registration": "joint_wros"
+  },
+  "41046240|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO TARIQ R WINSLOW|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0069"
+   ],
+   "people": [
+    {
+     "contact_id": "C0069",
+     "crm_quote": "First Name: Tariq | Middle Name: R | Last Name: Winslow",
+     "first_as_printed": "TARIQ",
+     "last_as_printed": "WINSLOW",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "sep_ira"
+  },
+  "41046422|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO TARIQ R WINSLOW|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 6422 was inherited from Richard Winslow (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0069"
+   ],
+   "people": [
+    {
+     "contact_id": "C0069",
+     "crm_quote": "Street Line 1: 113 W 72ND ST APT 26E",
+     "first_as_printed": "TARIQ",
+     "last_as_printed": "WINSLOW",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41048214|EVELYN W SULLIVAN|4:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0071"
+   ],
+   "people": [
+    {
+     "contact_id": "C0071",
+     "crm_quote": "Street Line 1: 464 PROSPECT PARK W APT 22E",
+     "first_as_printed": "EVELYN",
+     "last_as_printed": "SULLIVAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Get the Rule 144 legend removed (issuer/transfer agent legal opinion) or move the shares as restricted stock outside the standard transfer.",
+     "blocker": "restricted_or_control",
+     "line": 4,
+     "quote": "RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE"
+    }
+   ],
+   "registration": "individual"
+  },
+  "41050686|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO VINCENT G MATSUDA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0074"
+   ],
+   "people": [
+    {
+     "contact_id": "C0074",
+     "crm_quote": "First Name: Vincent | Middle Name: G | Last Name: Matsdua | Household: Matsuda Household",
+     "first_as_printed": "VINCENT",
+     "last_as_printed": "MATSUDA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41051636|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO VINCENT G MATSUDA|8:SHARES RECEIVED IN ACQUISITION, LOCKUP ENDS 03/31/2027": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0074"
+   ],
+   "people": [
+    {
+     "contact_id": "C0074",
+     "crm_quote": "Street Line 1: 105 OCEAN BLVD",
+     "first_as_printed": "VINCENT",
+     "last_as_printed": "MATSUDA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Shares are under a lockup until 03/31/2027 and cannot move on a standard transfer. Confirm the lockup terms with the issuer and transfer agent, then either wait until the lockup ends or get issuer approval before transferring.",
+     "blocker": "restricted_or_control",
+     "line": 8,
+     "quote": "LOCKUP ENDS 03/31/2027"
+    }
+   ],
+   "registration": "roth_ira"
+  },
+  "41055164|DAVID H KRAMER & YUKI H KRAMER\nJTWROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0078",
+    "C0079"
+   ],
+   "people": [
+    {
+     "contact_id": "C0078",
+     "crm_quote": "Street Line 1: 11 RIVERSIDE DR APT 12A",
+     "first_as_printed": "DAVID",
+     "last_as_printed": "KRAMER",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0079",
+     "crm_quote": "Street Line 1: 11 RIVERSIDE DR APT 12A",
+     "first_as_printed": "YUKI",
+     "last_as_printed": "KRAMER",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41058444|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO YUKI S ZHOU|6:LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0082"
+   ],
+   "people": [
+    {
+     "contact_id": "C0082",
+     "crm_quote": "Street Line 1: 74 AUSTIN ST",
+     "first_as_printed": "YUKI",
+     "last_as_printed": "ZHOU",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No action needed; the legend was removed and the shares are freely tradable, so they can move on a standard transfer.",
+     "blocker": "none",
+     "line": 6,
+     "quote": "LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41063993|AMY L FORSYTHE & VINCENT P FORSYTHE\nJTWROS|4:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0092",
+    "C0093"
+   ],
+   "people": [
+    {
+     "contact_id": "C0092",
+     "crm_quote": "Street Line 1: 149 PALISADE AVE",
+     "first_as_printed": "AMY",
+     "last_as_printed": "FORSYTHE",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0093",
+     "crm_quote": "Street Line 1: 149 PALISADE AVE",
+     "first_as_printed": "VINCENT",
+     "last_as_printed": "FORSYTHE",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally with cost basis.",
+     "blocker": "none",
+     "line": 4,
+     "quote": "COST BASIS ADJUSTED FOR 2024 SPIN-OFF"
+    }
+   ],
+   "registration": "joint_wros"
+  },
+  "41064090|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO FORSYTHE AMY L|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0092"
+   ],
+   "people": [
+    {
+     "contact_id": "C0092",
+     "crm_quote": "Street Line 1: 149 PALISADE AVE",
+     "first_as_printed": "AMY",
+     "last_as_printed": "FORSYTHE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41065042|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO VINCENT P FORSYTHE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0093"
+   ],
+   "people": [
+    {
+     "contact_id": "C0093",
+     "crm_quote": "First Name: Vincent | Middle Name: P | Last Name: Forsythe",
+     "first_as_printed": "VINCENT",
+     "last_as_printed": "FORSYTHE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41065080|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO VINCENT P FORSYTHE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0093"
+   ],
+   "people": [
+    {
+     "contact_id": "C0093",
+     "crm_quote": "First Name: Vincent | Middle Name: P | Last Name: Forsythe",
+     "first_as_printed": "VINCENT",
+     "last_as_printed": "FORSYTHE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41065935|FORSYTHE VINCENT P|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0093"
+   ],
+   "people": [
+    {
+     "contact_id": "C0093",
+     "crm_quote": "First Name: Vincent | Middle Name: P | Last Name: Forsythe",
+     "first_as_printed": "VINCENT",
+     "last_as_printed": "FORSYTHE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41066167|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NANCY E ENGEL|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0094"
+   ],
+   "people": [
+    {
+     "contact_id": "C0094",
+     "crm_quote": "Street Line 1: 137 ROUND HILL RD",
+     "first_as_printed": "NANCY",
+     "last_as_printed": "ENGEL",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41066797|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ANDREW S BANCROFT|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0095"
+   ],
+   "people": [
+    {
+     "contact_id": "C0095",
+     "crm_quote": "Street Line 1: 324 E 86TH ST APT 5F",
+     "first_as_printed": "ANDREW",
+     "last_as_printed": "BANCROFT",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41069975|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DEBORAH N PIERCE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0097"
+   ],
+   "people": [
+    {
+     "contact_id": "C0097",
+     "crm_quote": "Middle Name: N | Last Name: Pierce",
+     "first_as_printed": "DEBORAH",
+     "last_as_printed": "PIERCE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41070283|DEBORAH N PIERCE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0097"
+   ],
+   "people": [
+    {
+     "contact_id": "C0097",
+     "crm_quote": "First Name: Deborah | Middle Name: N | Last Name: Pierce",
+     "first_as_printed": "DEBORAH",
+     "last_as_printed": "PIERCE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41070925|DEBORAH N PIERCE TTEE\nPIERCE FAMILY TRUST\nU/A DTD 11/16/2019|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0099"
+   ],
+   "people": [
+    {
+     "contact_id": "C0097",
+     "crm_quote": "First Name: Deborah | Middle Name: N | Last Name: Pierce",
+     "first_as_printed": "DEBORAH",
+     "last_as_printed": "PIERCE",
+     "role": "trustee"
+    }
+   ],
+   "position_notes": [],
+   "registration": "trust"
+  },
+  "41071256|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO HADDAD STUART R|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0100"
+   ],
+   "people": [
+    {
+     "contact_id": "C0100",
+     "crm_quote": "Street Line 1: 297 MAIN ST",
+     "first_as_printed": "STUART",
+     "last_as_printed": "HADDAD",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41073678|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO OLIVER R INGRAM|9:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0102"
+   ],
+   "people": [
+    {
+     "contact_id": "C0102",
+     "crm_quote": "Street Line 1: 45 OCEAN BLVD",
+     "first_as_printed": "OLIVER",
+     "last_as_printed": "INGRAM",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Have the Rule 144 legend removed (issuer/transfer agent legend removal with Rule 144 paperwork) before transferring, or transfer as restricted stock outside the standard transfer.",
+     "blocker": "restricted_or_control",
+     "line": 9,
+     "quote": "RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41073802|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CATHERINE K INGRAM|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 3802 was inherited from Linda Ingram (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0103"
+   ],
+   "people": [
+    {
+     "contact_id": "C0103",
+     "crm_quote": "Street Line 1: 45 OCEAN BLVD",
+     "first_as_printed": "CATHERINE",
+     "last_as_printed": "INGRAM",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41074250|DANIEL H CALLOWAY & DEBORAH G RUSSO\nTEN IN COM|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0104",
+    "C0105"
+   ],
+   "people": [
+    {
+     "contact_id": "C0104",
+     "crm_quote": "Street Line 1: 263 PALISADE AVE",
+     "first_as_printed": "DANIEL",
+     "last_as_printed": "CALLOWAY",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0105",
+     "crm_quote": "Maiden Name: Russo",
+     "first_as_printed": "DEBORAH",
+     "last_as_printed": "RUSSO",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_tic"
+  },
+  "41074285|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DEBORAH G RUSSO|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0105"
+   ],
+   "people": [
+    {
+     "contact_id": "C0105",
+     "crm_quote": "Maiden Name: Russo",
+     "first_as_printed": "DEBORAH",
+     "last_as_printed": "RUSSO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41075488|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LUCIA K COHEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0106"
+   ],
+   "people": [
+    {
+     "contact_id": "C0106",
+     "crm_quote": "Street Line 1: 320 RIVERSIDE DR APT 8A",
+     "first_as_printed": "LUCIA",
+     "last_as_printed": "COHEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41075956|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO COHEN LUIS M|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0107"
+   ],
+   "people": [
+    {
+     "contact_id": "C0107",
+     "crm_quote": "Street Line 1: 320 RIVERSIDE DR APT 8A",
+     "first_as_printed": "LUIS",
+     "last_as_printed": "COHEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41077495|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ERIC M MCCARTHY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0108"
+   ],
+   "people": [
+    {
+     "contact_id": "C0108",
+     "crm_quote": "Street Line 1: 147 OCEAN BLVD",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "MCCARTHY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41079508|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LILLIAN K PACHECO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0110"
+   ],
+   "people": [
+    {
+     "contact_id": "C0110",
+     "crm_quote": "Street Line 1: 29 HUDSON ST APT 15E",
+     "first_as_printed": "LILLIAN",
+     "last_as_printed": "PACHECO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41080279|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LILLIAN K PACHECO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0110"
+   ],
+   "people": [
+    {
+     "contact_id": "C0110",
+     "crm_quote": "Street Line 1: 29 HUDSON ST APT 15E",
+     "first_as_printed": "LILLIAN",
+     "last_as_printed": "PACHECO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41080806|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO LILLIAN K PACHECO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0110"
+   ],
+   "people": [
+    {
+     "contact_id": "C0110",
+     "crm_quote": "Street Line 1: 29 HUDSON ST APT 15E",
+     "first_as_printed": "LILLIAN",
+     "last_as_printed": "PACHECO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "sep_ira"
+  },
+  "41081577|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO WEI S PACHECO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0111"
+   ],
+   "people": [
+    {
+     "contact_id": "C0111",
+     "crm_quote": "Street Line 1: 29 HUDSON ST APT 15E",
+     "first_as_printed": "WEI",
+     "last_as_printed": "PACHECO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41081667|LILLIAN K PACHECO CUST\nWALTER G PACHECO\nUTMA NY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0112"
+   ],
+   "people": [
+    {
+     "contact_id": "C0110",
+     "crm_quote": "Street Line 1: 29 HUDSON ST APT 15E",
+     "first_as_printed": "LILLIAN",
+     "last_as_printed": "PACHECO",
+     "role": "utma_custodian"
+    },
+    {
+     "contact_id": "C0112",
+     "crm_quote": "First Name: Walter | Middle Name: G | Last Name: Pacheco | Household: Pacheco Household | Household Title: Child",
+     "first_as_printed": "WALTER",
+     "last_as_printed": "PACHECO",
+     "role": "minor"
+    }
+   ],
+   "position_notes": [],
+   "registration": "utma"
+  },
+  "41084577|ELIZABETH G JANKOWSKI & THOMAS M JANKOWSKI\nJTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0116",
+    "C0117"
+   ],
+   "people": [
+    {
+     "contact_id": "C0116",
+     "crm_quote": "First Name: Elizabeth | Middle Name: G | Last Name: Jankowski",
+     "first_as_printed": "ELIZABETH",
+     "last_as_printed": "JANKOWSKI",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0117",
+     "crm_quote": "First Name: Tom | Middle Name: M | Last Name: Jankowski",
+     "first_as_printed": "THOMAS",
+     "last_as_printed": "JANKOWSKI",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41086937|KAGAN KAREN B & KAGAN ANTHONY W\nJT TEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0120",
+    "C0121"
+   ],
+   "people": [
+    {
+     "contact_id": "C0120",
+     "crm_quote": "Street Line 1: 329 PALISADE AVE",
+     "first_as_printed": "KAREN",
+     "last_as_printed": "KAGAN",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0121",
+     "crm_quote": "First Name: Tony | Middle Name: W | Last Name: Kagan",
+     "first_as_printed": "ANTHONY",
+     "last_as_printed": "KAGAN",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41087207|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF GERALD KAGAN DECD\nFBO ANTHONY W KAGAN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0121"
+   ],
+   "people": [
+    {
+     "contact_id": "C0121",
+     "crm_quote": "First Name: Tony | Middle Name: W | Last Name: Kagan",
+     "first_as_printed": "ANTHONY",
+     "last_as_printed": "KAGAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "inherited_ira"
+  },
+  "41089646|HENRY F QUINN &\nNANCY S QUINN JT TEN WROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0125"
+   ],
+   "people": [
+    {
+     "contact_id": "C0125",
+     "crm_quote": "Street Line 1: 391 MAMARONECK AVE",
+     "first_as_printed": "HENRY",
+     "last_as_printed": "QUINN",
+     "role": "owner"
+    },
+    {
+     "contact_id": null,
+     "crm_quote": "",
+     "first_as_printed": "NANCY",
+     "last_as_printed": "QUINN",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41092295|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO CHRISTOPHER W ROCHE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0132"
+   ],
+   "people": [
+    {
+     "contact_id": "C0132",
+     "crm_quote": "Street Line 1: 142 AUSTIN ST",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "ROCHE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41092655|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO CHRISTOPHER W ROCHE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0132"
+   ],
+   "people": [
+    {
+     "contact_id": "C0132",
+     "crm_quote": "Street Line 1: 142 AUSTIN ST",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "ROCHE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41097898|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LILLIAN L DOHERTY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0138"
+   ],
+   "people": [
+    {
+     "contact_id": "C0138",
+     "crm_quote": "Street Line 1: 194 WASHINGTON ST APT 6B",
+     "first_as_printed": "LILLIAN",
+     "last_as_printed": "DOHERTY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41098469|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LILLIAN L DOHERTY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0138"
+   ],
+   "people": [
+    {
+     "contact_id": "C0138",
+     "crm_quote": "Street Line 1: 194 WASHINGTON ST APT 6B",
+     "first_as_printed": "LILLIAN",
+     "last_as_printed": "DOHERTY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41099203|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO LILLIAN L DOHERTY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0138"
+   ],
+   "people": [
+    {
+     "contact_id": "C0138",
+     "crm_quote": "Street Line 1: 194 WASHINGTON ST APT 6B",
+     "first_as_printed": "LILLIAN",
+     "last_as_printed": "DOHERTY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41099538|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DAVID A RAO|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 9538 was inherited from Hiroshi Rao (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0140"
+   ],
+   "people": [
+    {
+     "contact_id": "C0140",
+     "crm_quote": "Street Line 1: 142 PARK AVE APT 15G",
+     "first_as_printed": "DAVID",
+     "last_as_printed": "RAO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41102378|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NAOMI K LERNER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0142"
+   ],
+   "people": [
+    {
+     "contact_id": "C0142",
+     "crm_quote": "Street Line 1: 333 MAIN ST",
+     "first_as_printed": "NAOMI",
+     "last_as_printed": "LERNER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41104068|VANCE DIANE H &\nVANCE OMAR K TEN IN COM|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0143",
+    "C0144"
+   ],
+   "people": [
+    {
+     "contact_id": "C0143",
+     "crm_quote": "Street Line 1: 354 OCEAN BLVD",
+     "first_as_printed": "DIANE",
+     "last_as_printed": "VANCE",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0144",
+     "crm_quote": "Street Line 1: 354 OCEAN BLVD",
+     "first_as_printed": "OMAR",
+     "last_as_printed": "VANCE",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_tic"
+  },
+  "41105184|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO OMAR K VANCE|5:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0144"
+   ],
+   "people": [
+    {
+     "contact_id": "C0144",
+     "crm_quote": "Street Line 1: 354 OCEAN BLVD",
+     "first_as_printed": "OMAR",
+     "last_as_printed": "VANCE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No action needed; standard transfer.",
+     "blocker": "none",
+     "line": 5,
+     "quote": "COST BASIS ADJUSTED FOR 2024 SPIN-OFF"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41106926|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO REBECCA R KAPLAN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0146"
+   ],
+   "people": [
+    {
+     "contact_id": "C0146",
+     "crm_quote": "Street Line 1: 405 PARK AVE APT 24D",
+     "first_as_printed": "REBECCA",
+     "last_as_printed": "KAPLAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41107606|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO KAPLAN RICHARD G|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0147"
+   ],
+   "people": [
+    {
+     "contact_id": "C0147",
+     "crm_quote": "Street Line 1: 405 PARK AVE APT 24D",
+     "first_as_printed": "RICHARD",
+     "last_as_printed": "KAPLAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41108483|BENJAMIN M SAITO &\nMEI A BURKE JT TEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0148",
+    "C0149"
+   ],
+   "people": [
+    {
+     "contact_id": "C0148",
+     "crm_quote": "Street Line 1: 202 PARK AVE APT 7A",
+     "first_as_printed": "BENJAMIN",
+     "last_as_printed": "SAITO",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0149",
+     "crm_quote": "Maiden Name: Burke",
+     "first_as_printed": "MEI",
+     "last_as_printed": "BURKE",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41109269|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO MEI A BURKE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0149"
+   ],
+   "people": [
+    {
+     "contact_id": "C0149",
+     "crm_quote": "Maiden Name: Burke",
+     "first_as_printed": "MEI",
+     "last_as_printed": "BURKE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "sep_ira"
+  },
+  "41109297|MEI A BURKE CUST\nSIMON G SAITO\nUTMA NY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0150"
+   ],
+   "people": [
+    {
+     "contact_id": "C0149",
+     "crm_quote": "Maiden Name: Burke",
+     "first_as_printed": "MEI",
+     "last_as_printed": "BURKE",
+     "role": "utma_custodian"
+    },
+    {
+     "contact_id": "C0150",
+     "crm_quote": "First Name: Simon | Middle Name: G | Last Name: Saito",
+     "first_as_printed": "SIMON",
+     "last_as_printed": "SAITO",
+     "role": "minor"
+    }
+   ],
+   "position_notes": [],
+   "registration": "utma"
+  },
+  "41111688|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROSA G HURWITZ|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0155"
+   ],
+   "people": [
+    {
+     "contact_id": "C0155",
+     "crm_quote": "Street Line 1: 16 PALISADE AVE",
+     "first_as_printed": "ROSA",
+     "last_as_printed": "HURWITZ",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41112432|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ROSA G HURWITZ|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0155"
+   ],
+   "people": [
+    {
+     "contact_id": "C0155",
+     "crm_quote": "Street Line 1: 16 PALISADE AVE",
+     "first_as_printed": "ROSA",
+     "last_as_printed": "HURWITZ",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41112757|GREGORY R PELLEGRINO &\nMARGARET B PELLEGRINO JTWROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0156",
+    "C0157"
+   ],
+   "people": [
+    {
+     "contact_id": "C0156",
+     "crm_quote": "Street Line 1: 454 E 86TH ST APT 16C",
+     "first_as_printed": "GREGORY",
+     "last_as_printed": "PELLEGRINO",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0157",
+     "crm_quote": "First Name: Margaret | Middle Name: B | Last Name: Pellegrino",
+     "first_as_printed": "MARGARET",
+     "last_as_printed": "PELLEGRINO",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41112956|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO GREGORY R PELLEGRINO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0156"
+   ],
+   "people": [
+    {
+     "contact_id": "C0156",
+     "crm_quote": "Street Line 1: 454 E 86TH ST APT 16C",
+     "first_as_printed": "GREGORY",
+     "last_as_printed": "PELLEGRINO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41113928|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO GREGORY R PELLEGRINO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0156"
+   ],
+   "people": [
+    {
+     "contact_id": "C0156",
+     "crm_quote": "Street Line 1: 454 E 86TH ST APT 16C",
+     "first_as_printed": "GREGORY",
+     "last_as_printed": "PELLEGRINO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41120827|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO HOWARD A LACHANCE|5:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0168"
+   ],
+   "people": [
+    {
+     "contact_id": "C0168",
+     "crm_quote": "Street Line 1: 333 E 86TH ST APT 7F",
+     "first_as_printed": "HOWARD",
+     "last_as_printed": "LACHANCE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Have the Rule 144 legend removed (issuer/transfer agent legal opinion) or arrange a restricted-securities transfer before moving; cannot go on a standard transfer.",
+     "blocker": "restricted_or_control",
+     "line": 5,
+     "quote": "RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE"
+    }
+   ],
+   "registration": "roth_ira"
+  },
+  "41122161|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MONICA N TANAKA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0171"
+   ],
+   "people": [
+    {
+     "contact_id": "C0171",
+     "crm_quote": "Street Line 1: 366 CLINTON ST APT 10G",
+     "first_as_printed": "MONICA",
+     "last_as_printed": "TANAKA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41123239|CARMEN L UEDA &\nANTHONY J UEDA JTWROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0173",
+    "C0174"
+   ],
+   "people": [
+    {
+     "contact_id": "C0173",
+     "crm_quote": "Street Line 1: 381 MAMARONECK AVE",
+     "first_as_printed": "CARMEN",
+     "last_as_printed": "UEDA",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0174",
+     "crm_quote": "First Name: Tony | Middle Name: J | Last Name: Ueda",
+     "first_as_printed": "ANTHONY",
+     "last_as_printed": "UEDA",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41123998|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO UEDA CARMEN L|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0173"
+   ],
+   "people": [
+    {
+     "contact_id": "C0173",
+     "crm_quote": "Street Line 1: 381 MAMARONECK AVE",
+     "first_as_printed": "CARMEN",
+     "last_as_printed": "UEDA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41124120|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO CARMEN L UEDA|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0173"
+   ],
+   "people": [
+    {
+     "contact_id": "C0173",
+     "crm_quote": "First Name: Carmen | Middle Name: L | Last Name: Ueda",
+     "first_as_printed": "CARMEN",
+     "last_as_printed": "UEDA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41124232|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ANTHONY J UEDA|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0174"
+   ],
+   "people": [
+    {
+     "contact_id": "C0174",
+     "crm_quote": "First Name: Tony | Middle Name: J | Last Name: Ueda",
+     "first_as_printed": "ANTHONY",
+     "last_as_printed": "UEDA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41125198|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ANTHONY J UEDA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0174"
+   ],
+   "people": [
+    {
+     "contact_id": "C0174",
+     "crm_quote": "Street Line 1: 381 MAMARONECK AVE",
+     "first_as_printed": "ANTHONY",
+     "last_as_printed": "UEDA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41126107|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO EVELYN G VASQUEZ|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0175"
+   ],
+   "people": [
+    {
+     "contact_id": "C0175",
+     "crm_quote": "Street Line 1: 367 ROUND HILL RD",
+     "first_as_printed": "EVELYN",
+     "last_as_printed": "VASQUEZ",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41127087|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MARILYN L YAMAMOTO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0177"
+   ],
+   "people": [
+    {
+     "contact_id": "C0177",
+     "crm_quote": "Street Line 1: 20 PALISADE AVE",
+     "first_as_printed": "MARILYN",
+     "last_as_printed": "YAMAMOTO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41127160|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MARILYN L YAMAMOTO|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 7160 was inherited from Joseph Yamamoto (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0177"
+   ],
+   "people": [
+    {
+     "contact_id": "C0177",
+     "crm_quote": "Street Line 1: 20 PALISADE AVE",
+     "first_as_printed": "MARILYN",
+     "last_as_printed": "YAMAMOTO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41127717|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO YAMAMOTO KEVIN R|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0178"
+   ],
+   "people": [
+    {
+     "contact_id": "C0178",
+     "crm_quote": "Street Line 1: 20 PALISADE AVE",
+     "first_as_printed": "KEVIN",
+     "last_as_printed": "YAMAMOTO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41129492|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO VIVIAN D FITZGERALD|8:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0179"
+   ],
+   "people": [
+    {
+     "contact_id": "C0179",
+     "crm_quote": "Street Line 1: 29 ROUND HILL RD",
+     "first_as_printed": "VIVIAN",
+     "last_as_printed": "FITZGERALD",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally and carry over the adjusted cost basis.",
+     "blocker": "none",
+     "line": 8,
+     "quote": "COST BASIS ADJUSTED FOR 2024 SPIN-OFF"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41131776|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOS F ARCHER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0185"
+   ],
+   "people": [
+    {
+     "contact_id": "C0185",
+     "crm_quote": "Street Line 1: 305 HUDSON ST APT 18D",
+     "first_as_printed": "JOS",
+     "last_as_printed": "ARCHER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41132498|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO JOSEPH F ARCHER|6:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0185"
+   ],
+   "people": [
+    {
+     "contact_id": "C0185",
+     "crm_quote": "Street Line 1: 305 HUDSON ST APT 18D",
+     "first_as_printed": "JOSEPH",
+     "last_as_printed": "ARCHER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No action needed; standard transfer.",
+     "blocker": "none",
+     "line": 6,
+     "quote": "COST BASIS ADJUSTED FOR 2024 SPIN-OFF"
+    }
+   ],
+   "registration": "rollover_ira"
+  },
+  "41133168|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO RACHEL T BOSE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0186"
+   ],
+   "people": [
+    {
+     "contact_id": "C0186",
+     "crm_quote": "Street Line 1: 12 PROSPECT PARK W APT 18G",
+     "first_as_printed": "RACHEL",
+     "last_as_printed": "BOSE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41134737|CARLOS C ESPOSITO &\nIRENE G ESPOSITO TEN IN COM|8:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0190",
+    "C0191"
+   ],
+   "people": [
+    {
+     "contact_id": "C0190",
+     "crm_quote": "Street Line 1: 59 PALISADE AVE",
+     "first_as_printed": "CARLOS",
+     "last_as_printed": "ESPOSITO",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0191",
+     "crm_quote": "Street Line 1: 59 PALISADE AVE",
+     "first_as_printed": "IRENE",
+     "last_as_printed": "ESPOSITO",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Confirm the affiliate status, then file Form 144 and get issuer/legal clearance before moving or selling these shares; do not move them on the standard transfer.",
+     "blocker": "restricted_or_control",
+     "line": 8,
+     "quote": "CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE"
+    }
+   ],
+   "registration": "joint_tic"
+  },
+  "41137578|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LUIS J HAYASHI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0195"
+   ],
+   "people": [
+    {
+     "contact_id": "C0195",
+     "crm_quote": "Street Line 1: 206 HUDSON ST APT 23B",
+     "first_as_printed": "LUIS",
+     "last_as_printed": "HAYASHI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41138068|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LUIS J HAYASHI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0195"
+   ],
+   "people": [
+    {
+     "contact_id": "C0195",
+     "crm_quote": "Street Line 1: 206 HUDSON ST APT 23B",
+     "first_as_printed": "LUIS",
+     "last_as_printed": "HAYASHI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41139311|KEVIN P MOLINA & DOROTHY E STEIN\nJTWROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0196",
+    "C0197"
+   ],
+   "people": [
+    {
+     "contact_id": "C0196",
+     "crm_quote": "Street Line 1: 421 CLINTON ST APT 2E",
+     "first_as_printed": "KEVIN",
+     "last_as_printed": "MOLINA",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0197",
+     "crm_quote": "Maiden Name: Stein",
+     "first_as_printed": "DOROTHY",
+     "last_as_printed": "STEIN",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41139468|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DOROTHY E STEIN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0197"
+   ],
+   "people": [
+    {
+     "contact_id": "C0197",
+     "crm_quote": "Maiden Name: Stein",
+     "first_as_printed": "DOROTHY",
+     "last_as_printed": "STEIN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41139754|DOROTHY E STEIN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0197"
+   ],
+   "people": [
+    {
+     "contact_id": "C0197",
+     "crm_quote": "Maiden Name: Stein",
+     "first_as_printed": "DOROTHY",
+     "last_as_printed": "STEIN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41141204|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SEIDEL PAUL R|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 1523 was inherited from Yuki Seidel (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0198"
+   ],
+   "people": [
+    {
+     "contact_id": "C0198",
+     "crm_quote": "Street Line 1: 158 CLINTON ST APT 12C",
+     "first_as_printed": "PAUL",
+     "last_as_printed": "SEIDEL",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41141523|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PAUL R SEIDEL|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 1523 was inherited from Yuki Seidel (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0198"
+   ],
+   "people": [
+    {
+     "contact_id": "C0198",
+     "crm_quote": "Street Line 1: 158 CLINTON ST APT 12C",
+     "first_as_printed": "PAUL",
+     "last_as_printed": "SEIDEL",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41143489|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SUSAN C SANDOVAL|7:GIFTED SHARES; DONOR BASIS ON FILE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0200"
+   ],
+   "people": [
+    {
+     "contact_id": "C0200",
+     "crm_quote": "Street Line 1: 21 MAIN ST | City: SCARSDALE",
+     "first_as_printed": "SUSAN",
+     "last_as_printed": "SANDOVAL",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally and carry over the donor cost basis.",
+     "blocker": "none",
+     "line": 7,
+     "quote": "GIFTED SHARES; DONOR BASIS ON FILE"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41145188|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO PATRICIA J MARSH|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0202"
+   ],
+   "people": [
+    {
+     "contact_id": "C0202",
+     "crm_quote": "Street Line 1: 378 HUDSON ST APT 18C",
+     "first_as_printed": "PATRICIA",
+     "last_as_printed": "MARSH",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41145729|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PATRICIA J MARSH|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 5729 was inherited from Joan Marsh (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0202"
+   ],
+   "people": [
+    {
+     "contact_id": "C0202",
+     "crm_quote": "Street Line 1: 378 HUDSON ST APT 18C",
+     "first_as_printed": "PATRICIA",
+     "last_as_printed": "MARSH",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41146884|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOAN T PARK|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0204"
+   ],
+   "people": [
+    {
+     "contact_id": "C0204",
+     "crm_quote": "Street Line 1: 375 ROUND HILL RD",
+     "first_as_printed": "JOAN",
+     "last_as_printed": "PARK",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41147691|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO JOAN T PARK|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0204"
+   ],
+   "people": [
+    {
+     "contact_id": "C0204",
+     "crm_quote": "Street Line 1: 375 ROUND HILL RD",
+     "first_as_printed": "JOAN",
+     "last_as_printed": "PARK",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41149208|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO WILLIAM H STEINER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0206"
+   ],
+   "people": [
+    {
+     "contact_id": "C0206",
+     "crm_quote": "Street Line 1: 244 MAIN ST",
+     "first_as_printed": "WILLIAM",
+     "last_as_printed": "STEINER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41149388|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO WILLIAM H STEINER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0206"
+   ],
+   "people": [
+    {
+     "contact_id": "C0206",
+     "crm_quote": "Street Line 1: 244 MAIN ST",
+     "first_as_printed": "WILLIAM",
+     "last_as_printed": "STEINER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41150040|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO MARGARET R STEINER|5:GIFTED SHARES; DONOR BASIS ON FILE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0207"
+   ],
+   "people": [
+    {
+     "contact_id": "C0207",
+     "crm_quote": "Street Line 1: 244 MAIN ST",
+     "first_as_printed": "MARGARET",
+     "last_as_printed": "STEINER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally and carry over the donor cost basis.",
+     "blocker": "none",
+     "line": 5,
+     "quote": "GIFTED SHARES; DONOR BASIS ON FILE"
+    }
+   ],
+   "registration": "rollover_ira"
+  },
+  "41150255|KAREN A WEXLER &\nGERALD W STEIN JT TEN|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0208",
+    "C0209"
+   ],
+   "people": [
+    {
+     "contact_id": "C0208",
+     "crm_quote": "Street Line 1: 285 AUSTIN ST",
+     "first_as_printed": "KAREN",
+     "last_as_printed": "WEXLER",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0209",
+     "crm_quote": "Maiden Name: Stein",
+     "first_as_printed": "GERALD",
+     "last_as_printed": "STEIN",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41150632|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO KAREN A WEXLER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0208"
+   ],
+   "people": [
+    {
+     "contact_id": "C0208",
+     "crm_quote": "Street Line 1: 285 AUSTIN ST",
+     "first_as_printed": "KAREN",
+     "last_as_printed": "WEXLER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41151399|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO GERALD W STEIN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0209"
+   ],
+   "people": [
+    {
+     "contact_id": "C0209",
+     "crm_quote": "Maiden Name: Stein",
+     "first_as_printed": "GERALD",
+     "last_as_printed": "STEIN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41152042|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO STEIN GERALD W|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0209"
+   ],
+   "people": [
+    {
+     "contact_id": "C0209",
+     "crm_quote": "Maiden Name: Stein",
+     "first_as_printed": "GERALD",
+     "last_as_printed": "STEIN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41152873|GRACE A EVERETT &\nEDWARD B LEVY TEN IN COM|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0210",
+    "C0211"
+   ],
+   "people": [
+    {
+     "contact_id": "C0210",
+     "crm_quote": "Street Line 1: 165 WASHINGTON ST APT 21C",
+     "first_as_printed": "GRACE",
+     "last_as_printed": "EVERETT",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0211",
+     "crm_quote": "First Name: Edward | Middle Name: B | Last Name: Everett | Household: Everett Household | Household Title: Spouse",
+     "first_as_printed": "EDWARD",
+     "last_as_printed": "LEVY",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_tic"
+  },
+  "41153458|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO EDWARD B LEVY|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0211"
+   ],
+   "people": [
+    {
+     "contact_id": "C0211",
+     "crm_quote": "Street Line 1: 165 WASHINGTON ST APT 21C",
+     "first_as_printed": "EDWARD",
+     "last_as_printed": "LEVY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41153505|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO EDWARD B LEVY|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0211"
+   ],
+   "people": [
+    {
+     "contact_id": "C0211",
+     "crm_quote": "Street Line 1: 165 WASHINGTON ST APT 21C",
+     "first_as_printed": "EDWARD",
+     "last_as_printed": "LEVY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41154467|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO EDWARD B LEVY|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0211"
+   ],
+   "people": [
+    {
+     "contact_id": "C0211",
+     "crm_quote": "Street Line 1: 165 WASHINGTON ST APT 21C",
+     "first_as_printed": "EDWARD",
+     "last_as_printed": "LEVY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41156466|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOHN C JANSEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0213"
+   ],
+   "people": [
+    {
+     "contact_id": "C0213",
+     "crm_quote": "Street Line 1: 23 PALISADE AVE",
+     "first_as_printed": "JOHN",
+     "last_as_printed": "JANSEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41156867|JANSEN ELLEN G|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0212"
+   ],
+   "people": [
+    {
+     "contact_id": "C0212",
+     "crm_quote": "Street Line 1: 23 PALISADE AVE",
+     "first_as_printed": "ELLEN",
+     "last_as_printed": "JANSEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41157939|JOSEPH T HOFFMAN &\nHANNAH A FOSTER JT TEN|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0215",
+    "C0216"
+   ],
+   "people": [
+    {
+     "contact_id": "C0215",
+     "crm_quote": "Street Line 1: 405 MAMARONECK AVE",
+     "first_as_printed": "JOSEPH",
+     "last_as_printed": "HOFFMAN",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0216",
+     "crm_quote": "First Name: Hannah | Middle Name: A | Last Name: Hoffman | Household: Hoffman Household | Household Title: Spouse",
+     "first_as_printed": "HANNAH",
+     "last_as_printed": "FOSTER",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41162333|KENJI C VARGA & NANCY G VARGA\nJT TEN WROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0221",
+    "C0222"
+   ],
+   "people": [
+    {
+     "contact_id": "C0221",
+     "crm_quote": "First Name: Kenji | Middle Name: C | Last Name: Varga",
+     "first_as_printed": "KENJI",
+     "last_as_printed": "VARGA",
+     "role": "joint_owner"
+    },
+    {
+     "contact_id": "C0222",
+     "crm_quote": "First Name: Nancy | Middle Name: G | Last Name: Varga",
+     "first_as_printed": "NANCY",
+     "last_as_printed": "VARGA",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41163037|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO KENJI C VARGA|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0221"
+   ],
+   "people": [
+    {
+     "contact_id": "C0221",
+     "crm_quote": "First Name: Kenji | Middle Name: C | Last Name: Varga",
+     "first_as_printed": "KENJI",
+     "last_as_printed": "VARGA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41163771|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO KENJI C VARGA|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0221"
+   ],
+   "people": [
+    {
+     "contact_id": "C0221",
+     "crm_quote": "First Name: Kenji | Middle Name: C | Last Name: Varga",
+     "first_as_printed": "KENJI",
+     "last_as_printed": "VARGA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41164572|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO KENJI C VARGA|5:LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0221"
+   ],
+   "people": [
+    {
+     "contact_id": "C0221",
+     "crm_quote": "Middle Name: C | Last Name: Varga",
+     "first_as_printed": "KENJI",
+     "last_as_printed": "VARGA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally.",
+     "blocker": "none",
+     "line": 5,
+     "quote": "LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE"
+    }
+   ],
+   "registration": "sep_ira"
+  },
+  "41165548|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NANCY G VARGA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0222"
+   ],
+   "people": [
+    {
+     "contact_id": "C0222",
+     "crm_quote": "Street Line 1: 119 E 86TH ST APT 19B",
+     "first_as_printed": "NANCY",
+     "last_as_printed": "VARGA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41166291|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO CHRISTOPHER P ALBRIGHT|9:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0223"
+   ],
+   "people": [
+    {
+     "contact_id": "C0223",
+     "crm_quote": "Street Line 1: 189 WASHINGTON ST APT 9A",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "ALBRIGHT",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No action needed; cost basis remark only, transfer normally.",
+     "blocker": "none",
+     "line": 9,
+     "quote": "COST BASIS ADJUSTED FOR 2024 SPIN-OFF"
+    }
+   ],
+   "registration": "roth_ira"
+  },
+  "41167083|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROBERT K MADDEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0225"
+   ],
+   "people": [
+    {
+     "contact_id": "C0225",
+     "crm_quote": "Street Line 1: 149 E 86TH ST APT 22C",
+     "first_as_printed": "ROBERT",
+     "last_as_printed": "MADDEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41167266|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO ROBERT K MADDEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0225"
+   ],
+   "people": [
+    {
+     "contact_id": "C0225",
+     "crm_quote": "Street Line 1: 149 E 86TH ST APT 22C",
+     "first_as_printed": "ROBERT",
+     "last_as_printed": "MADDEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "sep_ira"
+  },
+  "41167811|LUCAS B JACOBS &\nALICE A REILLY JT TEN|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0226",
+    "C0227"
+   ],
+   "people": [
+    {
+     "contact_id": "C0226",
+     "crm_quote": "First Name: Lucas | Middle Name: B | Last Name: Jacobs",
+     "first_as_printed": "LUCAS",
+     "last_as_printed": "JACOBS",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0227",
+     "crm_quote": "Street Line 1: 436 PARK AVE APT 25D",
+     "first_as_printed": "ALICE",
+     "last_as_printed": "REILLY",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41169379|DIANE S ELLISON &\nNEIL P ELLISON JT TEN WROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0230"
+   ],
+   "people": [
+    {
+     "contact_id": "C0230",
+     "crm_quote": "Street Line 1: 331 PARK AVE APT 6G",
+     "first_as_printed": "DIANE",
+     "last_as_printed": "ELLISON",
+     "role": "owner"
+    },
+    {
+     "contact_id": null,
+     "crm_quote": "",
+     "first_as_printed": "NEIL",
+     "last_as_printed": "ELLISON",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41169428|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ELLISON DIANE S|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0230"
+   ],
+   "people": [
+    {
+     "contact_id": "C0230",
+     "crm_quote": "Street Line 1: 331 PARK AVE APT 6G",
+     "first_as_printed": "DIANE",
+     "last_as_printed": "ELLISON",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41169768|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO NANCY F FUJITA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0232"
+   ],
+   "people": [
+    {
+     "contact_id": "C0232",
+     "crm_quote": "Street Line 1: 59 WASHINGTON ST APT 29G",
+     "first_as_printed": "NANCY",
+     "last_as_printed": "FUJITA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41170346|NANCY F NADLER &\nGERALD B NADLER JT TEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0233",
+    "C0234"
+   ],
+   "people": [
+    {
+     "contact_id": "C0233",
+     "crm_quote": "Street Line 1: 444 AUSTIN ST",
+     "first_as_printed": "NANCY",
+     "last_as_printed": "NADLER",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0234",
+     "crm_quote": "Last Name: Nadler | Household: Nadler Household | Household Title: Spouse",
+     "first_as_printed": "GERALD",
+     "last_as_printed": "NADLER",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41170455|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NANCY F NADLER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0233"
+   ],
+   "people": [
+    {
+     "contact_id": "C0233",
+     "crm_quote": "Household: Nadler Household | Household Title: Head",
+     "first_as_printed": "NANCY",
+     "last_as_printed": "NADLER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41171976|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO FISCHER GERALD B|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0236"
+   ],
+   "people": [
+    {
+     "contact_id": "C0236",
+     "crm_quote": "Street Line 1: 173 ROUND HILL RD",
+     "first_as_printed": "GERALD",
+     "last_as_printed": "FISCHER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41172442|STRAND WEI A & STRAND ELLEN K\nJT TEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0237",
+    "C0238"
+   ],
+   "people": [
+    {
+     "contact_id": "C0237",
+     "crm_quote": "Street Line 1: 439 MAMARONECK AVE",
+     "first_as_printed": "WEI",
+     "last_as_printed": "STRAND",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0238",
+     "crm_quote": "IRA Beneficiaries: Wei Strand (spouse) 100%",
+     "first_as_printed": "ELLEN",
+     "last_as_printed": "STRAND",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41174693|SARAH K VOLKOV & THEODORE S VOLKOV\nJTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0240",
+    "C0241"
+   ],
+   "people": [
+    {
+     "contact_id": "C0240",
+     "crm_quote": "Street Line 1: 185 PROSPECT PARK W APT 15G",
+     "first_as_printed": "SARAH",
+     "last_as_printed": "VOLKOV",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0241",
+     "crm_quote": "First Name: Theodore | Middle Name: S | Last Name: Volkov",
+     "first_as_printed": "THEODORE",
+     "last_as_printed": "VOLKOV",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41175056|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO SARAH K VOLKOV|7:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0240"
+   ],
+   "people": [
+    {
+     "contact_id": "C0240",
+     "crm_quote": "Middle Name: K | Last Name: Volokv | Household: Volkov Household",
+     "first_as_printed": "SARAH",
+     "last_as_printed": "VOLKOV",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "The client is an affiliate of NVIDIA, so this is control stock. Confirm affiliate status with the issuer and the receiving custodian, and handle it outside the standard transfer. File Form 144 before any sale.",
+     "blocker": "restricted_or_control",
+     "line": 7,
+     "quote": "CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE"
+    }
+   ],
+   "registration": "roth_ira"
+  },
+  "41176960|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHRISTOPHER G SILVA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0244"
+   ],
+   "people": [
+    {
+     "contact_id": "C0244",
+     "crm_quote": "Street Line 1: 365 WASHINGTON ST APT 22G",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "SILVA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41177924|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO CHRISTOPHER G SILVA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0244"
+   ],
+   "people": [
+    {
+     "contact_id": "C0244",
+     "crm_quote": "Street Line 1: 365 WASHINGTON ST APT 22G",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "SILVA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41182274|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO INGRID E MENDEL|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0254"
+   ],
+   "people": [
+    {
+     "contact_id": "C0254",
+     "crm_quote": "Street Line 1: 392 OCEAN BLVD",
+     "first_as_printed": "INGRID",
+     "last_as_printed": "MENDEL",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41182525|INGRID E MENDEL|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0254"
+   ],
+   "people": [
+    {
+     "contact_id": "C0254",
+     "crm_quote": "Street Line 1: 392 OCEAN BLVD",
+     "first_as_printed": "INGRID",
+     "last_as_printed": "MENDEL",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41183075|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LUND ROBERT J|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0255"
+   ],
+   "people": [
+    {
+     "contact_id": "C0255",
+     "crm_quote": "Street Line 1: 281 PALISADE AVE",
+     "first_as_printed": "ROBERT",
+     "last_as_printed": "LUND",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41183397|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ROBERT J LUND|5:LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0255"
+   ],
+   "people": [
+    {
+     "contact_id": "C0255",
+     "crm_quote": "Street Line 1: 281 PALISADE AVE",
+     "first_as_printed": "ROBERT",
+     "last_as_printed": "LUND",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No action needed; the legend was removed and the shares are freely tradable, so they can move on a standard transfer.",
+     "blocker": "none",
+     "line": 5,
+     "quote": "LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE"
+    }
+   ],
+   "registration": "rollover_ira"
+  },
+  "41185045|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOSEPH J OLSEN|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 5415 was inherited from Sylvia Olsen (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0259"
+   ],
+   "people": [
+    {
+     "contact_id": "C0259",
+     "crm_quote": "First Name: Joseph | Middle Name: J | Last Name: Olsen",
+     "first_as_printed": "JOSEPH",
+     "last_as_printed": "OLSEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41185415|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOSEPH J OLSEN|": {
+   "confidence": "medium",
+   "flags": [
+    {
+     "quote": "IRA ending 5415 was inherited from Sylvia Olsen (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0259"
+   ],
+   "people": [
+    {
+     "contact_id": "C0259",
+     "crm_quote": "IRA ending 5415 was inherited from Sylvia Olsen (died 2023).",
+     "first_as_printed": "JOSEPH",
+     "last_as_printed": "OLSEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41188964|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DAVID N FALKNER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0268"
+   ],
+   "people": [
+    {
+     "contact_id": "C0268",
+     "crm_quote": "Street Line 1: 292 PROSPECT PARK W APT 6G",
+     "first_as_printed": "DAVID",
+     "last_as_printed": "FALKNER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41189029|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO DAVID N FALKNER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0268"
+   ],
+   "people": [
+    {
+     "contact_id": "C0268",
+     "crm_quote": "Street Line 1: 292 PROSPECT PARK W APT 6G",
+     "first_as_printed": "DAVID",
+     "last_as_printed": "FALKNER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41194793|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO GERALD D KUMAR|5:GIFTED SHARES; DONOR BASIS ON FILE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0273"
+   ],
+   "people": [
+    {
+     "contact_id": "C0273",
+     "crm_quote": "First Name: Gerald | Middle Name: D | Last Name: Kumar",
+     "first_as_printed": "GERALD",
+     "last_as_printed": "KUMAR",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally and carry over the donor cost basis.",
+     "blocker": "none",
+     "line": 5,
+     "quote": "GIFTED SHARES; DONOR BASIS ON FILE"
+    }
+   ],
+   "registration": "roth_ira"
+  },
+  "41194951|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DIANE D FLEMING|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0275"
+   ],
+   "people": [
+    {
+     "contact_id": "C0275",
+     "crm_quote": "First Name: Diane | Middle Name: D | Last Name: Fleming",
+     "first_as_printed": "DIANE",
+     "last_as_printed": "FLEMING",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41196991|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LINDA G MEDINA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0280"
+   ],
+   "people": [
+    {
+     "contact_id": "C0280",
+     "crm_quote": "Street Line 1: 207 E 86TH ST APT 11B",
+     "first_as_printed": "LINDA",
+     "last_as_printed": "MEDINA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41199117|INGRID R SACHS &\nOMAR E SACHS JT TEN WROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0284",
+    "C0285"
+   ],
+   "people": [
+    {
+     "contact_id": "C0284",
+     "crm_quote": "Street Line 1: 125 MAMARONECK AVE",
+     "first_as_printed": "INGRID",
+     "last_as_printed": "SACHS",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0285",
+     "crm_quote": "IRA Beneficiaries: Ingrid Scahs (spouse) 100%",
+     "first_as_printed": "OMAR",
+     "last_as_printed": "SACHS",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41199493|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO INGRID R SACHS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0284"
+   ],
+   "people": [
+    {
+     "contact_id": "C0284",
+     "crm_quote": "Street Line 1: 125 MAMARONECK AVE",
+     "first_as_printed": "INGRID",
+     "last_as_printed": "SACHS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41199873|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF THEODORE SACHS DECD\nFBO INGRID R SACHS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0284"
+   ],
+   "people": [
+    {
+     "contact_id": "C0284",
+     "crm_quote": "Street Line 1: 125 MAMARONECK AVE",
+     "first_as_printed": "INGRID",
+     "last_as_printed": "SACHS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "inherited_ira"
+  },
+  "41200276|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO OMAR E SACHS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0285"
+   ],
+   "people": [
+    {
+     "contact_id": "C0285",
+     "crm_quote": "First Name: Omar | Middle Name: E | Last Name: Sachs",
+     "first_as_printed": "OMAR",
+     "last_as_printed": "SACHS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41200583|INGRID R SACHS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0284"
+   ],
+   "people": [
+    {
+     "contact_id": "C0284",
+     "crm_quote": "Street Line 1: 125 MAMARONECK AVE",
+     "first_as_printed": "INGRID",
+     "last_as_printed": "SACHS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41201056|INGRID R SACHS CUST\nLINDA R SACHS\nUTMA NY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0286"
+   ],
+   "people": [
+    {
+     "contact_id": "C0284",
+     "crm_quote": "Last Name: Scahs | Household: Sachs Household",
+     "first_as_printed": "INGRID",
+     "last_as_printed": "SACHS",
+     "role": "utma_custodian"
+    },
+    {
+     "contact_id": "C0286",
+     "crm_quote": "First Name: Linda | Middle Name: R | Last Name: Sachs | Household: Sachs Household | Household Title: Child",
+     "first_as_printed": "LINDA",
+     "last_as_printed": "SACHS",
+     "role": "minor"
+    }
+   ],
+   "position_notes": [],
+   "registration": "utma"
+  },
+  "41202593|PAUL M AMSEL CUST\nHELEN C AMSEL\nUTMA NY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0290"
+   ],
+   "people": [
+    {
+     "contact_id": "C0288",
+     "crm_quote": "Street Line 1: 413 HUDSON ST APT 13C",
+     "first_as_printed": "PAUL",
+     "last_as_printed": "AMSEL",
+     "role": "utma_custodian"
+    },
+    {
+     "contact_id": "C0290",
+     "crm_quote": "First Name: Helen | Middle Name: C | Last Name: Amsel",
+     "first_as_printed": "HELEN",
+     "last_as_printed": "AMSEL",
+     "role": "minor"
+    }
+   ],
+   "position_notes": [],
+   "registration": "utma"
+  },
+  "41205961|RACHEL W ODUYA & LUIS G ODUYA\nJTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0296",
+    "C0297"
+   ],
+   "people": [
+    {
+     "contact_id": "C0296",
+     "crm_quote": "Street Line 1: 274 ROUND HILL RD",
+     "first_as_printed": "RACHEL",
+     "last_as_printed": "ODUYA",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0297",
+     "crm_quote": "First Name: Luis | Middle Name: G | Last Name: Oduya",
+     "first_as_printed": "LUIS",
+     "last_as_printed": "ODUYA",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41206038|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ODUYA RACHEL W|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0296"
+   ],
+   "people": [
+    {
+     "contact_id": "C0296",
+     "crm_quote": "First Name: Rachel | Middle Name: W | Last Name: Oduya",
+     "first_as_printed": "RACHEL",
+     "last_as_printed": "ODUYA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41206157|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LUIS G ODUYA|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0297"
+   ],
+   "people": [
+    {
+     "contact_id": "C0297",
+     "crm_quote": "First Name: Luis | Middle Name: G | Last Name: Oduya",
+     "first_as_printed": "LUIS",
+     "last_as_printed": "ODUYA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41206396|LUIS G ODUYA CUST\nHOWARD L ODUYA\nUTMA CT|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0298"
+   ],
+   "people": [
+    {
+     "contact_id": "C0297",
+     "crm_quote": "First Name: Luis | Middle Name: G | Last Name: Oduya",
+     "first_as_printed": "LUIS",
+     "last_as_printed": "ODUYA",
+     "role": "utma_custodian"
+    },
+    {
+     "contact_id": "C0298",
+     "crm_quote": "First Name: Howard | Middle Name: L | Last Name: Oduya | Household: Oduya Household | Household Title: Child",
+     "first_as_printed": "HOWARD",
+     "last_as_printed": "ODUYA",
+     "role": "minor"
+    }
+   ],
+   "position_notes": [],
+   "registration": "utma"
+  },
+  "41210831|STEVEN M CRANE & INGRID N STEIN\nJTWROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0305",
+    "C0306"
+   ],
+   "people": [
+    {
+     "contact_id": "C0305",
+     "crm_quote": "Street Line 1: 344 WASHINGTON ST APT 4D",
+     "first_as_printed": "STEVEN",
+     "last_as_printed": "CRANE",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0306",
+     "crm_quote": "Maiden Name: Stein",
+     "first_as_printed": "INGRID",
+     "last_as_printed": "STEIN",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41211385|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO STEVEN M CRANE|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 2264 was inherited from Diane Crane (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0305"
+   ],
+   "people": [
+    {
+     "contact_id": "C0305",
+     "crm_quote": "Street Line 1: 344 WASHINGTON ST APT 4D",
+     "first_as_printed": "STEVEN",
+     "last_as_printed": "CRANE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41211972|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO STEVEN M CRANE|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0305"
+   ],
+   "people": [
+    {
+     "contact_id": "C0305",
+     "crm_quote": "Street Line 1: 344 WASHINGTON ST APT 4D",
+     "first_as_printed": "STEVEN",
+     "last_as_printed": "CRANE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41212264|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO STEVEN M CRANE|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 2264 was inherited from Diane Crane (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0305"
+   ],
+   "people": [
+    {
+     "contact_id": "C0305",
+     "crm_quote": "Street Line 1: 344 WASHINGTON ST APT 4D",
+     "first_as_printed": "STEVEN",
+     "last_as_printed": "CRANE",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41212973|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SOFIA S SCHULTZ|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0308"
+   ],
+   "people": [
+    {
+     "contact_id": "C0308",
+     "crm_quote": "Street Line 1: 456 MAMARONECK AVE",
+     "first_as_printed": "SOFIA",
+     "last_as_printed": "SCHULTZ",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41213689|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO FRANK H KALRA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0311"
+   ],
+   "people": [
+    {
+     "contact_id": "C0311",
+     "crm_quote": "Street Line 1: 77 W 72ND ST APT 14E",
+     "first_as_printed": "FRANK",
+     "last_as_printed": "KALRA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41216587|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO RACHEL P YEUNG|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0317"
+   ],
+   "people": [
+    {
+     "contact_id": "C0317",
+     "crm_quote": "First Name: Rachel | Middle Name: P | Last Name: Yeung",
+     "first_as_printed": "RACHEL",
+     "last_as_printed": "YEUNG",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41217110|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO RACHEL P YEUNG|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0317"
+   ],
+   "people": [
+    {
+     "contact_id": "C0317",
+     "crm_quote": "Street Line 1: 389 MAIN ST",
+     "first_as_printed": "RACHEL",
+     "last_as_printed": "YEUNG",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "sep_ira"
+  },
+  "41221277|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO KERRIGAN JOAN G|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0324"
+   ],
+   "people": [
+    {
+     "contact_id": "C0324",
+     "crm_quote": "First Name: Joan | Middle Name: G | Last Name: Kerrigan",
+     "first_as_printed": "JOAN",
+     "last_as_printed": "KERRIGAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41221336|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHARLES B WOODWARD|4:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0325"
+   ],
+   "people": [
+    {
+     "contact_id": "C0325",
+     "crm_quote": "Street Line 1: 470 E 86TH ST APT 3D",
+     "first_as_printed": "CHARLES",
+     "last_as_printed": "WOODWARD",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Have the Rule 144 legend removed (issuer/transfer agent legend removal with legal opinion) or arrange a restricted-stock transfer before moving; cannot go on a standard transfer.",
+     "blocker": "restricted_or_control",
+     "line": 4,
+     "quote": "RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41221982|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NEIL S HAMMOND|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0326"
+   ],
+   "people": [
+    {
+     "contact_id": "C0326",
+     "crm_quote": "First Name: Neil | Middle Name: S | Last Name: Hammond",
+     "first_as_printed": "NEIL",
+     "last_as_printed": "HAMMOND",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41222423|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO RICHARD M BHATT|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0328"
+   ],
+   "people": [
+    {
+     "contact_id": "C0328",
+     "crm_quote": "Street Line 1: 68 AUSTIN ST",
+     "first_as_printed": "RICHARD",
+     "last_as_printed": "BHATT",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41226624|ANJALI D PRESCOTT & KENJI P PRESCOTT\nJT TEN WROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0334",
+    "C0335"
+   ],
+   "people": [
+    {
+     "contact_id": "C0334",
+     "crm_quote": "Street Line 1: 165 W 72ND ST APT 11A",
+     "first_as_printed": "ANJALI",
+     "last_as_printed": "PRESCOTT",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0335",
+     "crm_quote": "First Name: Kenji | Middle Name: P | Last Name: Prescott",
+     "first_as_printed": "KENJI",
+     "last_as_printed": "PRESCOTT",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41227175|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ANJALI D PRESCOTT|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0334"
+   ],
+   "people": [
+    {
+     "contact_id": "C0334",
+     "crm_quote": "Street Line 1: 165 W 72ND ST APT 11A",
+     "first_as_printed": "ANJALI",
+     "last_as_printed": "PRESCOTT",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41227780|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ANJALI D PRESCOTT|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0334"
+   ],
+   "people": [
+    {
+     "contact_id": "C0334",
+     "crm_quote": "Street Line 1: 165 W 72ND ST APT 11A",
+     "first_as_printed": "ANJALI",
+     "last_as_printed": "PRESCOTT",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41228098|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF LUIS PRESCOTT DECD\nFBO ANJALI D PRESCOTT|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0334"
+   ],
+   "people": [
+    {
+     "contact_id": "C0334",
+     "crm_quote": "Street Line 1: 165 W 72ND ST APT 11A",
+     "first_as_printed": "ANJALI",
+     "last_as_printed": "PRESCOTT",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "inherited_ira"
+  },
+  "41229670|ANJALI D PRESCOTT|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0334"
+   ],
+   "people": [
+    {
+     "contact_id": "C0334",
+     "crm_quote": "Street Line 1: 165 W 72ND ST APT 11A",
+     "first_as_printed": "ANJALI",
+     "last_as_printed": "PRESCOTT",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41233191|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LARSEN DAVID S|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0339"
+   ],
+   "people": [
+    {
+     "contact_id": "C0339",
+     "crm_quote": "Street Line 1: 425 MAMARONECK AVE",
+     "first_as_printed": "DAVID",
+     "last_as_printed": "LARSEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41234864|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO WALTER E BALAKRISHNAN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0341"
+   ],
+   "people": [
+    {
+     "contact_id": "C0341",
+     "crm_quote": "Street Line 1: 140 PARK AVE APT 26D",
+     "first_as_printed": "WALTER",
+     "last_as_printed": "BALAKRISHNAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41235323|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JARVIS HANNAH G|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0342"
+   ],
+   "people": [
+    {
+     "contact_id": "C0342",
+     "crm_quote": "Street Line 1: 143 E 86TH ST APT 9B",
+     "first_as_printed": "HANNAH",
+     "last_as_printed": "JARVIS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41235717|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO JARVIS HANNAH G|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0342"
+   ],
+   "people": [
+    {
+     "contact_id": "C0342",
+     "crm_quote": "Street Line 1: 143 E 86TH ST APT 9B",
+     "first_as_printed": "HANNAH",
+     "last_as_printed": "JARVIS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41236325|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROBERT C JARVIS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0343"
+   ],
+   "people": [
+    {
+     "contact_id": "C0343",
+     "crm_quote": "Street Line 1: 143 E 86TH ST APT 9B",
+     "first_as_printed": "ROBERT",
+     "last_as_printed": "JARVIS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41237214|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ROBERT C JARVIS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0343"
+   ],
+   "people": [
+    {
+     "contact_id": "C0343",
+     "crm_quote": "Street Line 1: 143 E 86TH ST APT 9B",
+     "first_as_printed": "ROBERT",
+     "last_as_printed": "JARVIS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41239336|SARAH G RAMIREZ & CARLOS G RAMIREZ\nJT TEN|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0346",
+    "C0347"
+   ],
+   "people": [
+    {
+     "contact_id": "C0346",
+     "crm_quote": "First Name: Sarah | Middle Name: G | Last Name: Rmairez | Household: Ramirez Household",
+     "first_as_printed": "SARAH",
+     "last_as_printed": "RAMIREZ",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0347",
+     "crm_quote": "IRA Beneficiaries: Sarah Rmairez (spouse) 100%",
+     "first_as_printed": "CARLOS",
+     "last_as_printed": "RAMIREZ",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41239460|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SARAH G RAMIREZ|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0346"
+   ],
+   "people": [
+    {
+     "contact_id": "C0346",
+     "crm_quote": "Street Line 1: 67 OCEAN BLVD",
+     "first_as_printed": "SARAH",
+     "last_as_printed": "RAMIREZ",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41240012|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO RAMIREZ SARAH G|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0346"
+   ],
+   "people": [
+    {
+     "contact_id": "C0346",
+     "crm_quote": "Street Line 1: 67 OCEAN BLVD",
+     "first_as_printed": "SARAH",
+     "last_as_printed": "RAMIREZ",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41240363|SARAH G RAMIREZ CUST\nPAUL F RAMIREZ\nUTMA FL|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0348"
+   ],
+   "people": [
+    {
+     "contact_id": "C0346",
+     "crm_quote": "Street Line 1: 67 OCEAN BLVD",
+     "first_as_printed": "SARAH",
+     "last_as_printed": "RAMIREZ",
+     "role": "utma_custodian"
+    },
+    {
+     "contact_id": "C0348",
+     "crm_quote": "Household: Ramirez Household | Household Title: Child | Birth Date: 2018-10-22",
+     "first_as_printed": "PAUL",
+     "last_as_printed": "RAMIREZ",
+     "role": "minor"
+    }
+   ],
+   "position_notes": [],
+   "registration": "utma"
+  },
+  "41246671|JONATHAN W JAFFE &\nEMILY F JAFFE JT TEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0356",
+    "C0357"
+   ],
+   "people": [
+    {
+     "contact_id": "C0356",
+     "crm_quote": "Household: Jaffe Household",
+     "first_as_printed": "JONATHAN",
+     "last_as_printed": "JAFFE",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0357",
+     "crm_quote": "IRA Beneficiaries: Jonathan Jfafe (spouse) 100%",
+     "first_as_printed": "EMILY",
+     "last_as_printed": "JAFFE",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41247787|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROSA M STAVROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0358"
+   ],
+   "people": [
+    {
+     "contact_id": "C0358",
+     "crm_quote": "Street Line 1: 444 WASHINGTON ST APT 13E",
+     "first_as_printed": "ROSA",
+     "last_as_printed": "STAVROS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41248407|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ROSA M STAVROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0358"
+   ],
+   "people": [
+    {
+     "contact_id": "C0358",
+     "crm_quote": "Last Name: Starvos | Household: Stavros Household",
+     "first_as_printed": "ROSA",
+     "last_as_printed": "STAVROS",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41249241|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROSA T ABERNATHY|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0365"
+   ],
+   "people": [
+    {
+     "contact_id": "C0365",
+     "crm_quote": "Street Line 1: 473 E 86TH ST APT 5B",
+     "first_as_printed": "ROSA",
+     "last_as_printed": "ABERNATHY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41250951|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO TARIQ K KLOPP|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0367"
+   ],
+   "people": [
+    {
+     "contact_id": "C0367",
+     "crm_quote": "Street Line 1: 354 HUDSON ST APT 30G",
+     "first_as_printed": "TARIQ",
+     "last_as_printed": "KLOPP",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41251727|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ELIZABETH C KLOPP|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0368"
+   ],
+   "people": [
+    {
+     "contact_id": "C0368",
+     "crm_quote": "Street Line 1: 354 HUDSON ST APT 30G",
+     "first_as_printed": "ELIZABETH",
+     "last_as_printed": "KLOPP",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41252188|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ELIZABETH C KLOPP|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0368"
+   ],
+   "people": [
+    {
+     "contact_id": "C0368",
+     "crm_quote": "Street Line 1: 354 HUDSON ST APT 30G",
+     "first_as_printed": "ELIZABETH",
+     "last_as_printed": "KLOPP",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41254075|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JUN J ERIKSEN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0374"
+   ],
+   "people": [
+    {
+     "contact_id": "C0374",
+     "crm_quote": "Street Line 1: 475 PALISADE AVE",
+     "first_as_printed": "JUN",
+     "last_as_printed": "ERIKSEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41256113|MARTIN K DESAI|7:CLIENT ASKED TO HOLD UNTIL JANUARY FOR TAX REASONS": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0376"
+   ],
+   "people": [
+    {
+     "contact_id": "C0376",
+     "crm_quote": "Street Line 1: 464 WASHINGTON ST APT 28E",
+     "first_as_printed": "MARTIN",
+     "last_as_printed": "DESAI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No transfer restriction; carry over client's request to hold until January for tax reasons.",
+     "blocker": "none",
+     "line": 7,
+     "quote": "CLIENT ASKED TO HOLD UNTIL JANUARY FOR TAX REASONS"
+    }
+   ],
+   "registration": "individual"
+  },
+  "41258593|EDWARD M SCHNEIDER & LEILA F SCHNEIDER\nJT TEN|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0379"
+   ],
+   "people": [
+    {
+     "contact_id": "C0379",
+     "crm_quote": "Street Line 1: 353 MAMARONECK AVE",
+     "first_as_printed": "EDWARD",
+     "last_as_printed": "SCHNEIDER",
+     "role": "owner"
+    },
+    {
+     "contact_id": null,
+     "crm_quote": "IRA Beneficiaries: Leila Schneider (spouse) 100%",
+     "first_as_printed": "LEILA",
+     "last_as_printed": "SCHNEIDER",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41263307|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO OKAFOR DOROTHY R|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0386"
+   ],
+   "people": [
+    {
+     "contact_id": "C0386",
+     "crm_quote": "Street Line 1: 61 PROSPECT PARK W APT 18G",
+     "first_as_printed": "DOROTHY",
+     "last_as_printed": "OKAFOR",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41265031|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO AMY D MCALLISTER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0390"
+   ],
+   "people": [
+    {
+     "contact_id": "C0390",
+     "crm_quote": "Street Line 1: 139 ROUND HILL RD",
+     "first_as_printed": "AMY",
+     "last_as_printed": "MCALLISTER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41266930|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LILLIAN D KOENIG|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0393"
+   ],
+   "people": [
+    {
+     "contact_id": "C0393",
+     "crm_quote": "Street Line 1: 293 WASHINGTON ST APT 12B",
+     "first_as_printed": "LILLIAN",
+     "last_as_printed": "KOENIG",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41267083|HELEN C CONTI &\nWM A CONTI JTWROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0394",
+    "C0395"
+   ],
+   "people": [
+    {
+     "contact_id": "C0394",
+     "crm_quote": "Street Line 1: 100 ROUND HILL RD",
+     "first_as_printed": "HELEN",
+     "last_as_printed": "CONTI",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0395",
+     "crm_quote": "First Name: William | Middle Name: A | Last Name: Conti",
+     "first_as_printed": "WM",
+     "last_as_printed": "CONTI",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41267311|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO HELEN C CONTI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0394"
+   ],
+   "people": [
+    {
+     "contact_id": "C0394",
+     "crm_quote": "Street Line 1: 100 ROUND HILL RD",
+     "first_as_printed": "HELEN",
+     "last_as_printed": "CONTI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41267342|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO HELEN C CONTI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0394"
+   ],
+   "people": [
+    {
+     "contact_id": "C0394",
+     "crm_quote": "Street Line 1: 100 ROUND HILL RD",
+     "first_as_printed": "HELEN",
+     "last_as_printed": "CONTI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41268153|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO HELEN C CONTI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0394"
+   ],
+   "people": [
+    {
+     "contact_id": "C0394",
+     "crm_quote": "Street Line 1: 100 ROUND HILL RD",
+     "first_as_printed": "HELEN",
+     "last_as_printed": "CONTI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41269461|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PATRICIA T MITRA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0397"
+   ],
+   "people": [
+    {
+     "contact_id": "C0397",
+     "crm_quote": "Street Line 1: 390 OCEAN BLVD",
+     "first_as_printed": "PATRICIA",
+     "last_as_printed": "MITRA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41272996|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO LUCAS H BLACKWELL|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0401"
+   ],
+   "people": [
+    {
+     "contact_id": "C0401",
+     "crm_quote": "Street Line 1: 39 W 72ND ST APT 25F",
+     "first_as_printed": "LUCAS",
+     "last_as_printed": "BLACKWELL",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41273923|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SEN JOSEPH N|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0402"
+   ],
+   "people": [
+    {
+     "contact_id": "C0402",
+     "crm_quote": "Street Line 1: 303 E 86TH ST APT 24D",
+     "first_as_printed": "JOSEPH",
+     "last_as_printed": "SEN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41274996|FELIX T ALVAREZ & ISABEL E ALVAREZ\nJTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0405",
+    "C0406"
+   ],
+   "people": [
+    {
+     "contact_id": "C0405",
+     "crm_quote": "Middle Name: T | Last Name: Alvarez",
+     "first_as_printed": "FELIX",
+     "last_as_printed": "ALVAREZ",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0406",
+     "crm_quote": "Middle Name: E | Last Name: Alvarez",
+     "first_as_printed": "ISABEL",
+     "last_as_printed": "ALVAREZ",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41275800|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO FELIX T ALVAREZ|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0405"
+   ],
+   "people": [
+    {
+     "contact_id": "C0405",
+     "crm_quote": "First Name: Felix | Middle Name: T | Last Name: Alvarez",
+     "first_as_printed": "FELIX",
+     "last_as_printed": "ALVAREZ",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41276209|FELIX T ALVAREZ|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0405"
+   ],
+   "people": [
+    {
+     "contact_id": "C0405",
+     "crm_quote": "First Name: Felix | Middle Name: T | Last Name: Alvarez",
+     "first_as_printed": "FELIX",
+     "last_as_printed": "ALVAREZ",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41277607|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ISABEL E OBI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0407"
+   ],
+   "people": [
+    {
+     "contact_id": "C0407",
+     "crm_quote": "Street Line 1: 148 E 86TH ST APT 3D",
+     "first_as_printed": "ISABEL",
+     "last_as_printed": "OBI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41278098|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ISABEL E OBI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0407"
+   ],
+   "people": [
+    {
+     "contact_id": "C0407",
+     "crm_quote": "Street Line 1: 148 E 86TH ST APT 3D",
+     "first_as_printed": "ISABEL",
+     "last_as_printed": "OBI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41278149|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ISABEL E OBI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0407"
+   ],
+   "people": [
+    {
+     "contact_id": "C0407",
+     "crm_quote": "Street Line 1: 148 E 86TH ST APT 3D",
+     "first_as_printed": "ISABEL",
+     "last_as_printed": "OBI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41280753|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NEIL J HELLER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0411"
+   ],
+   "people": [
+    {
+     "contact_id": "C0411",
+     "crm_quote": "Street Line 1: 83 OCEAN BLVD",
+     "first_as_printed": "NEIL",
+     "last_as_printed": "HELLER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41283400|OCHOA DOROTHY S &\nOCHOA DANIEL C JTWROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0414",
+    "C0415"
+   ],
+   "people": [
+    {
+     "contact_id": "C0414",
+     "crm_quote": "First Name: Dorothy | Middle Name: S | Last Name: Ochoa",
+     "first_as_printed": "DOROTHY",
+     "last_as_printed": "OCHOA",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0415",
+     "crm_quote": "First Name: Daniel | Middle Name: C | Last Name: Ochoa",
+     "first_as_printed": "DANIEL",
+     "last_as_printed": "OCHOA",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41284209|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DANIEL C OCHOA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0415"
+   ],
+   "people": [
+    {
+     "contact_id": "C0415",
+     "crm_quote": "First Name: Daniel | Middle Name: C | Last Name: Ochoa",
+     "first_as_printed": "DANIEL",
+     "last_as_printed": "OCHOA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41284469|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO DANIEL C OCHOA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0415"
+   ],
+   "people": [
+    {
+     "contact_id": "C0415",
+     "crm_quote": "Street Line 1: 98 HUDSON ST APT 25G",
+     "first_as_printed": "DANIEL",
+     "last_as_printed": "OCHOA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41287682|ERIC T DUARTE &\nLINDA P SHAPIRO JTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0419",
+    "C0420"
+   ],
+   "people": [
+    {
+     "contact_id": "C0419",
+     "crm_quote": "Street Line 1: 480 E 86TH ST APT 8C",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "DUARTE",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0420",
+     "crm_quote": "First Name: Linda | Middle Name: P | Last Name: Duarte | Household: Duarte Household | Household Title: Spouse",
+     "first_as_printed": "LINDA",
+     "last_as_printed": "SHAPIRO",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41288672|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LINDA P SHAPIRO|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0420"
+   ],
+   "people": [
+    {
+     "contact_id": "C0420",
+     "crm_quote": "Street Line 1: 480 E 86TH ST APT 8C",
+     "first_as_printed": "LINDA",
+     "last_as_printed": "SHAPIRO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41289249|DENNIS H GALLAGHER &\nMIRIAM M STEIN TEN IN COM|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0422",
+    "C0423"
+   ],
+   "people": [
+    {
+     "contact_id": "C0422",
+     "crm_quote": "Street Line 1: 162 PALISADE AVE",
+     "first_as_printed": "DENNIS",
+     "last_as_printed": "GALLAGHER",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0423",
+     "crm_quote": "First Name: Miriam | Middle Name: M | Last Name: Gallagher | Household: Gallagher Household | Household Title: Spouse",
+     "first_as_printed": "MIRIAM",
+     "last_as_printed": "STEIN",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_tic"
+  },
+  "41291157|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MIRIAM M STEIN|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0423"
+   ],
+   "people": [
+    {
+     "contact_id": "C0423",
+     "crm_quote": "Street Line 1: 162 PALISADE AVE | City: ENGLEWOOD CLIFFS",
+     "first_as_printed": "MIRIAM",
+     "last_as_printed": "STEIN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41291865|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO MIRIAM M STEIN|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0423"
+   ],
+   "people": [
+    {
+     "contact_id": "C0423",
+     "crm_quote": "Street Line 1: 162 PALISADE AVE",
+     "first_as_printed": "MIRIAM",
+     "last_as_printed": "STEIN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41293909|TALBOT ARJUN E &\nTALBOT SUSAN G TEN IN COM|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0425",
+    "C0426"
+   ],
+   "people": [
+    {
+     "contact_id": "C0425",
+     "crm_quote": "Street Line 1: 111 CLINTON ST APT 28F",
+     "first_as_printed": "ARJUN",
+     "last_as_printed": "TALBOT",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0426",
+     "crm_quote": "Street Line 1: 111 CLINTON ST APT 28F",
+     "first_as_printed": "SUSAN",
+     "last_as_printed": "TALBOT",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_tic"
+  },
+  "41296322|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO TALBOT SUSAN G|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0426"
+   ],
+   "people": [
+    {
+     "contact_id": "C0426",
+     "crm_quote": "Street Line 1: 111 CLINTON ST APT 28F",
+     "first_as_printed": "SUSAN",
+     "last_as_printed": "TALBOT",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41297111|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LANGLEY EMILY N|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0428"
+   ],
+   "people": [
+    {
+     "contact_id": "C0428",
+     "crm_quote": "Street Line 1: 435 W 72ND ST APT 3A",
+     "first_as_printed": "EMILY",
+     "last_as_printed": "LANGLEY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41299486|ERIC K SANTORO &\nSARAH P SANTORO JT TEN|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0431",
+    "C0432"
+   ],
+   "people": [
+    {
+     "contact_id": "C0431",
+     "crm_quote": "Street Line 1: 284 PALISADE AVE",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "SANTORO",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0432",
+     "crm_quote": "First Name: Sarah | Middle Name: P | Last Name: Santoro",
+     "first_as_printed": "SARAH",
+     "last_as_printed": "SANTORO",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41299551|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ERIC K SANTORO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0431"
+   ],
+   "people": [
+    {
+     "contact_id": "C0431",
+     "crm_quote": "Street Line 1: 284 PALISADE AVE",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "SANTORO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41300332|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ERIC K SANTORO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0431"
+   ],
+   "people": [
+    {
+     "contact_id": "C0431",
+     "crm_quote": "Street Line 1: 284 PALISADE AVE",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "SANTORO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41301107|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO ERIC K SANTORO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0431"
+   ],
+   "people": [
+    {
+     "contact_id": "C0431",
+     "crm_quote": "Street Line 1: 284 PALISADE AVE",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "SANTORO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "sep_ira"
+  },
+  "41302424|MARGARET F BECKER &\nCHARLES K BECKER TEN IN COM|6:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0433",
+    "C0434"
+   ],
+   "people": [
+    {
+     "contact_id": "C0433",
+     "crm_quote": "Street Line 1: 367 CLINTON ST APT 28G",
+     "first_as_printed": "MARGARET",
+     "last_as_printed": "BECKER",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0434",
+     "crm_quote": "Street Line 1: 367 CLINTON ST APT 28G",
+     "first_as_printed": "CHARLES",
+     "last_as_printed": "BECKER",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Have the issuer's transfer agent remove the Rule 144 legend (issuer/counsel opinion letter) or move the certificate through a separate restricted-securities transfer; it cannot go on the standard transfer.",
+     "blocker": "restricted_or_control",
+     "line": 6,
+     "quote": "RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE"
+    }
+   ],
+   "registration": "joint_tic"
+  },
+  "41302938|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SARAH R WHITMAN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0435"
+   ],
+   "people": [
+    {
+     "contact_id": "C0435",
+     "crm_quote": "Street Line 1: 332 PROSPECT PARK W APT 9E",
+     "first_as_printed": "SARAH",
+     "last_as_printed": "WHITMAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41303698|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CLAIRE W MORENO|6:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0436"
+   ],
+   "people": [
+    {
+     "contact_id": "C0436",
+     "crm_quote": "Street Line 1: 19 ROUND HILL RD",
+     "first_as_printed": "CLAIRE",
+     "last_as_printed": "MORENO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally with cost basis.",
+     "blocker": "none",
+     "line": 6,
+     "quote": "COST BASIS ADJUSTED FOR 2024 SPIN-OFF"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41304897|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHRISTOPHER M MORENO|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0437"
+   ],
+   "people": [
+    {
+     "contact_id": "C0437",
+     "crm_quote": "Street Line 1: 19 ROUND HILL RD",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "MORENO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41305243|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MEI A LINDGREN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0438"
+   ],
+   "people": [
+    {
+     "contact_id": "C0438",
+     "crm_quote": "Street Line 1: 158 E 86TH ST APT 5B",
+     "first_as_printed": "MEI",
+     "last_as_printed": "LINDGREN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41305343|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PETER N LINDGREN|4:LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0439"
+   ],
+   "people": [
+    {
+     "contact_id": "C0439",
+     "crm_quote": "Street Line 1: 158 E 86TH ST APT 5B",
+     "first_as_printed": "PETER",
+     "last_as_printed": "LINDGREN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; the position transfers normally.",
+     "blocker": "none",
+     "line": 4,
+     "quote": "LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE"
+    }
+   ],
+   "registration": "traditional_ira"
+  },
+  "41306188|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO KAREN G SINGH|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0440"
+   ],
+   "people": [
+    {
+     "contact_id": "C0440",
+     "crm_quote": "Street Line 1: 198 W 72ND ST APT 19C",
+     "first_as_printed": "KAREN",
+     "last_as_printed": "SINGH",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41306483|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SINGH KAREN G|": {
+   "confidence": "high",
+   "flags": [
+    {
+     "quote": "IRA ending 6483 was inherited from Matthew Singh (died 2023).",
+     "type": "inherited_ira_titled_wrong"
+    }
+   ],
+   "owner_contact_ids": [
+    "C0440"
+   ],
+   "people": [
+    {
+     "contact_id": "C0440",
+     "crm_quote": "Street Line 1: 198 W 72ND ST APT 19C",
+     "first_as_printed": "KAREN",
+     "last_as_printed": "SINGH",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41307905|TARIQ H FERRARO|4:SHARES RECEIVED IN ACQUISITION, LOCKUP ENDS 03/31/2027": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0441"
+   ],
+   "people": [
+    {
+     "contact_id": "C0441",
+     "crm_quote": "Street Line 1: 233 RIVERSIDE DR APT 8D",
+     "first_as_printed": "TARIQ",
+     "last_as_printed": "FERRARO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Shares are under an acquisition lockup that does not end until 03/31/2027; hold this position back from the standard transfer and confirm with the issuer/transfer agent how it can move (or wait until the lockup ends).",
+     "blocker": "restricted_or_control",
+     "line": 4,
+     "quote": "LOCKUP ENDS 03/31/2027"
+    }
+   ],
+   "registration": "individual"
+  },
+  "41308454|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ADRIAN E ANAND|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0442"
+   ],
+   "people": [
+    {
+     "contact_id": "C0442",
+     "crm_quote": "Street Line 1: 27 PARK AVE APT 25D",
+     "first_as_printed": "ADRIAN",
+     "last_as_printed": "ANAND",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41308561|ADRIAN E ANAND|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0442"
+   ],
+   "people": [
+    {
+     "contact_id": "C0442",
+     "crm_quote": "Street Line 1: 27 PARK AVE APT 25D",
+     "first_as_printed": "ADRIAN",
+     "last_as_printed": "ANAND",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41312920|GREENBAUM IRENE W & GREENBAUM ERIC L\nJT TEN WROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0450",
+    "C0451"
+   ],
+   "people": [
+    {
+     "contact_id": "C0450",
+     "crm_quote": "Street Line 1: 101 E 86TH ST APT 11C",
+     "first_as_printed": "IRENE",
+     "last_as_printed": "GREENBAUM",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0451",
+     "crm_quote": "IRA Beneficiaries: Irene Greenbaum (spouse) 100%",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "GREENBAUM",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41316672|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ELLEN W ECKHART|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0454"
+   ],
+   "people": [
+    {
+     "contact_id": "C0454",
+     "crm_quote": "Middle Name: W | Last Name: Eckhart",
+     "first_as_printed": "ELLEN",
+     "last_as_printed": "ECKHART",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41316709|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ELLEN W ECKHART|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0454"
+   ],
+   "people": [
+    {
+     "contact_id": "C0454",
+     "crm_quote": "Street Line 1: 384 RIVERSIDE DR APT 26F",
+     "first_as_printed": "ELLEN",
+     "last_as_printed": "ECKHART",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41317013|ELLEN W ECKHART|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0454"
+   ],
+   "people": [
+    {
+     "contact_id": "C0454",
+     "crm_quote": "Street Line 1: 384 RIVERSIDE DR APT 26F",
+     "first_as_printed": "ELLEN",
+     "last_as_printed": "ECKHART",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41318192|DAVID H KIRBY &\nLINDA B BAKER JTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0458",
+    "C0459"
+   ],
+   "people": [
+    {
+     "contact_id": "C0458",
+     "crm_quote": "First Name: David | Middle Name: H | Last Name: Kirby",
+     "first_as_printed": "DAVID",
+     "last_as_printed": "KIRBY",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0459",
+     "crm_quote": "Maiden Name: Baker",
+     "first_as_printed": "LINDA",
+     "last_as_printed": "BAKER",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41318743|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO BAKER LINDA B|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0459"
+   ],
+   "people": [
+    {
+     "contact_id": "C0459",
+     "crm_quote": "Maiden Name: Baker",
+     "first_as_printed": "LINDA",
+     "last_as_printed": "BAKER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41319165|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LINDA B BAKER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0459"
+   ],
+   "people": [
+    {
+     "contact_id": "C0459",
+     "crm_quote": "Maiden Name: Baker",
+     "first_as_printed": "LINDA",
+     "last_as_printed": "BAKER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41319832|DAVID H KIRBY|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0458"
+   ],
+   "people": [
+    {
+     "contact_id": "C0458",
+     "crm_quote": "Street Line 1: 243 RIVERSIDE DR APT 21C",
+     "first_as_printed": "DAVID",
+     "last_as_printed": "KIRBY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "individual"
+  },
+  "41321504|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SUZUKI STUART L|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0461"
+   ],
+   "people": [
+    {
+     "contact_id": "C0461",
+     "crm_quote": "Street Line 1: 14 WASHINGTON ST APT 3A",
+     "first_as_printed": "STUART",
+     "last_as_printed": "SUZUKI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41327542|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO FELIX S IVANOVA|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0468"
+   ],
+   "people": [
+    {
+     "contact_id": "C0468",
+     "crm_quote": "Street Line 1: 38 ROUND HILL RD",
+     "first_as_printed": "FELIX",
+     "last_as_printed": "IVANOVA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41328240|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO FELIX S IVANOVA|6:GIFTED SHARES; DONOR BASIS ON FILE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0468"
+   ],
+   "people": [
+    {
+     "contact_id": "C0468",
+     "crm_quote": "First Name: Felix | Middle Name: S | Last Name: Ivanova",
+     "first_as_printed": "FELIX",
+     "last_as_printed": "IVANOVA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "No restriction; transfer normally and carry over the donor cost basis.",
+     "blocker": "none",
+     "line": 6,
+     "quote": "GIFTED SHARES; DONOR BASIS ON FILE"
+    }
+   ],
+   "registration": "rollover_ira"
+  },
+  "41330566|SYLVIA S WEINBERG &\nFELIX F WEINBERG TEN IN COM|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0474",
+    "C0475"
+   ],
+   "people": [
+    {
+     "contact_id": "C0474",
+     "crm_quote": "Street Line 1: 245 OCEAN BLVD",
+     "first_as_printed": "SYLVIA",
+     "last_as_printed": "WEINBERG",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0475",
+     "crm_quote": "First Name: Felix | Middle Name: F | Last Name: Weinberg",
+     "first_as_printed": "FELIX",
+     "last_as_printed": "WEINBERG",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_tic"
+  },
+  "41339565|ERIC D MUELLER &\nANNA M MUELLER JT TEN WROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0486",
+    "C0487"
+   ],
+   "people": [
+    {
+     "contact_id": "C0486",
+     "crm_quote": "Street Line 1: 349 CLINTON ST APT 17D",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "MUELLER",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0487",
+     "crm_quote": "First Name: Anna | Middle Name: M | Last Name: Mueller",
+     "first_as_printed": "ANNA",
+     "last_as_printed": "MUELLER",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41340015|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ERIC D MUELLER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0486"
+   ],
+   "people": [
+    {
+     "contact_id": "C0486",
+     "crm_quote": "Street Line 1: 349 CLINTON ST APT 17D",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "MUELLER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41340643|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ERIC D MUELLER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0486"
+   ],
+   "people": [
+    {
+     "contact_id": "C0486",
+     "crm_quote": "Street Line 1: 349 CLINTON ST APT 17D",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "MUELLER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41341359|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ANNA M MUELLER|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0487"
+   ],
+   "people": [
+    {
+     "contact_id": "C0487",
+     "crm_quote": "First Name: Anna | Middle Name: M | Last Name: Mueller",
+     "first_as_printed": "ANNA",
+     "last_as_printed": "MUELLER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41341639|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ANNA M MUELLER|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0487"
+   ],
+   "people": [
+    {
+     "contact_id": "C0487",
+     "crm_quote": "First Name: Anna | Middle Name: M | Last Name: Mueller",
+     "first_as_printed": "ANNA",
+     "last_as_printed": "MUELLER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41342247|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO BRENNAN LISA C|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0490"
+   ],
+   "people": [
+    {
+     "contact_id": "C0490",
+     "crm_quote": "Street Line 1: 361 PROSPECT PARK W APT 19B",
+     "first_as_printed": "LISA",
+     "last_as_printed": "BRENNAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41344785|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHRISTOPHER W LOMBARDI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0493"
+   ],
+   "people": [
+    {
+     "contact_id": "C0493",
+     "crm_quote": "First Name: Christopher | Middle Name: W | Last Name: Lombardi",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "LOMBARDI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41345361|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO CHRISTOPHER W LOMBARDI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0493"
+   ],
+   "people": [
+    {
+     "contact_id": "C0493",
+     "crm_quote": "First Name: Christopher | Middle Name: W | Last Name: Lombardi",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "LOMBARDI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41346043|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO CHRISTOPHER W LOMBARDI|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0493"
+   ],
+   "people": [
+    {
+     "contact_id": "C0493",
+     "crm_quote": "First Name: Christopher | Middle Name: W | Last Name: Lombardi",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "LOMBARDI",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41348251|OLIVER D TAKAHASHI & JOAN M TAKAHASHI\nJTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0496"
+   ],
+   "people": [
+    {
+     "contact_id": "C0496",
+     "crm_quote": "Street Line 1: 420 E 86TH ST APT 24B",
+     "first_as_printed": "OLIVER",
+     "last_as_printed": "TAKAHASHI",
+     "role": "owner"
+    },
+    {
+     "contact_id": null,
+     "crm_quote": "",
+     "first_as_printed": "JOAN",
+     "last_as_printed": "TAKAHASHI",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41348972|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MONICA P PERLMAN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0498"
+   ],
+   "people": [
+    {
+     "contact_id": "C0498",
+     "crm_quote": "Street Line 1: 344 WASHINGTON ST APT 10A",
+     "first_as_printed": "MONICA",
+     "last_as_printed": "PERLMAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41351211|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LISA B GASPARD|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0500"
+   ],
+   "people": [
+    {
+     "contact_id": "C0500",
+     "crm_quote": "Street Line 1: 374 RIVERSIDE DR APT 10E",
+     "first_as_printed": "LISA",
+     "last_as_printed": "GASPARD",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41351615|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO LISA B GASPARD|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0500"
+   ],
+   "people": [
+    {
+     "contact_id": "C0500",
+     "crm_quote": "Street Line 1: 374 RIVERSIDE DR APT 10E",
+     "first_as_printed": "LISA",
+     "last_as_printed": "GASPARD",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41353782|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO YUKI W CASTELLANO|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0503"
+   ],
+   "people": [
+    {
+     "contact_id": "C0503",
+     "crm_quote": "First Name: Yuki | Middle Name: W | Last Name: Castellano",
+     "first_as_printed": "YUKI",
+     "last_as_printed": "CASTELLANO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41354438|YUKI W CASTELLANO|7:SHARES RECEIVED IN ACQUISITION, LOCKUP ENDS 03/31/2027": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0503"
+   ],
+   "people": [
+    {
+     "contact_id": "C0503",
+     "crm_quote": "First Name: Yuki | Middle Name: W | Last Name: Castellano",
+     "first_as_printed": "YUKI",
+     "last_as_printed": "CASTELLANO",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Lockup has not ended; the shares cannot move on a standard transfer. Hold them back until the lockup ends on 03/31/2027 or get the issuer's or transfer agent's approval before transferring.",
+     "blocker": "restricted_or_control",
+     "line": 7,
+     "quote": "LOCKUP ENDS 03/31/2027"
+    }
+   ],
+   "registration": "individual"
+  },
+  "41356073|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO OAKLEY DEBORAH E|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0506"
+   ],
+   "people": [
+    {
+     "contact_id": "C0506",
+     "crm_quote": "Street Line 1: 80 ROUND HILL RD",
+     "first_as_printed": "DEBORAH",
+     "last_as_printed": "OAKLEY",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41356435|SIMON H CULLEN &\nDIANE T CULLEN JTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0507"
+   ],
+   "people": [
+    {
+     "contact_id": "C0507",
+     "crm_quote": "First Name: Simon | Middle Name: H | Last Name: Cullen",
+     "first_as_printed": "SIMON",
+     "last_as_printed": "CULLEN",
+     "role": "owner"
+    },
+    {
+     "contact_id": null,
+     "crm_quote": "",
+     "first_as_printed": "DIANE",
+     "last_as_printed": "CULLEN",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41357459|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO BARBARA D KLEIN|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0510"
+   ],
+   "people": [
+    {
+     "contact_id": "C0510",
+     "crm_quote": "Maiden Name: Klein",
+     "first_as_printed": "BARBARA",
+     "last_as_printed": "KLEIN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41358209|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO HENRY K CARVER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0511"
+   ],
+   "people": [
+    {
+     "contact_id": "C0511",
+     "crm_quote": "Street Line 1: 292 HUDSON ST APT 18F",
+     "first_as_printed": "HENRY",
+     "last_as_printed": "CARVER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41358756|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO HENRY K CARVER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0511"
+   ],
+   "people": [
+    {
+     "contact_id": "C0511",
+     "crm_quote": "Street Line 1: 292 HUDSON ST APT 18F",
+     "first_as_printed": "HENRY",
+     "last_as_printed": "CARVER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41359641|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO HENRY K CARVER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0511"
+   ],
+   "people": [
+    {
+     "contact_id": "C0511",
+     "crm_quote": "Street Line 1: 292 HUDSON ST APT 18F",
+     "first_as_printed": "HENRY",
+     "last_as_printed": "CARVER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "rollover_ira"
+  },
+  "41359854|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO HENRY K CARVER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0511"
+   ],
+   "people": [
+    {
+     "contact_id": "C0511",
+     "crm_quote": "Street Line 1: 292 HUDSON ST APT 18F",
+     "first_as_printed": "HENRY",
+     "last_as_printed": "CARVER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "sep_ira"
+  },
+  "41360592|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DEBORAH L CARVER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0512"
+   ],
+   "people": [
+    {
+     "contact_id": "C0512",
+     "crm_quote": "Street Line 1: 292 HUDSON ST APT 18F",
+     "first_as_printed": "DEBORAH",
+     "last_as_printed": "CARVER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41361074|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO DEBORAH L CARVER|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0512"
+   ],
+   "people": [
+    {
+     "contact_id": "C0512",
+     "crm_quote": "Street Line 1: 292 HUDSON ST APT 18F",
+     "first_as_printed": "DEBORAH",
+     "last_as_printed": "CARVER",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41361815|MEI D FENWICK & TARIQ P FENWICK\nTEN IN COM|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0513",
+    "C0514"
+   ],
+   "people": [
+    {
+     "contact_id": "C0513",
+     "crm_quote": "Street Line 1: 93 PARK AVE APT 18C",
+     "first_as_printed": "MEI",
+     "last_as_printed": "FENWICK",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0514",
+     "crm_quote": "First Name: Tariq | Middle Name: P | Last Name: Fenwick | Household: Fenwick Household",
+     "first_as_printed": "TARIQ",
+     "last_as_printed": "FENWICK",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_tic"
+  },
+  "41361841|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MEI D FENWICK|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0513"
+   ],
+   "people": [
+    {
+     "contact_id": "C0513",
+     "crm_quote": "Street Line 1: 93 PARK AVE APT 18C",
+     "first_as_printed": "MEI",
+     "last_as_printed": "FENWICK",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41363179|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PRIYA B DIETRICH|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0515"
+   ],
+   "people": [
+    {
+     "contact_id": "C0515",
+     "crm_quote": "Street Line 1: 13 PROSPECT PARK W APT 19B",
+     "first_as_printed": "PRIYA",
+     "last_as_printed": "DIETRICH",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41363653|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHRISTOPHER T DIETRICH|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0516"
+   ],
+   "people": [
+    {
+     "contact_id": "C0516",
+     "crm_quote": "Street Line 1: 13 PROSPECT PARK W APT 19B",
+     "first_as_printed": "CHRISTOPHER",
+     "last_as_printed": "DIETRICH",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41364425|MARCUS N LOWELL & EVELYN H LOWELL\nJTWROS|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0520",
+    "C0521"
+   ],
+   "people": [
+    {
+     "contact_id": "C0520",
+     "crm_quote": "Street Line 1: 100 OCEAN BLVD",
+     "first_as_printed": "MARCUS",
+     "last_as_printed": "LOWELL",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0521",
+     "crm_quote": "IRA Beneficiaries: Marcus Lwoell (spouse) 100%",
+     "first_as_printed": "EVELYN",
+     "last_as_printed": "LOWELL",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41364720|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO MARCUS N LOWELL|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0520"
+   ],
+   "people": [
+    {
+     "contact_id": "C0520",
+     "crm_quote": "Household: Lowell Household | Household Title: Head",
+     "first_as_printed": "MARCUS",
+     "last_as_printed": "LOWELL",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "roth_ira"
+  },
+  "41365756|MARCUS N LOWELL CUST\nRAYMOND L LOWELL\nUTMA FL|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0522"
+   ],
+   "people": [
+    {
+     "contact_id": "C0520",
+     "crm_quote": "Last Name: Lwoell | Household: Lowell Household",
+     "first_as_printed": "MARCUS",
+     "last_as_printed": "LOWELL",
+     "role": "utma_custodian"
+    },
+    {
+     "contact_id": "C0522",
+     "crm_quote": "First Name: Raymond | Middle Name: L | Last Name: Lowell",
+     "first_as_printed": "RAYMOND",
+     "last_as_printed": "LOWELL",
+     "role": "minor"
+    }
+   ],
+   "position_notes": [],
+   "registration": "utma"
+  },
+  "41366699|ANTHONY B CHANDRA & LILLIAN B SHAPIRO\nJTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0523",
+    "C0524"
+   ],
+   "people": [
+    {
+     "contact_id": "C0523",
+     "crm_quote": "Street Line 1: 217 W 72ND ST APT 3A",
+     "first_as_printed": "ANTHONY",
+     "last_as_printed": "CHANDRA",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0524",
+     "crm_quote": "First Name: Lillian | Middle Name: B | Last Name: Chandra | Household: Chandra Household | Household Title: Spouse",
+     "first_as_printed": "LILLIAN",
+     "last_as_printed": "SHAPIRO",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41366930|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHANDRA ANTHONY B|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0523"
+   ],
+   "people": [
+    {
+     "contact_id": "C0523",
+     "crm_quote": "Street Line 1: 217 W 72ND ST APT 3A",
+     "first_as_printed": "ANTHONY",
+     "last_as_printed": "CHANDRA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41366976|ANTHONY B CHANDRA|6:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0523"
+   ],
+   "people": [
+    {
+     "contact_id": "C0523",
+     "crm_quote": "Street Line 1: 217 W 72ND ST APT 3A",
+     "first_as_printed": "ANTHONY",
+     "last_as_printed": "CHANDRA",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [
+    {
+     "action": "Client is an affiliate of Verizon; treat as control stock. Confirm affiliate status and get the receiving custodian's control-stock review before moving it, and file Form 144 before any sale.",
+     "blocker": "restricted_or_control",
+     "line": 6,
+     "quote": "CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE"
+    }
+   ],
+   "registration": "individual"
+  },
+  "41369497|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO COLEMAN PATRICIA G|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0530"
+   ],
+   "people": [
+    {
+     "contact_id": "C0530",
+     "crm_quote": "First Name: Patricia | Middle Name: G | Last Name: Coleman",
+     "first_as_printed": "PATRICIA",
+     "last_as_printed": "COLEMAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41370025|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO COLEMAN ERIC S|": {
+   "confidence": "high",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0531"
+   ],
+   "people": [
+    {
+     "contact_id": "C0531",
+     "crm_quote": "First Name: Eric | Middle Name: S | Last Name: Coleman",
+     "first_as_printed": "ERIC",
+     "last_as_printed": "COLEMAN",
+     "role": "owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "traditional_ira"
+  },
+  "41370313|GORDON GLORIA G &\nGORDON TARIQ P JTWROS|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0532",
+    "C0533"
+   ],
+   "people": [
+    {
+     "contact_id": "C0532",
+     "crm_quote": "First Name: Gloria | Middle Name: G | Last Name: Gordon",
+     "first_as_printed": "GLORIA",
+     "last_as_printed": "GORDON",
+     "role": "owner"
+    },
+    {
+     "contact_id": "C0533",
+     "crm_quote": "First Name: Tariq | Middle Name: P | Last Name: Gordon",
+     "first_as_printed": "TARIQ",
+     "last_as_printed": "GORDON",
+     "role": "joint_owner"
+    }
+   ],
+   "position_notes": [],
+   "registration": "joint_wros"
+  },
+  "41372465|GLORIA G GORDON CUST\nELLEN G GORDON\nUTMA NY|": {
+   "confidence": "medium",
+   "flags": [],
+   "owner_contact_ids": [
+    "C0534"
+   ],
+   "people": [
+    {
+     "contact_id": "C0532",
+     "crm_quote": "Street Line 1: 148 PROSPECT PARK W APT 29F",
+     "first_as_printed": "GLORIA",
+     "last_as_printed": "GORDON",
+     "role": "utma_custodian"
+    },
+    {
+     "contact_id": "C0534",
+     "crm_quote": "First Name: Ellen | Middle Name: G | Last Name: Gordon",
+     "first_as_printed": "ELLEN",
+     "last_as_printed": "GORDON",
+     "role": "minor"
+    }
+   ],
+   "position_notes": [],
+   "registration": "utma"
+  }
+ },
+ "prompt_hash": {
+  "41003503|NYBERG MARGARET F|": "89c36a825b8a8233",
+  "41003592|HENRY T ORTEGA & FRANCES K ORTEGA\nTEN IN COM|": "08dc8f6b71633340",
+  "41004302|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO HENRY T ORTEGA|8:CLIENT ASKED TO HOLD UNTIL JANUARY FOR TAX REASONS": "8cd17bb7ce468119",
+  "41004882|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO HENRY T ORTEGA|": "91bf1f553c596fca",
+  "41006233|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JUDITH N HERRERA|9:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": "6fb0fd08297ca441",
+  "41010287|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ELIZABETH M NOLAN|": "c7e17058b6a4cabe",
+  "41010859|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ELIZABETH M NOLAN|": "1cadfb84c0d34a7b",
+  "41012168|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO THEODORE F RINALDI|": "75081fc29bfa616a",
+  "41013059|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO THEODORE F RINALDI|": "a3612480983bdf66",
+  "41013731|THEODORE F RINALDI|": "087b44f84b9990c5",
+  "41013867|BENJAMIN M GILMORE|5:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": "aab83b60d50f2ae0",
+  "41014990|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO PAUL H HALE|": "97be5c74dfb9dc18",
+  "41016350|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF ASTRID HALE DECD\nFBO HALE SUSAN F|": "e064f1f3d3fbbff5",
+  "41017079|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO MORTIMER MIRIAM F|": "b93aa30377080ff3",
+  "41018519|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO KENNEDY MICHAEL R|": "6f88855074315ab0",
+  "41022506|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DOROTHY H DUNLEAVY|": "7cc6751598a5a33e",
+  "41023485|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO DOROTHY H DUNLEAVY|": "24ded0220a0f36a3",
+  "41024329|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF DAVID DUNLEAVY DECD\nFBO DOROTHY H DUNLEAVY|": "5cbf30a15c602d08",
+  "41030674|MIRIAM R DELGADO &\nWILLIAM N SHAPIRO JTWROS|": "0ed974ab53dca006",
+  "41031370|MIRIAM R DELGADO & WILLIAM N SHAPIRO TTEE\nDELGADO FAMILY TRUST\nU/A DTD 05/21/2020|": "4c6e72bb310fc6b1",
+  "41032374|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO WEI T KOWALSKI|": "12eb157a0dd987ea",
+  "41033135|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO WEI T KOWALSKI|6:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": "e4446d0741a987ee",
+  "41033227|DEMPSEY FRANCES E &\nDEMPSEY WEI S JT TEN WROS|": "fc958ab9a088a9e1",
+  "41035419|BENJAMIN C CHENG &\nLAURA B CHENG JT TEN WROS|": "3ece68ccefcc9071",
+  "41036287|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LAURA B CHENG|5:GIFTED SHARES; DONOR BASIS ON FILE": "b0b5a1bdf89d5e68",
+  "41036408|BENJAMIN C CHENG CUST\nLINDA L CHENG\nUTMA NY|": "77dfa678802b0928",
+  "41037262|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CLAIRE J GALLOWAY|": "d33f5e5d4911747b",
+  "41038682|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ALEXANDER F XU|8:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": "af2b7e60f521641f",
+  "41039748|LEILA E WALSH|4:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": "725ed9dd800d9c06",
+  "41042764|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO YUKI B NAVARRO|9:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": "e0f5527478d2084c",
+  "41044110|RUTH F PALMER & ANDREW K PALMER\nJTWROS|8:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": "645612fb7fecbd46",
+  "41046240|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO TARIQ R WINSLOW|": "25baf4b6474d4030",
+  "41046422|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO TARIQ R WINSLOW|": "08933dcb41e2860c",
+  "41048214|EVELYN W SULLIVAN|4:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": "02e17d9ec7696da9",
+  "41050686|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO VINCENT G MATSUDA|": "cbcb908967d001da",
+  "41051636|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO VINCENT G MATSUDA|8:SHARES RECEIVED IN ACQUISITION, LOCKUP ENDS 03/31/2027": "02d7cbfcf5923f3f",
+  "41055164|DAVID H KRAMER & YUKI H KRAMER\nJTWROS|": "d9543ffd6e175313",
+  "41058444|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO YUKI S ZHOU|6:LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE": "9c18dcb8339f90a6",
+  "41063993|AMY L FORSYTHE & VINCENT P FORSYTHE\nJTWROS|4:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": "df1055ab79bd044b",
+  "41064090|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO FORSYTHE AMY L|": "c101ba921c05fe5a",
+  "41065042|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO VINCENT P FORSYTHE|": "3ba1bbe871d077df",
+  "41065080|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO VINCENT P FORSYTHE|": "1217bd4a730d113b",
+  "41065935|FORSYTHE VINCENT P|": "5732664de71ccff4",
+  "41066167|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NANCY E ENGEL|": "0d0f54859f751aa1",
+  "41066797|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ANDREW S BANCROFT|": "2d9d0d4c8f6f87f6",
+  "41069975|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DEBORAH N PIERCE|": "bdc7a0157e8adafc",
+  "41070283|DEBORAH N PIERCE|": "0986ee0152e44793",
+  "41070925|DEBORAH N PIERCE TTEE\nPIERCE FAMILY TRUST\nU/A DTD 11/16/2019|": "52b7e72a2b32c16d",
+  "41071256|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO HADDAD STUART R|": "e276b23e2184c4c1",
+  "41073678|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO OLIVER R INGRAM|9:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": "33a2c270092959a0",
+  "41073802|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CATHERINE K INGRAM|": "193264680ac5a063",
+  "41074250|DANIEL H CALLOWAY & DEBORAH G RUSSO\nTEN IN COM|": "8d0bdbcd14a20136",
+  "41074285|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DEBORAH G RUSSO|": "f60846b6c9ab6fe3",
+  "41075488|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LUCIA K COHEN|": "323d241cab254528",
+  "41075956|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO COHEN LUIS M|": "5b01caec2626811a",
+  "41077495|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ERIC M MCCARTHY|": "ca5d54553af8e45b",
+  "41079508|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LILLIAN K PACHECO|": "47af21dd2951f3a2",
+  "41080279|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LILLIAN K PACHECO|": "661369fcd9ea5135",
+  "41080806|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO LILLIAN K PACHECO|": "bc01f049db4c80f4",
+  "41081577|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO WEI S PACHECO|": "c8a71e8252d9e870",
+  "41081667|LILLIAN K PACHECO CUST\nWALTER G PACHECO\nUTMA NY|": "0b84ac0749350ef2",
+  "41084577|ELIZABETH G JANKOWSKI & THOMAS M JANKOWSKI\nJTWROS|": "78650833569dcd57",
+  "41086937|KAGAN KAREN B & KAGAN ANTHONY W\nJT TEN|": "cb600e414a7872ff",
+  "41087207|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF GERALD KAGAN DECD\nFBO ANTHONY W KAGAN|": "dc179e5a352c3e33",
+  "41089646|HENRY F QUINN &\nNANCY S QUINN JT TEN WROS|": "88c219d81365bf51",
+  "41092295|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO CHRISTOPHER W ROCHE|": "54e122ee8fd9b297",
+  "41092655|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO CHRISTOPHER W ROCHE|": "c17987975a985b71",
+  "41097898|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LILLIAN L DOHERTY|": "a9ab280e808ecb87",
+  "41098469|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LILLIAN L DOHERTY|": "13932ef356b06e58",
+  "41099203|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO LILLIAN L DOHERTY|": "bcf923490cb6b5f0",
+  "41099538|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DAVID A RAO|": "e2bc61c598e023f2",
+  "41102378|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NAOMI K LERNER|": "5a65a3100e9397fb",
+  "41104068|VANCE DIANE H &\nVANCE OMAR K TEN IN COM|": "0aa4f3a25d66e6ba",
+  "41105184|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO OMAR K VANCE|5:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": "140e46018048d0a6",
+  "41106926|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO REBECCA R KAPLAN|": "776821f30dbea705",
+  "41107606|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO KAPLAN RICHARD G|": "894967d9d69a2c4b",
+  "41108483|BENJAMIN M SAITO &\nMEI A BURKE JT TEN|": "40ba70a8dcabf32d",
+  "41109269|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO MEI A BURKE|": "7409671c263ec1bc",
+  "41109297|MEI A BURKE CUST\nSIMON G SAITO\nUTMA NY|": "136dfb738f16c862",
+  "41111688|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROSA G HURWITZ|": "c4588fe36d3f20f5",
+  "41112432|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ROSA G HURWITZ|": "de26619b954ba026",
+  "41112757|GREGORY R PELLEGRINO &\nMARGARET B PELLEGRINO JTWROS|": "d8eb964a50e744fa",
+  "41112956|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO GREGORY R PELLEGRINO|": "3d6c0860549865fe",
+  "41113928|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO GREGORY R PELLEGRINO|": "d03177b10a9e2a5d",
+  "41120827|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO HOWARD A LACHANCE|5:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": "42922bbdd4544644",
+  "41122161|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MONICA N TANAKA|": "5f25a8a600607652",
+  "41123239|CARMEN L UEDA &\nANTHONY J UEDA JTWROS|": "4ea6d062cce79b6c",
+  "41123998|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO UEDA CARMEN L|": "d2c7765399793b3c",
+  "41124120|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO CARMEN L UEDA|": "e6c768aa72df7584",
+  "41124232|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ANTHONY J UEDA|": "9a6495d5cd6acdcc",
+  "41125198|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ANTHONY J UEDA|": "1d962ab45d93a1d1",
+  "41126107|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO EVELYN G VASQUEZ|": "b648393ca79a3e9f",
+  "41127087|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MARILYN L YAMAMOTO|": "c5931dfca189ab14",
+  "41127160|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MARILYN L YAMAMOTO|": "b2eab530e79e445f",
+  "41127717|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO YAMAMOTO KEVIN R|": "7bb549149eeec33e",
+  "41129492|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO VIVIAN D FITZGERALD|8:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": "9997dde3a4e563cb",
+  "41131776|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOS F ARCHER|": "68c9915da91cbda7",
+  "41132498|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO JOSEPH F ARCHER|6:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": "99680a1f5691028d",
+  "41133168|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO RACHEL T BOSE|": "20f8e15bffe08504",
+  "41134737|CARLOS C ESPOSITO &\nIRENE G ESPOSITO TEN IN COM|8:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": "e6ada26d6805c359",
+  "41137578|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LUIS J HAYASHI|": "dcf57a9133e6294a",
+  "41138068|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LUIS J HAYASHI|": "ed051ba9ed96b27a",
+  "41139311|KEVIN P MOLINA & DOROTHY E STEIN\nJTWROS|": "aa712645506a1889",
+  "41139468|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DOROTHY E STEIN|": "730e4e5358987851",
+  "41139754|DOROTHY E STEIN|": "375349323bc4c642",
+  "41141204|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SEIDEL PAUL R|": "5506293a9b268f5d",
+  "41141523|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PAUL R SEIDEL|": "949f3b57b0277abf",
+  "41143489|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SUSAN C SANDOVAL|7:GIFTED SHARES; DONOR BASIS ON FILE": "23c439d8d0741b98",
+  "41145188|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO PATRICIA J MARSH|": "d7281f4d85244393",
+  "41145729|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PATRICIA J MARSH|": "4e272d66c4db7369",
+  "41146884|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOAN T PARK|": "b49fc0023a2ec8b1",
+  "41147691|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO JOAN T PARK|": "c69e3cb905173747",
+  "41149208|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO WILLIAM H STEINER|": "a998ad8a94f52996",
+  "41149388|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO WILLIAM H STEINER|": "a0c849a8328d1514",
+  "41150040|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO MARGARET R STEINER|5:GIFTED SHARES; DONOR BASIS ON FILE": "3abbf1c4b45f837c",
+  "41150255|KAREN A WEXLER &\nGERALD W STEIN JT TEN|": "2d27c50080a69278",
+  "41150632|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO KAREN A WEXLER|": "898742aa651e3363",
+  "41151399|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO GERALD W STEIN|": "0f82d67dfa7e77a5",
+  "41152042|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO STEIN GERALD W|": "095315f1ccf3a11d",
+  "41152873|GRACE A EVERETT &\nEDWARD B LEVY TEN IN COM|": "e0a514e589f86f25",
+  "41153458|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO EDWARD B LEVY|": "b9a3f53bb8d6769f",
+  "41153505|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO EDWARD B LEVY|": "8f35962306a4b695",
+  "41154467|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO EDWARD B LEVY|": "1ea56084012807a4",
+  "41156466|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOHN C JANSEN|": "de353e38b6a16fb7",
+  "41156867|JANSEN ELLEN G|": "716b0ce68706f9d7",
+  "41157939|JOSEPH T HOFFMAN &\nHANNAH A FOSTER JT TEN|": "e1529b3a60f5a785",
+  "41162333|KENJI C VARGA & NANCY G VARGA\nJT TEN WROS|": "2db267cfcc88ed45",
+  "41163037|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO KENJI C VARGA|": "e3086e694578c0c0",
+  "41163771|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO KENJI C VARGA|": "6032d286ebb01444",
+  "41164572|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO KENJI C VARGA|5:LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE": "b294c90697768579",
+  "41165548|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NANCY G VARGA|": "604753aa32041af9",
+  "41166291|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO CHRISTOPHER P ALBRIGHT|9:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": "7b714eea3a8c3521",
+  "41167083|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROBERT K MADDEN|": "901cd3dd9a97aee3",
+  "41167266|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO ROBERT K MADDEN|": "51a9cfa9500f703c",
+  "41167811|LUCAS B JACOBS &\nALICE A REILLY JT TEN|": "23b5916404233c71",
+  "41169379|DIANE S ELLISON &\nNEIL P ELLISON JT TEN WROS|": "a2412da339f9d011",
+  "41169428|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ELLISON DIANE S|": "34de6a88a2253cda",
+  "41169768|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO NANCY F FUJITA|": "f1138ca1108194a4",
+  "41170346|NANCY F NADLER &\nGERALD B NADLER JT TEN|": "3cfe0098c4dba2df",
+  "41170455|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NANCY F NADLER|": "e4b560411955d81d",
+  "41171976|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO FISCHER GERALD B|": "750d98a5a8cd7f16",
+  "41172442|STRAND WEI A & STRAND ELLEN K\nJT TEN|": "8b831cc7b3aadb3b",
+  "41174693|SARAH K VOLKOV & THEODORE S VOLKOV\nJTWROS|": "8fcb41c760272d36",
+  "41175056|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO SARAH K VOLKOV|7:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": "4be02a9aaaaabfce",
+  "41176960|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHRISTOPHER G SILVA|": "5d77046c6ed7942b",
+  "41177924|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO CHRISTOPHER G SILVA|": "4e5a8a3728028386",
+  "41182274|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO INGRID E MENDEL|": "d44dce8840b80749",
+  "41182525|INGRID E MENDEL|": "f228dea44f64b122",
+  "41183075|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LUND ROBERT J|": "d36fc435f8b6755b",
+  "41183397|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ROBERT J LUND|5:LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE": "b8324430e1688a1c",
+  "41185045|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOSEPH J OLSEN|": "93b188dc54b95d03",
+  "41185415|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JOSEPH J OLSEN|": "1880fe1b52b52bf0",
+  "41188964|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DAVID N FALKNER|": "f45486e6848d65d1",
+  "41189029|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO DAVID N FALKNER|": "044aa0b97c930e5b",
+  "41194793|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO GERALD D KUMAR|5:GIFTED SHARES; DONOR BASIS ON FILE": "abc2551000e6bb80",
+  "41194951|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DIANE D FLEMING|": "9a1443ed3bc4b2cf",
+  "41196991|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LINDA G MEDINA|": "3fda3850c2bd6ddc",
+  "41199117|INGRID R SACHS &\nOMAR E SACHS JT TEN WROS|": "646007fa1d306c81",
+  "41199493|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO INGRID R SACHS|": "916e99dc39fedbe3",
+  "41199873|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF THEODORE SACHS DECD\nFBO INGRID R SACHS|": "06a193b45f41e702",
+  "41200276|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO OMAR E SACHS|": "ad1dcfb71063eab0",
+  "41200583|INGRID R SACHS|": "059ed0d00a09c802",
+  "41201056|INGRID R SACHS CUST\nLINDA R SACHS\nUTMA NY|": "da2712c546a487ec",
+  "41202593|PAUL M AMSEL CUST\nHELEN C AMSEL\nUTMA NY|": "0309335a7ca2f4d6",
+  "41205961|RACHEL W ODUYA & LUIS G ODUYA\nJTWROS|": "23ab6cb131b302e0",
+  "41206038|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ODUYA RACHEL W|": "25bf6ba5650725b2",
+  "41206157|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LUIS G ODUYA|": "b86f2fef0be0ba05",
+  "41206396|LUIS G ODUYA CUST\nHOWARD L ODUYA\nUTMA CT|": "54573c24211ea19b",
+  "41210831|STEVEN M CRANE & INGRID N STEIN\nJTWROS|": "64a3250eb49fa285",
+  "41211385|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO STEVEN M CRANE|": "51cafb7590e2d7d3",
+  "41211972|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO STEVEN M CRANE|": "7f6f492320451908",
+  "41212264|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO STEVEN M CRANE|": "3046cae4846f526b",
+  "41212973|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SOFIA S SCHULTZ|": "1559d197d0cf1a56",
+  "41213689|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO FRANK H KALRA|": "40489f3dab106005",
+  "41216587|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO RACHEL P YEUNG|": "a49c362baa0b9095",
+  "41217110|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO RACHEL P YEUNG|": "e52bf4f1e38300ff",
+  "41221277|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO KERRIGAN JOAN G|": "8c10e32776169d39",
+  "41221336|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHARLES B WOODWARD|4:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": "ff5bfa66526819eb",
+  "41221982|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NEIL S HAMMOND|": "5969c7cc0518b10b",
+  "41222423|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO RICHARD M BHATT|": "c5e4c99026c4956d",
+  "41226624|ANJALI D PRESCOTT & KENJI P PRESCOTT\nJT TEN WROS|": "e2c454cd5419f3e7",
+  "41227175|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ANJALI D PRESCOTT|": "79ea7ba06e02c1fc",
+  "41227780|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ANJALI D PRESCOTT|": "03b90dedf4156e2a",
+  "41228098|CHARLES SCHWAB & CO INC CUST\nINH IRA BENE OF LUIS PRESCOTT DECD\nFBO ANJALI D PRESCOTT|": "a3dd65d6e32e5533",
+  "41229670|ANJALI D PRESCOTT|": "3e2acd54b4e59bbe",
+  "41233191|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LARSEN DAVID S|": "30113e345ec406b5",
+  "41234864|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO WALTER E BALAKRISHNAN|": "ea7a66884fa4770b",
+  "41235323|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JARVIS HANNAH G|": "c326929b7e3cc691",
+  "41235717|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO JARVIS HANNAH G|": "7ee9ac4becc3619a",
+  "41236325|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROBERT C JARVIS|": "d46e14bbbcdb3342",
+  "41237214|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ROBERT C JARVIS|": "4d29c65d622b04f5",
+  "41239336|SARAH G RAMIREZ & CARLOS G RAMIREZ\nJT TEN|": "9391c92a9385a9b6",
+  "41239460|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SARAH G RAMIREZ|": "a1cbefa570bce828",
+  "41240012|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO RAMIREZ SARAH G|": "7b39403f530123d9",
+  "41240363|SARAH G RAMIREZ CUST\nPAUL F RAMIREZ\nUTMA FL|": "5314bd9ce0cb8fb1",
+  "41246671|JONATHAN W JAFFE &\nEMILY F JAFFE JT TEN|": "bd04b98b7e48287e",
+  "41247787|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROSA M STAVROS|": "fe5661c3bfa85b8e",
+  "41248407|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ROSA M STAVROS|": "8f5bfd6dfabf29ca",
+  "41249241|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ROSA T ABERNATHY|": "4ff32bafe1414184",
+  "41250951|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO TARIQ K KLOPP|": "4aca4e78a48748bd",
+  "41251727|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ELIZABETH C KLOPP|": "089945fe04fb8056",
+  "41252188|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ELIZABETH C KLOPP|": "7aabed5e0a84f0f8",
+  "41254075|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO JUN J ERIKSEN|": "62253a0299f2ac53",
+  "41256113|MARTIN K DESAI|7:CLIENT ASKED TO HOLD UNTIL JANUARY FOR TAX REASONS": "4b394ce68acd34a5",
+  "41258593|EDWARD M SCHNEIDER & LEILA F SCHNEIDER\nJT TEN|": "9a75a3bd29c122d1",
+  "41263307|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO OKAFOR DOROTHY R|": "6bac130bab8b8264",
+  "41265031|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO AMY D MCALLISTER|": "484b1f2b179d696b",
+  "41266930|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LILLIAN D KOENIG|": "8005a41fdd7addaf",
+  "41267083|HELEN C CONTI &\nWM A CONTI JTWROS|": "23ea0bb3165bfb58",
+  "41267311|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO HELEN C CONTI|": "202331d14363acc5",
+  "41267342|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO HELEN C CONTI|": "00a49f865a21ba73",
+  "41268153|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO HELEN C CONTI|": "a7a8139b73d84d02",
+  "41269461|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PATRICIA T MITRA|": "cabf49fbadb346d2",
+  "41272996|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO LUCAS H BLACKWELL|": "b651502922e7c37c",
+  "41273923|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SEN JOSEPH N|": "680bdab88fb4aced",
+  "41274996|FELIX T ALVAREZ & ISABEL E ALVAREZ\nJTWROS|": "871f388831ea5e8e",
+  "41275800|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO FELIX T ALVAREZ|": "e25572508e0973e3",
+  "41276209|FELIX T ALVAREZ|": "c3d3fd0135e6baac",
+  "41277607|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ISABEL E OBI|": "a48f46f1b9d3aca9",
+  "41278098|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ISABEL E OBI|": "b665905652a8c143",
+  "41278149|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ISABEL E OBI|": "4b4cc5477d33104c",
+  "41280753|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO NEIL J HELLER|": "8ff3aedcbeadc3bf",
+  "41283400|OCHOA DOROTHY S &\nOCHOA DANIEL C JTWROS|": "4eaed7075a16fc8b",
+  "41284209|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DANIEL C OCHOA|": "260b1d69694933b8",
+  "41284469|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO DANIEL C OCHOA|": "97992cc087dd57ff",
+  "41287682|ERIC T DUARTE &\nLINDA P SHAPIRO JTWROS|": "2843035c29e547e9",
+  "41288672|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LINDA P SHAPIRO|": "3e6878f4b8d40119",
+  "41289249|DENNIS H GALLAGHER &\nMIRIAM M STEIN TEN IN COM|": "4186f2d14a125758",
+  "41291157|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MIRIAM M STEIN|": "e33f7d028acee589",
+  "41291865|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO MIRIAM M STEIN|": "f2e22a7c642db7bc",
+  "41293909|TALBOT ARJUN E &\nTALBOT SUSAN G TEN IN COM|": "220cdb0106cfc797",
+  "41296322|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO TALBOT SUSAN G|": "d85c1a5d66aad8ce",
+  "41297111|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LANGLEY EMILY N|": "bf10588d39db4d85",
+  "41299486|ERIC K SANTORO &\nSARAH P SANTORO JT TEN|": "b37a4bf850f83c09",
+  "41299551|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ERIC K SANTORO|": "6c59b504574f7e79",
+  "41300332|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ERIC K SANTORO|": "5dcba2acc7edf9fe",
+  "41301107|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO ERIC K SANTORO|": "a891d48cd66e3947",
+  "41302424|MARGARET F BECKER &\nCHARLES K BECKER TEN IN COM|6:RESTRICTED SECURITY - RULE 144 LEGEND ON CERTIFICATE": "76c1ad02b3a10fd4",
+  "41302938|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SARAH R WHITMAN|": "e561d33d205ed0f3",
+  "41303698|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CLAIRE W MORENO|6:COST BASIS ADJUSTED FOR 2024 SPIN-OFF": "e0bd119406d1f836",
+  "41304897|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHRISTOPHER M MORENO|": "1a40086ac4d25550",
+  "41305243|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MEI A LINDGREN|": "b1a95ed726f90b38",
+  "41305343|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PETER N LINDGREN|4:LEGEND REMOVED 03/2024 PER TRANSFER AGENT; FREELY TRADABLE": "40d791dac178fc68",
+  "41306188|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO KAREN G SINGH|": "1eee291bcce8c965",
+  "41306483|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SINGH KAREN G|": "b887a19b8c8e816f",
+  "41307905|TARIQ H FERRARO|4:SHARES RECEIVED IN ACQUISITION, LOCKUP ENDS 03/31/2027": "51d2349cde524747",
+  "41308454|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ADRIAN E ANAND|": "5c0428dc7bc9a8fb",
+  "41308561|ADRIAN E ANAND|": "4a254be3432cd029",
+  "41312920|GREENBAUM IRENE W & GREENBAUM ERIC L\nJT TEN WROS|": "55e004f32cfe2182",
+  "41316672|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ELLEN W ECKHART|": "9880b4e50719808c",
+  "41316709|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO ELLEN W ECKHART|": "859830b3ba7a267b",
+  "41317013|ELLEN W ECKHART|": "67eacd48d19021c9",
+  "41318192|DAVID H KIRBY &\nLINDA B BAKER JTWROS|": "9e99513ed6bcd122",
+  "41318743|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO BAKER LINDA B|": "a2dc62185217b5b1",
+  "41319165|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO LINDA B BAKER|": "1932da9ffe0652ab",
+  "41319832|DAVID H KIRBY|": "35d18e6546ac406e",
+  "41321504|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO SUZUKI STUART L|": "95d97d9c7e73c264",
+  "41327542|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO FELIX S IVANOVA|": "cf08a03db411ba65",
+  "41328240|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO FELIX S IVANOVA|6:GIFTED SHARES; DONOR BASIS ON FILE": "bf53a986fe53664d",
+  "41330566|SYLVIA S WEINBERG &\nFELIX F WEINBERG TEN IN COM|": "ba543ed4eb533762",
+  "41339565|ERIC D MUELLER &\nANNA M MUELLER JT TEN WROS|": "17c82adcb3db73f8",
+  "41340015|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ERIC D MUELLER|": "317d6dab55a4d22b",
+  "41340643|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ERIC D MUELLER|": "a7eae74eb4c91f09",
+  "41341359|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO ANNA M MUELLER|": "e1fa56d793e8d574",
+  "41341639|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO ANNA M MUELLER|": "9809eeacf03e9310",
+  "41342247|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO BRENNAN LISA C|": "0fdc5c2b71039bd8",
+  "41344785|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHRISTOPHER W LOMBARDI|": "cbc8a076e2725d16",
+  "41345361|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO CHRISTOPHER W LOMBARDI|": "aa620b1bc8b01b2e",
+  "41346043|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO CHRISTOPHER W LOMBARDI|": "963cecd5242a45d0",
+  "41348251|OLIVER D TAKAHASHI & JOAN M TAKAHASHI\nJTWROS|": "6f4cc50ceb06e698",
+  "41348972|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MONICA P PERLMAN|": "ba34663757b8601f",
+  "41351211|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO LISA B GASPARD|": "af889675075917c7",
+  "41351615|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO LISA B GASPARD|": "24c2c5fa1df6ea68",
+  "41353782|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO YUKI W CASTELLANO|": "50ef982e2ab9159f",
+  "41354438|YUKI W CASTELLANO|7:SHARES RECEIVED IN ACQUISITION, LOCKUP ENDS 03/31/2027": "ba1a5af02bcbea78",
+  "41356073|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO OAKLEY DEBORAH E|": "fc62d28d30953a12",
+  "41356435|SIMON H CULLEN &\nDIANE T CULLEN JTWROS|": "4d148addc39f9c31",
+  "41357459|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO BARBARA D KLEIN|": "f9e5cd7874906e4f",
+  "41358209|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO HENRY K CARVER|": "5f7ebf61b572469a",
+  "41358756|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO HENRY K CARVER|": "fea98a9246caa028",
+  "41359641|CHARLES SCHWAB & CO INC CUST\nIRA ROLLOVER\nFBO HENRY K CARVER|": "e9dd4892d723d0e9",
+  "41359854|CHARLES SCHWAB & CO INC CUST\nSEP-IRA\nFBO HENRY K CARVER|": "56973044aad75a32",
+  "41360592|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO DEBORAH L CARVER|": "321983faf7d1f60b",
+  "41361074|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO DEBORAH L CARVER|": "e8c9b1beb2c20f15",
+  "41361815|MEI D FENWICK & TARIQ P FENWICK\nTEN IN COM|": "1083f3e35a416f83",
+  "41361841|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO MEI D FENWICK|": "f6936c817e6d5ca9",
+  "41363179|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO PRIYA B DIETRICH|": "bdb25ac59c3a252d",
+  "41363653|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHRISTOPHER T DIETRICH|": "27f0030a560c75ae",
+  "41364425|MARCUS N LOWELL & EVELYN H LOWELL\nJTWROS|": "83ec4e094813c196",
+  "41364720|CHARLES SCHWAB & CO INC CUST\nROTH CONTRIBUTORY IRA\nFBO MARCUS N LOWELL|": "e39b84f00e921f5d",
+  "41365756|MARCUS N LOWELL CUST\nRAYMOND L LOWELL\nUTMA FL|": "ffa965b01d65edc3",
+  "41366699|ANTHONY B CHANDRA & LILLIAN B SHAPIRO\nJTWROS|": "9635e9164a875cc2",
+  "41366930|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO CHANDRA ANTHONY B|": "0b92a9e62ab49383",
+  "41366976|ANTHONY B CHANDRA|6:CLIENT IS AN AFFILIATE OF ISSUER; FORM 144 REQUIRED BEFORE ANY SALE": "3cdaec1966b51a6b",
+  "41369497|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO COLEMAN PATRICIA G|": "979d59a06d9c2e9d",
+  "41370025|CHARLES SCHWAB & CO INC CUST\nIRA CONTRIBUTORY\nFBO COLEMAN ERIC S|": "51da532642b915f2",
+  "41370313|GORDON GLORIA G &\nGORDON TARIQ P JTWROS|": "8842312019e99669",
+  "41372465|GLORIA G GORDON CUST\nELLEN G GORDON\nUTMA NY|": "c1911db52f482c02"
+ }
+}
